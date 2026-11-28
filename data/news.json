@@ -1,129 +1,55 @@
 {
-  "updated": "2026-11-28T14:39:48.536Z",
+  "updated": "2026-11-28T23:01:59.923Z",
   "categories": [
     {
       "key": "nba",
       "label": "NBA",
-      "items": [
-        {
-          "title": "Grizzlies top Timberwolves 114-109 to win NBA Cup West Group B",
-          "source": "MPR News",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNWWd4TkZ0aXlsX3ZaeDU5bmNNZnlUWFZ2Y0VtclA3MkdqV2lPX0FuR2szMVZJQm5WeTUzdzZBRksxQVNuQ2JzbENvcHJLcU1OelZTbFRpeGRPNERlYklDRERfZjN4TjEtQXUxMW5EWDF3TjlNT2dfUG5FbDA1UGhNanllUVpQZnhtbFAyMDZBMTVjdjFRVTJZSXk0elZvRXBqMkNybA?oc=5",
-          "ts": 1795875660000
-        },
-        {
-          "title": "The MVP is Victor Wembanyama's to lose",
-          "source": "Yahoo Sports",
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxObnRLMFJsX0tMT3dKYWNwbjI4X2RjSTFSdkd4ejhKWGdoMkRxNWk4bF9ZdEhCT21KaHhWaE5jNEZTRlFTYmNwa3U2U0NydXNzdm5MaS1FMWJlLXlnRVBPT1pkMFdjbWdya01sekJqVUdPNjFFN2tJRGlHUFBTV3RrLVo2TklBekU?oc=5",
-          "ts": 1795875153000
-        },
-        {
-          "title": "Doncic shoved by fan, security intervenes following wristband toss after Spurs-Lakers game",
-          "source": "WRAL",
-          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNWU5RMHMxQjJWSFJlZ3RzeEl4NndaOGt6bkhSNnJscC1YWlU5bGNpOEVtMEJiRzlpRHpQaktib3J4d0J2RF9WOWx6YnR6b1pMOWY5NVJpd2xRSlhxTzN0dmh4THJVTVdlU3RJTVRLUldSZjRPT1dtSF8tanlsZGM2cm1oX1lvSmJzVFprZnNKRTZCbVBUcDlyTU5wUVJwUXYwemFUeFJKcDF6WGJRZHp5aEVZWXUzNFBtenJHeWhTUC1TdFk?oc=5",
-          "ts": 1795875129000
-        },
-        {
-          "title": "Doncic shoved by fan, security intervenes following wristband toss after Spurs-Lakers game",
-          "source": "Newsday",
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5jc2JnNTF1aFV5d2NMdGRNQ1lPMTBLekdyd2tSSWJnQUt5T0QzelRfakVueTRobnBTVUVKUFdPM0Jud1Z4bEJoQ1RLazRaNkl4bDJjWlk2ZzZCcnhGalMwU3Blc01DZVhma2xELXQ2dnMtLVVzLTA5RXpR?oc=5",
-          "ts": 1795874974000
-        },
-        {
-          "title": "Doncic shoved by fan, security intervenes following wristband toss after Spurs-Lakers game",
-          "source": "ClickOnDetroit | WDIV Local 4",
-          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNOGNTb0Y4Yi02UVVnVnNkY3poVXhkcFJlOUVGU3Z6SHo3MElsaEg3OFdPMEJQRUpfZFBZSzRTTHdicmxoeFE0RlVWOEVYc21pMzZPbVBNVklrYl9ULWlvdEtUUGNUQjJOUFRMQ3Uzckp0ODRwLVo3Vk9OOENuVEN4MURnS2FyRU02NUNsSWQya0hqa29BOWQ1RnU4Z2NIV3A4RlBMMmdZbGtxdXF1WGEyODJONkdOZ1Z1bzUzY1Y0SnZOdW9BMWJaOUFjTUFkWkZzdDg0XzBB?oc=5",
-          "ts": 1795874835000
-        },
-        {
-          "title": "“Bron Got These People Malfunctioning” – NBA Fans Troll Jalen Rose For Michael Jordan GOAT Tweet Amid LeBron James’ 21-Point Game",
-          "source": "Yahoo Sports",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQUTF3aFZBY3VBbjd6SURqdk1qX2lNVHFSRHlPM25HUGhZQ2F2UW42S3h5TXBuM3N5Nlo0VG9PMmdKOWl3a0NGbFpFXzA0Y3llUHJFSnNIM2JPaVdDRmZ3VE50RDdVUWFrRmIyWmo0eU5HcnBsWkl1TTNpLXhkdGNLei1uajU3eER0anRVRGMyd1o?oc=5",
-          "ts": 1795872267000
-        }
-      ]
+      "items": []
     },
     {
       "key": "nfl",
       "label": "NFL",
-      "items": [
-        {
-          "title": "Garafolo clarifies context of Steelers' decision to waive Aaron Rodgers | 'GMFB'",
-          "source": "NFL.com",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNQmFaOHJYMHdEWnpWUjRCbWoxbDM4NlJ0MmtEVXJKUUdVMnB3R3FYSHFVVGdhLXRiZWJoQzFkeTgxSmkxZ3Z1NDBnbkhtdmctd1FQSTlmUFdyVmdNY2J3Q2Z6RUowNEJFelVKand4NjJPbnhQenpXX1Njb1BXdm9wUWkzV3FGV01ta2hWQ3VqQnlHVjJpaFpCRG4xNkpOaXdreDFFdA?oc=5",
-          "ts": 1795876720000
-        },
-        {
-          "title": "Ex-Chiefs OL returns to football in a crucial professional role",
-          "source": "Yahoo Sports",
-          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNamJ3WnpQZUl4aDFkWWJmdnQ2MmEtS1lsUC13cnBSXzJWYVpnQWxuS21VQmJmS0RkcUhaSWtJMzAtdlRXTWhfV2Z0dlB2cDR6WnlnRkx2V1FHWVlDS0xGLW5XUjhmdzhubkp3RE5mb0pHOExlbmp3TFJSOVJBWms3YlFYQUkzbk0wNGc?oc=5",
-          "ts": 1795874433000
-        },
-        {
-          "title": "It's time for the clock to have tenths of a second",
-          "source": "Yahoo Sports",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQY0xuUVE3S2tuM0paNTFxTUFlbEdjOE9aS0VqSkFlT3ZPRmJqM3hWcTR0bkp4dFVrMkFrUjh1SUVKMkJ3NjBlSGhKbGRZREdVVkxSNkpzQXFRN01TOWlFQnV5S1d6VTVYY09aN25CZm5DWGhRQmlZemY3Vk5yYzdBb0xWQQ?oc=5",
-          "ts": 1795874190000
-        },
-        {
-          "title": "Arch Manning should not sell his NFL Draft stock at a low point",
-          "source": "Yahoo Sports",
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQbGZKRmNzeVFTUG05NGxDdU16dDFTMXllWVJYNWNOMktQTUFjZG40bkZXbmljQTNheVd6YTU2YVBCWkJhLTN4UUZIbEFoVVBmNVppc19oWmZLemNzNkpPVDZNUjRvbGZQSHI2bEkyM0tSYkVxbUpPSUhlSEUwUHB0WVlZRVcwSGtuQ3NXU2pEV3haUjJQY1E?oc=5",
-          "ts": 1795871673000
-        },
-        {
-          "title": "NFL DFS, Week 12: Top daily Fantasy picks, lineups for the Sunday main slate",
-          "source": "CBS Sports",
-          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPMktPZVJBUTZBNndnUUNKR3AtUlAzUjY0XzhCQ1Y1UlNielI5VEV1Mmc5Ri04UzF0OXdTeGFJX05RczJpVy1zNEEyOE1Ma3pGSzRXNUpZQTkxX1ZnUGQ4WWxLSmN4a0RuRS0zWmgwUWE0THMxX0s3V3BmczQtUzhqdUxjd2drMV9KWmNmSDAtajNtblJkSFZfV1B6aXhRMnRfYk1ZSGtHWDVUelJLLUZ1WkVpQTdWbGlzMkhIa3d3bWh6dEhGajN4RF9KWWFmZVE?oc=5",
-          "ts": 1795871484000
-        },
-        {
-          "title": "“What an Absolute Loser This Guy Is”: NFL Analyst Takes Shot at Aaron Rodgers for Texting Al Michaels To Defend Himself Over Pat McAfee Show Appearance",
-          "source": "Yahoo Sports",
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOX1hjeHhuY0hwcGhPNUxmaTdsSnBUVmJDVTkxRGRwTVZCaVFYQTdiY2JzWXNEUnozMzdwMEZvR0hxa3ByQmYtV3E4eW13Q29ZVmQyZE55MFRYSy1wN0xtRUFsMVJoLVExQWVBNDhLd0NLbGJySTFUdVcyTEZrUVRfZjIwVGRJcWF5QlpN?oc=5",
-          "ts": 1795871128000
-        }
-      ]
+      "items": []
     },
     {
       "key": "tennis",
       "label": "Tennis",
       "items": [
         {
+          "title": "Spain Beat Great Britain 2-0 to Reach Davis Cup Final",
+          "source": "Dosya Haber",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPRTl5ZDRLeG9hVTFIYll2RVcyRDJFVUgxT0lKN0tLeDdYajlEdTdMd3NRT25jc0dwdmpYVG1GVTVBX2FpTVRZZC1DdWtERTdPelZKVEdnSGlQelZ2OFA5UlB1S2FMYkRuOVh3ekt3N3JJS2xFU2hFNXhYTWJsRXNvVDREV2VVYTc4X2RZbzFqbGx3VEc4Q0NzRmhNWnI?oc=5",
+          "ts": 1795878074000
+        },
+        {
+          "title": "Rafael Jodar Beats Cameron Norrie to Put Spain Ahead in Davis Cup",
+          "source": "Dosya Haber",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRERaa0FKWWcycnZ1d09OSnNfS1RTWHR6T1U2Q2RBOXZoVmRWWW5ON1VTM3pwdVkwNW1na2dUR3hwLTRZMXNrQWhuX3p1NHFYWmNqMDZsXzlTUmM2VUlUdHhhblVYNnRNd3lrakg2SnR2NGZGWThpWmpFcnV1em5fNjhJMm1MV0VtZmt2MjlySXd6UTgzS3JYcFpBdFhmZzhYYUhEc3VuMU15ZDU5?oc=5",
+          "ts": 1795877939000
+        },
+        {
+          "title": "Italiani in Campo (ATP-WTA-Challenger): I risultati completi con il dettaglio del 27 Novembre 2026",
+          "source": "LiveTennis.it - Il portale italiano del tennis",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNX1E3RzVJQkFDWE9VbGFEanJvMVQ2MG1sUVlYTFFGOXlWVHFjYmNIa0FhclpUaXFTclZxdUlxdzFQWFBOUTllTzdfc2F5YXB2ckctQlFpZEFacE9CUVc1emxKVFN6Q2NkZDN2OVQ0dmRNNnRFODV6RmF2VzBLVHkzTEJpSzdGbkhjaHRXOUVkNnJBNzlVSENUb0RQSjMxajFfOFJiWWM0S0RyWTlIbnlrYkJfa1VYeWwxdWZOT0FBOEQyTjYwUVpiX183eVgwc1U?oc=5",
+          "ts": 1795803240000
+        },
+        {
+          "title": "Great Britain Reach First Davis Cup Semi-Final Since 2019",
+          "source": "Dosya Haber",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNZHFGRkF1UWVPWW1JTXBFWERJNWFHdFpjSFo3MVZWSlNaMHNYSjNwdmloVDZ3Si1YZVRhbzJKSFJYVXdHVVBTTXE3T2JXSmZCUzJ0elRBVWh6d3Q0OF9LMGRwMFBTdXF6RDlCVFJYblZ0LU5jWlp0bVRHTHdvSE9jVGpkcUpTaHZFMTAxX1F6aG5wS1hkcjVVeGpBNk42ek1ZYUE?oc=5",
+          "ts": 1795741629000
+        },
+        {
+          "title": "Italiani in Campo (ATP-WTA-Challenger): I risultati completi con il dettaglio del 26 Novembre 2026",
+          "source": "LiveTennis.it - Il portale italiano del tennis",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNb2NmREQxYzNQQ1k1djJZSFVQYlVDMWFkTUJJOTVSaWcwV0ctc09yelF1dGJKb0M2clU3T2JCem5QQklaUS1FblI2QUswUEZTLVdZRHhDZEVnNUg1NVYzdXg1VVZNaGtzeWczOUFlT2VhZG41OElQeWkyNjlLcEZsbTNsN3B6SWxiMnl0T2ZlR0t2V3R2WjJ0NEVqYzRPMW50NUFfLVJnOExqRjVrMXhOZTZrVjVBdjMyRWRPRUdqRG81ZFFiQ2pVTGV1Q2I3X0k?oc=5",
+          "ts": 1795715760000
+        },
+        {
           "title": "Tennis Prize Money Tracker: Which Player Has Earned the Most in 2026?",
           "source": "Sportico.com",
           "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNR3lDUndqM0kyMkhKZEprbDEwaDJMMjY0WmRYUGphSjJEYWlOWVhMYVJjYmVrbXVOSUs3NjZNZXJzTFhGUlBjQWlKN3lTQWNzMUNEdHJKU2FNZ0xBRVkwV2JMdlN6Ri1UZHNqS1dnMC1JUHJPcVVIc2JHSDJpMzdZQW1pTVdUN1V0U3c?oc=5",
           "ts": 1795420800000
-        },
-        {
-          "title": "Tennis 2026 schedule, Grand Slam dates and tournament calendar for ATP and WTA Tours",
-          "source": "Sky Sports",
-          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPQmI5dmJjZUZRclhSTHlialVlTThiSy1BRlpTSmpOVUlvbnNOY3FXT0hiRWJ6NnRYQm1hYjVaZnJFSU9Ob3hFeHNxRHlrOWRuV3FTMEZWWFJXU0wyY3pQT0tzVGRaT3BFX0xTX1BpSnBFaDAyUWxaM2VDOTdJbEt3ZG5ESlM1TlBCSkw4MHk0a3A0RHk0Z2FSQUQ4TTd2Rm1qYWhva2VoZDRLOW1HNVBSS25QdVVpYi1XY1dOZ1pvSV9iNWk2ZEdJdFF3?oc=5",
-          "ts": 1794816000000
-        },
-        {
-          "title": "China Open 2026: Prize Money For Joint ATP/WTA Tournament In Beijing",
-          "source": "sports.betmgm.com",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPb295V1JqcmhOTGJXLW1faF9tcVVBSzg3SXRVSndFUHEzR1BaNVZEdUhsM0Q2ZjJEdnQxWVFRRmxJZ3VBUENxZG1EQWtxRl8wYzZZTXZIYnhKbkVvV0dFbXJncVRFQkx4V2YxdUhlXzNrSEx0dmpXWUR0aFpNY3pJbFVrRXpUcEY0SGEwWENB?oc=5",
-          "ts": 1791442800000
-        },
-        {
-          "title": "ATP, WTA Fall Asian swing should be scrapped",
-          "source": "Yahoo Sports",
-          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9pdUMxZHRxbGh1SzBmSzBFTTdXZGpad1VmdHNpOHJjOVlSVk8zRTBISTlBTlVubk9KRXhNUGNpTnJMODkxdFhCdjZvek5LaFdtS1ZFMVBJUnZwdWM2OVRNVmRfUkItQVlsQTZFMFBfRUlhWC1OY1puY2R4bTJuUQ?oc=5",
-          "ts": 1791270000000
-        },
-        {
-          "title": "Tennis 2027 events calendar: Grand Slams and top ATP and WTA tournaments",
-          "source": "Sports Tourism News",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOekZJcUdfVXoxQTVCNUxudzlXUUt3TVJzdDdEYmdjakpHVDhCZGNWcG9Ub2VjcWc1Uy0yeDZ1T3dnVzFYOWZvTEpleWpmR3pCTnhtc0h5UHF4eDgyWEVhVmRKdW05bElocFVudEVHckl3UTVmaUtIRXBmYjhGTnBnWmpKSQ?oc=5",
-          "ts": 1791097200000
-        },
-        {
-          "title": "Tennis antitrust lawsuit continues: Judge denies ATP, WTA and Grand Slam motions to dismiss - The Athletic",
-          "source": "The New York Times",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQa3N0UTVONHlDUklrb1lHRVRtUEtqV0JiTjEyUURZVWtFcHBxUDB5aEFxaHlKN2xHNkdYOXRNVUlCTWZxb0U2eEx6TTU4TkNnQUZvZE1RYzBsaExJSnp4Qmktc1gzMjBIX1FqYm9LdnVUeGExZ09KVnVua0E3ZFRJcS1tZEFBbzNLR21zU09TRkNidl95dzlBTlNGRkhPMlZjSkFYWjZtRFNkd3FCb0ZV?oc=5",
-          "ts": 1790924400000
         }
       ]
     },
@@ -132,40 +58,40 @@
       "label": "World Cup",
       "items": [
         {
-          "title": "Mexico’s chance for World Cup redemption is here",
-          "source": "The IX Sports",
-          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOWEt4RXVoV0ZaWUUtb1Bwa3ozLXFMZklZWmJ3Z2NKWFJPNnM3Si1HLXZDV1Q2ZHh5MEhOT1dXWVAxTVFfbkF2RVgwOXFzc1ViZnlPYkNyR0twTlhNbmx2ZzJQaEt6WW1yQk9RSjA3bjM1STBxb0RRM3pwV3pxX3NWU1dKRVNGZnV5b2xabmpSODdIRy1q?oc=5",
-          "ts": 1795875485000
+          "title": "Canada Secures Spot in the FIFA Women's World Cup 2027",
+          "source": "Netflix",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQcEtLVm1EaUo5VUVSR0RrVkR1TlRqV1ZlRUZJWFh2aE9HaXU1Vi1hdFhWVENsTVZsODdjWTRPeTc5S0NsdmZKdTRnMUlucXhmWmlxd0hjd1p0LVBjRzVRbllSWFJWZ2ZiMEJ5QUozVHY5YmtsWnhBWkZxZlU3TWpCSDZBMlMtMTVKQ1E?oc=5",
+          "ts": 1795905173000
         },
         {
-          "title": "USWNT qualifies for 2027 FIFA Women's World Cup with win in North Texas",
-          "source": "WFAA",
-          "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQUXIwLTBNNjFiMGlmcmg5eVFLNFVrNXJtRUNONFR6ZkI4SXZHRERzVU1tdFR6R3cxNU1kbDNIMGFfTjlBSFc2MkxlMW1JMXRVR1pBRG5GSG82aFNDbVd5RUV5MllDUUZHNTRuLVB6UnFqaDhkekpjenZROHEtNG5sWXdWaDVJc0FMUldla1hEaFR6dUtPQjhhOUp0RnZHaXFvZUd2bk1vQ2VWNnBmQWdhR19wMG5VeGZFdWVLMGZqeEtpSzFQcThmaXgwaklXQU9nWUJHb0dyQUNiVVNPMDl6UElVYWVmVWM?oc=5",
-          "ts": 1795875375000
+          "title": "IMPRESSIVE SHOWINGS: By Red Bulls Academy's Dieujuste, Betances in U-17 men's World Cup",
+          "source": "Front Row Soccer",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPSzlWVEJ5WFFmbmNCckZRRHQyN0JoenBITTFmZGNMNGp4ZlZtVUJJakhwU25scWFEZ1ZUeGVvUUR4QnMxdkdCZXFqMUtZQ24yUE5YWWRYa0Y0V09lb0dMWjJDOUFWd0dqQXhUb2trdU1ldEg4TElqNnNCa1dKNXBjZE96WHhzNGFLZGNET2pNX0paLVVRSjNPSHNvUTFBOTQzWmhTOHZIVl9GRGhqN0h2SmNiM2ZuOFhIbGpfNWtHT1BEcGVt?oc=5",
+          "ts": 1795903246000
         },
         {
-          "title": "Lauren Hemp, Jess Carter out of England's Women's World Cup playoffs vs. Ukraine",
-          "source": "ESPN",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPMS1NS24yZGFNY3Z2OE13cUdnRG1WbC01T3BWZmx1N2t3cndXeHBVZmJ4UXJ6U3Z5VzBINklRTkFlelhfYlFNYXh4d1MwU2hlWUxOQ1E1WXQ4eUJqT1NlblR0NUdRelhuOFJJTkZHcjliSzVrWmRLeEpYQzBEbjlGS2RqOEljMHdRV2NxdWl5QkxoZEd1ZEZhdjIwR0xvZw?oc=5",
-          "ts": 1795871400000
+          "title": "Two penalties punish Papua New Guinea in World Cup play-off defeat",
+          "source": "Friends of Football",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNTldhdEc3LTM0bDJFSEljQ0RJc21YZ2xDV1l0WXIxbkh4Z0hKclZnSmFKb0k2bkF1YnN3VU9WX2JoWHJYNUFHclBZZGpURFpHYWhNU3hxMnJ2eDBJa1ZBYlpfczVwMFVJalZRTW8tQlFtWTJWQmN2dGdEYklMMFB5VlQ3TEZ0aDBDRXNXa18xaG5HWjNNdk1aZEkzQ1ZKSnNlU3dkazN4OW5ILVdpYmo5VEl6dzM?oc=5",
+          "ts": 1795902214000
         },
         {
-          "title": "Jamaica and USA Qualify for 2027 FIFA Women’s World Cup",
-          "source": "OneFootball",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxONFZDczdZQ3czSnNUMTdsbTNvR3lGMHhRNzJfY2Zqc3BEVFBfLU1UN2dSTjR0SHI1QTk1bEczMXpGUXItbk9xY2FCX2FsM0k4SURkR0laMXlCSkRtQ1d6OUc2WGotdHNOc1oxVXNMS050alRwczZHMUs1N0hWeDhwTWhuWk1vaVJ5TzRXLVU2Z3hkZF83U2NOZTVsOA?oc=5",
-          "ts": 1795868298000
-        },
-        {
-          "title": "Ashley Sanchez gives Emma Hayes plenty to consider as World Cup preparation begins in earnest - The Athletic",
-          "source": "The New York Times",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNbERqS0YyNkE3UzJOVHZ6NGNuZm1jeEpPTXFfRWlOd0tDZW9zVEZOVGtJbHJhaFk4OHYyQ2dwQjdoOUU1WUdSVjE0UzRTSWFJRGtLVndTWlRmSWRLSkJyYlB3MUZIcFZPaldEY0hoYUJfQXNDc0Fzc3EySVJKMWhOaG8yd0JHdFljVm5VUk1UWWk3amE2Ri1Pc0xzTmhFUXJ4QXdkVENHSFpTcm1iYkE?oc=5",
-          "ts": 1795867375000
-        },
-        {
-          "title": "Barcelona’s La Masia connection stealing the show at the U-17 World Cup",
+          "title": "Malagò row with Players and Coaches association: ‘They didn’t want Mancini for Italy’",
           "source": "Yahoo Sports",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOT1VkM1prT3hmTnVybWZuRDBFVkM2N0ZVRGthNzJfN3luWUNzNVNrSm1yd1JNY0xyVmRUU0g3X1k5N251ZlFOa0h4aGROUWxQZG8tZWotWjBxNjNiVy1mdWt0VmRCRktld2huZm9FNnFHRk5WSEJUU0dxdEl4LTUtZ3NnLUpwcHQwOU1PQ0dKNmRPWDhyaHdzQ0hR?oc=5",
-          "ts": 1795863600000
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOM1JUTUhjNnBZNkp4V2NPWlpsTEQxMTJFWUFKam43QXF5WHJKUlhCcENrUkJuTnNNNTVtMnVPdG5DbW5UY3dFYU1PeWJMXzVqYWl1S0hOT2FJem1mMlplVGJtazgyU1praTZ6eDlxMmtOMEpvakRUVkp2em5GNFFtdnF3bU1YNEVLOGxWNjRRdDRzUGVQNzJLWg?oc=5",
+          "ts": 1795901220000
+        },
+        {
+          "title": "Canadian women’s soccer team secures Olympic, World Cup berths after defeating Panama",
+          "source": "CBC",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNcGxpZWdETmN4ZWpzaU9LZ0ZFdy03LTdSX1ZTdWJFSHRhZ2h1REdQT2FKLVFfWktxWG14QlZuRmZkdUFoYmtKZVRrY0R2U08xZDJEVTVNLXl0Zi1IOWtwaWVtZi1EMHNCd3BlNjNXSjFTVGItYmFTb0tLOUNxUFlFV1hkc1VQd0pKU01Fb0VISFVuRkNFZXhScEdKbjlxMVJhZ2x3Y0xB?oc=5",
+          "ts": 1795901083000
+        },
+        {
+          "title": "USWNT Finds Its Finishing Touch in Eight-Goal Performance Against El Salvador",
+          "source": "US Soccer",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOYUFuSU9SeVZpdXFDX0x4YlNpYXlTNTNiSWJmMmF3VXZHcDFYbmZhdEVMM3VwSlVqYmZVUm5GRzJTYlZsOG5QMXRCRlFEU3lBZUl0WldzVFdJeDRqclU3YkZMcUVJa2FiR09ld0MxQUszc2Jvdm0wX3N5TldlSHJWVWFORUhzejFkbk1VQWV1azRnR0RyMURuWEpWTDMyLWN6bk5vd0Itb2NLRHVlazZ6Tg?oc=5",
+          "ts": 1795900323000
         }
       ]
     },
@@ -173,6 +99,12 @@
       "key": "macro",
       "label": "Macro",
       "items": [
+        {
+          "title": "Steady US Job Growth Set to Keep the Fed’s Focus on Inflation",
+          "source": "Bloomberg",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOWFZHUS1tZm51Tm9uSVRDODVGVHFLRWduTjdZMEJQRFpOQW9hSnJweE0yNnJpUlpzal9jblpZNEpBbUUxbDVmTkstZF8yWHlqRG5VSmFpQmlhTzZuTlhtZzhEN0RhM1dSOHlMTkFDRnpEUklna29Rb05KRHB4UDJ2MzFYWWJMXzk0NWdkNEl6QkstUENtbEV3NFF0a1duRlNZRWNRMWFtNUZvT3ZYZEhGcHVn?oc=5",
+          "ts": 1795899600000
+        },
         {
           "title": "What is the relationship between inflation, interest rates, and economic growth, and what does it mean for the new Federal Reserve chair?",
           "source": "Equitable Growth",
@@ -202,12 +134,6 @@
           "source": "Kitco",
           "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOWmliMWpYM1hKcjFZem5ydWw2aTBJZ2pOblE3YWFKcWdwejRfR255RnNjUFV3Z29mVkRYLXdHMHZYR2I4bXBseHE0VXBNN19qV3dxb0RBZzY1OG1yUkpfNlNjMHZVazNLSmxPUUJoOE1EMVM5d1YwMjlrUkRSazFsbjUySHRVWEdB?oc=5",
           "ts": 1795822263000
-        },
-        {
-          "title": "Slow and Steady Could Win the Fed’s Next Hiking Cycle",
-          "source": "Dividend.com",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNR0t1Vl9qTmp4cW5NQUVLUDhpd1hjd0JKNGk1SzFNR09oQm83V1VaVlBuRmNKMTFHbGl4YURlT2p0YjZDam91Ui1qc2pOOUpSSE9jU3VfVXFtM2xFUXJ2bmFLZ2ZFZ214cVMtUnp0SXVBX0J0WkVxbE9LQVdqWktYaGJMYXE0WE8wSXhGaGVUY2RJbXViUUV0bA?oc=5",
-          "ts": 1795816958000
         }
       ]
     },
@@ -216,40 +142,40 @@
       "label": "Markets",
       "items": [
         {
-          "title": "One Day Left: The S&P 500 Needs a Huge Monday to Avoid Its Worst November Since 2008",
-          "source": "24/7 Wall St.",
-          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNdWczb3pQRmExZVZ1NGp0S1ZSWDk5Sm9VYjZFQVJjQ0g2TS1TT2VqMUtxdUcxdzJ4d3ZLMjN3REVEOGtlVDJ6amtVOVlGNDR3SnE5UEV1ei1oYWZUeXd6T1J0emV3Ml9SVjhlc3huODdPV1N0ZTlfNVFBOVI0RHIxUDQtZjMtWnYxemYxMTRUYjdoRE5pbVJCTHBNU2hTdVVJcmF3M0dMU1k3SkhaNDl5NmRNRU9nX1dMbFFZYjJuQnk0dVJ2?oc=5",
-          "ts": 1795869480000
-        },
-        {
-          "title": "The Stock Market Just Dropped Into a Correction. History Is Crystal Clear About What Happens Next.",
+          "title": "VOO and VGT Cost Almost the Same. They Behave Very Differently.",
           "source": "Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNRURQM3R3YUhxYmhJQm9vV2FUb0ZrMWZMeG85cVREc3kzOFZfTXRHbkE0Tkg5dENRYWxWU3lwelpLaVVzZENEbXNrUkpPWlJkOExmQ2JQYTFyV2diY0QtRkFvcXhQbEpBQVdaOWdYNFhvOS1rMVJCM3hNNXZkbERhbW9EYUpIR2Ntc005U284RlpFbG9hMjNtUmRqMkItU0Q5X3o0?oc=5",
-          "ts": 1795865522000
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQTV9KaTMzY1FWcDBsWDYzQjdNcWdZWUlRemlycHZ0LS1mYTVQN01VNXR4Nm5JRjNGajItUW95amgxSzlMQ0lYU0NJb0tZMnBVejdfWWtBNk9WemxuTjdZa08wTHlEUHVRQkZJdUtFMzF5RkJXWWg1NTRvNDBiSnRLZUlGcXZydlFlSEJVTVRWa2o5YTA?oc=5",
+          "ts": 1795898342000
         },
         {
-          "title": "The Stock Market Just Dropped Into a Correction. History Is Crystal Clear About What Happens Next.",
-          "source": "The Motley Fool",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPeVBmVUJ1Wnk2Sk9lbXd1TlNjaXBBX2ExY2tPTzBMR2N2UUhGZC1wT0ZsMTZON3VOMFhHY01icHc4STg4TC16Ym5USnVPVmhiSUVFWEliYXVMYmxLSGpRbHJtWGlNaWQzYmlIYXNic0NLV0tLTlB5WjJhRmt1YUJIMGE0cmZPTmctNWhaWjF0NERFenJvV2xJ?oc=5",
-          "ts": 1795864322000
-        },
-        {
-          "title": "S&P 500 Market Correction: 3 “Safe” Stocks to Buy Now",
-          "source": "The Motley Fool",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPUFU2TWsydjZTZmE0bWtNMzJQaG1vMmdwRkhIams0MmJhbWxzMGVOT01adjk3Z1hsTjdRcUc3dUxBems3c0xIc1E2aGVNbXgtcHFzVmM1ZUhRdE11S3liRXNjMHhEOG9JbUk0LXdFN1FKNW9yN05meFNnalBudXBIZEJOd3d4cEdLVmpPY0dvZlJLdkRhTmhaVW5JZF9SQQ?oc=5",
-          "ts": 1795860122000
-        },
-        {
-          "title": "A $500,000 Stake in VOO Lost $41,700 in the S&P 500’s Worst Week Since April 2025. Since 1950, Buying After a 10% Drop Has Returned 15% on Average a Year Later",
+          "title": "If a Bear Market Is Coming, This Is Warren Buffett's Time-Tested Strategy",
           "source": "Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQTXFkNERBMEFwZzIxaTNiMXlVMjBWdHJxNS1HYWRNcWo0dWxVeWc3ellDY1d3VzROaEdySTYwUnhFd3V3SU5DUWZWeFZRU3l3aEEwNVpXeTdRWmlCUXdqdjZ0ck4xcEVGSElFdXVrWHVyUXVORzBGZnp4NGY2SnVNeFQxRmdrX2VheHVsVW9HZkY?oc=5",
-          "ts": 1795858126000
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOd3hCZVVUbVBPSDk1UzRDLW9aOERyczM0bm13UUp5NGZLelNPOVpNVW0xWERKN2RlYTExU2FpMURfa2kteHRCckptbWpZWThFYkJPTU83dnpsQzhYbFB2M3FHd2M1ZHZGdmlaVGlvTmxHcy1weWJYYnVhaWdPMjJZV282ZWs1Y0Vud3NjcnpqVk9KV3J1Z0w0ZWdMUUs1SlRS?oc=5",
+          "ts": 1795895761000
         },
         {
-          "title": "A $500,000 Stake in VOO Lost $41,700 in the S&P 500's Worst Week Since April 2025. Since 1950, Buying After a 10% Drop Has Returned 15% on Average a Year Later",
-          "source": "24/7 Wall St.",
-          "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxPMDNNaWhVcU4wNGdhazdsVXpRc0ZpMVk5Ym1VTXE3cG9YQnhSNDdSQVlzRkZxSE1GRXc5UFNnd1JqSjJXSlFidUpIYnVNSHNPU3dUWEJHSUppeDNqeHkxVE5tbmtaZUNmWDVlMzFpN0kwWDBNeW1uZmk5aUt1TGtvT1UyZE5JNDFmNzY3SENJN2ZHTmFvMU1UTllhYVowOGtwdE1fZzJxQTB0b19EaFhEQXF6Q2ltMTJ0QXhlZ2doV3hLZERVeUI3U1NENzFIazd0LUNXcUQtdUxoemh1Uk1yVTFLS01nRkxLbkJja2ZSWkVZMk9kYzZCbm53aXktX3lSSHNQM2ZZOGRrZ01aVmw3TXhPWmpxUzR1SHFWTk9YU0tabVk?oc=5",
-          "ts": 1795858080000
+          "title": "Is JP Morgan Chase & Company Stock Underperforming the S&P 500?",
+          "source": "Barchart.com",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPN2hxQk1zbDBGYi1zWnJ4aDlZRmRHdWFURUQ0aC1zTnNrMHljMy1sUktWWFhfa3BCR0xvaDZveUxZVkdDRUNES0dNczg2OXZzNnphb3BIYUdVS2JCeHFqV29IUVdVN2xTZkhBdXdFZDlGdzNiVWNwUS1YMnVmeUZJTk85R0pCTTFaUkppS2UwQUdnaDM0X0JyRUtjOHZTQ0o1THlFR2VUOA?oc=5",
+          "ts": 1795893611000
+        },
+        {
+          "title": "Walmart and Costco Are Beating the S&P 500 and Nasdaq This Year. Here's the Better Buy for 2027.",
+          "source": "The Globe and Mail",
+          "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQUVMwRWpXaWd3NVlvTVF6OS1iMEMwd1FkZHRmdk93LXgwNkF5S214ZlZsQlF1T19EbjN5TlFEV3ZQQmZlUGVLTWlSZjIwd3oyaHJ3LUhJZThWTnB1dXBnSEVET2dHajJjNHU5bVpYeHRtUmNJMG9qSG94ODJ2QVZPOHJHdzBnYzRrQUYxeTJYR1dpMko2VUNReFpPVkg0WUh6ak52WElIYnVKOU04WnZGMGJydU0zQkRCa3lsaktWN1lIS3VBb1BHS2hlUzYyUS1FVV96RGFMeml6N0FPbkUzSWMteFVEc0R6MDJnb2FHTEVaQkhyT2tKY21kQ3RaWTJ5SjNwcV9samc?oc=5",
+          "ts": 1795889289000
+        },
+        {
+          "title": "Can the Nasdaq and S&P 500 Recover in December? Here's What History Suggests",
+          "source": "Coinpaper",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOSDB1VGxrbzN2UEJ2Y0pKT1VPOU1rZmxxQmhYUkd1R3BQMU9xUXo2RDlqcC1Ba0VMZXk4Q3M2d1ROSXUtTkZxVU44TXNzbXlIQWZIVU5LcFpPVjdKRFd6ZUs2Q1ZzYXV4WG91MGhKMXQwVExaV3JYbkstalA4LXZ3cGJzSXZoOTRsSGtReE9sTFd5TzhXZTJMXzh6V3BLZU5wN1Z3eTlwdUd6RkE?oc=5",
+          "ts": 1795888886000
+        },
+        {
+          "title": "Walmart and Costco Are Beating the S&P 500 and Nasdaq This Year. Here's the Better Buy for 2027.",
+          "source": "The Motley Fool",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNZTF2Sm5MQVhiRTFHNDhFOGEwckxreXRSeFVKVDFyRTJBY1RFTklwendPMmtFc3dnbGlGUUJSXzNqWkVLa0dGU0RUYjVGMTRxTEZJdkJXOXYxdGo4OFYzejZPLWpSWDJhWERUc0V6eXdLam5nbVdnMU9uNEc2UWd0REdvWGdSaHpOUTh6R0o2cFRKVlhYeWNibUtsc3AxQUtGWkljMmlMc3Jndk0zYVJBN2VZR2FscGhNd1NYVEpKS01jeUJGYUVqVE8xWXl6dngw?oc=5",
+          "ts": 1795887902000
         }
       ]
     },
@@ -282,16 +208,16 @@
           "ts": 1795462935000
         },
         {
-          "title": "In cancer drug development, the spotlight shifts onto Erasca’s KRAS-targeted treatment",
-          "source": "STAT",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOR3pZYjRzY09MREJnc2tNNzRId2IxM2xQUHU5NjVGdXFoOVlkazFFcWRQNEVoaDN5cVk3Q2prbzVsQzZMMmJtNkRPNGRZVzF2SFZpYkFZLUJKcGN2eG5fU3ZiV2Zta2R3UXd1SWp6OWZIaWpFdjJVSlJOTHJZenVRUHF5QVYtcWgxRHRWOFFoTEd6QU1DQnI1SWVR?oc=5",
-          "ts": 1795075200000
-        },
-        {
           "title": "Q3 Healthcare Report Cites Federal Research Cuts and FDA Staff Losses as Pressures on Biotech",
           "source": "Applied Clinical Trials Online",
           "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQSmtMY0Z3cS1ZQ0FfaW1DbnpZdDJKdHE5X21sWmRHcVNGTlFqRXNQUE9Yc1lJTWV4QVVPRG9Jc3pBLUd5Z1U1SGZJSzhUeFlPLThwUVpLd1RhVkRLNUpoM1JGdzl4RXRER0dIMGlHUlVNQldsbXpVcGFYSldPeXR3MDE1NVZmX1BhOEdmdnNzR25vM21lNk5wUFBOcXo1VHZtZDZsaFZDTWFNa3FMSS1GNTVCTkFiMXdnRV9xOWc3N1VIeGMxeGY0STNOb1I?oc=5",
           "ts": 1795030017000
+        },
+        {
+          "title": "Sellas’ experimental blood cancer immunotherapy reduced risk of death in clinical trial",
+          "source": "STAT",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPeS0wYzFpWVF6bzNsZzRnWGlNYnFfWnQ0LWdXVi1lZGFUQlBhN2ZrNi0yMzZVQWY1Z2lzRnU3SHFveFh4ZVctVE83MkIwVFJJUFQtSGpRMTZvaWF0SnV1eDVadExIVHpmM1NiTDdkR1FodU9yQ3RWbmZyVlIteWpHX2daRTdFSGFnMHhJVE04d1ZnTjJqbDhGV0ln?oc=5",
+          "ts": 1794902400000
         }
       ]
     },
