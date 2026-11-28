@@ -1,85 +1,51 @@
 {
-  "updated": "2026-11-28T00:46:05.862Z",
+  "updated": "2026-11-28T14:39:50.561Z",
   "withNews": [
     {
-      "question": "Will Bitcoin reach $62,500 in November?",
+      "question": "Will Bitcoin dip to $58,000 November 23-29?",
       "topic": "Markets",
-      "url": "https://polymarket.com/event/will-bitcoin-reach-62pt5k-in-november-2026-from-november-23",
-      "yes": 26,
-      "change24h": -25,
-      "vol24h": 140039,
+      "url": "https://polymarket.com/event/will-bitcoin-dip-to-58k-november-23-29-2026-from-november-25",
+      "yes": 42,
+      "change24h": -13,
+      "vol24h": 24919,
       "headlines": [
         {
-          "title": "Knicks on the Court: Sunday, November 25 vs. Cleveland Cavaliers",
-          "source": "NBA.com",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOYW9FcVp2UGVoYjZ4QmtwRDNjQ1RNTGlJSjM0c3ZxV1BxZzdzMUNSZUxwTTFyX2dDcG44U1FjcFpTbjJVUDlLWGFfRkZhZmxyeUUtNGt3Y0RxY092ZFNrRWdCUnVsVmVtQWEyRFdBa1VmazRrXzhBajJTY214aVZtRHl6SmNrSUc4SVBwYTEyc1RjM05XTE9HSHJtTQ?oc=5",
-          "cat": "NBA"
-        },
-        {
-          "title": "Celebrity Row: Knicks on the Court: Sunday, November 25 vs. Cleveland Cavaliers",
-          "source": "NBA.com",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNMVhxTGxvTmliMlc2R3c0QnhqZ3U2MVNQT3c2MU5lQkt6aVBuc2VlLWtkcU80M0VURnJYd3hWOXh4T3UzOVVTSEVuYVo5X1pIU0tUS0Z4WElBWDZQenEwNjZLV3VuaEVXalFFYkZiaDZ0c1M5bVpvOFhoODdYV3MzX1FIS25XeXVGOEhrYTBSdVlWUjQwVlpYbVJjRjl2LTNDSExGY2VpVTdhQ0pERlE?oc=5",
-          "cat": "NBA"
-        }
-      ]
-    },
-    {
-      "question": "Will Ethereum reach $1,800 November 23-29?",
-      "topic": "Markets",
-      "url": "https://polymarket.com/event/will-ethereum-reach-1800-november-23-29-2026-from-november-23",
-      "yes": 6,
-      "change24h": -19,
-      "vol24h": 11358,
-      "headlines": [
-        {
-          "title": "Knicks on the Court: Sunday, November 25 vs. Cleveland Cavaliers",
-          "source": "NBA.com",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOYW9FcVp2UGVoYjZ4QmtwRDNjQ1RNTGlJSjM0c3ZxV1BxZzdzMUNSZUxwTTFyX2dDcG44U1FjcFpTbjJVUDlLWGFfRkZhZmxyeUUtNGt3Y0RxY092ZFNrRWdCUnVsVmVtQWEyRFdBa1VmazRrXzhBajJTY214aVZtRHl6SmNrSUc4SVBwYTEyc1RjM05XTE9HSHJtTQ?oc=5",
-          "cat": "NBA"
-        },
-        {
-          "title": "Celebrity Row: Knicks on the Court: Sunday, November 25 vs. Cleveland Cavaliers",
-          "source": "NBA.com",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNMVhxTGxvTmliMlc2R3c0QnhqZ3U2MVNQT3c2MU5lQkt6aVBuc2VlLWtkcU80M0VURnJYd3hWOXh4T3UzOVVTSEVuYVo5X1pIU0tUS0Z4WElBWDZQenEwNjZLV3VuaEVXalFFYkZiaDZ0c1M5bVpvOFhoODdYV3MzX1FIS25XeXVGOEhrYTBSdVlWUjQwVlpYbVJjRjl2LTNDSExGY2VpVTdhQ0pERlE?oc=5",
-          "cat": "NBA"
-        }
-      ]
-    },
-    {
-      "question": "Will Ethereum reach $1,800 in November?",
-      "topic": "Markets",
-      "url": "https://polymarket.com/event/will-ethereum-reach-1800-in-november-2026-from-november-23",
-      "yes": 11,
-      "change24h": -18,
-      "vol24h": 29016,
-      "headlines": [
-        {
-          "title": "Knicks on the Court: Sunday, November 25 vs. Cleveland Cavaliers",
-          "source": "NBA.com",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOYW9FcVp2UGVoYjZ4QmtwRDNjQ1RNTGlJSjM0c3ZxV1BxZzdzMUNSZUxwTTFyX2dDcG44U1FjcFpTbjJVUDlLWGFfRkZhZmxyeUUtNGt3Y0RxY092ZFNrRWdCUnVsVmVtQWEyRFdBa1VmazRrXzhBajJTY214aVZtRHl6SmNrSUc4SVBwYTEyc1RjM05XTE9HSHJtTQ?oc=5",
-          "cat": "NBA"
-        },
-        {
-          "title": "Celebrity Row: Knicks on the Court: Sunday, November 25 vs. Cleveland Cavaliers",
-          "source": "NBA.com",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNMVhxTGxvTmliMlc2R3c0QnhqZ3U2MVNQT3c2MU5lQkt6aVBuc2VlLWtkcU80M0VURnJYd3hWOXh4T3UzOVVTSEVuYVo5X1pIU0tUS0Z4WElBWDZQenEwNjZLV3VuaEVXalFFYkZiaDZ0c1M5bVpvOFhoODdYV3MzX1FIS25XeXVGOEhrYTBSdVlWUjQwVlpYbVJjRjl2LTNDSExGY2VpVTdhQ0pERlE?oc=5",
-          "cat": "NBA"
-        }
-      ]
-    },
-    {
-      "question": "Will the US federal government take a stake in NVIDIA Corporation?",
-      "topic": "Macro",
-      "url": "https://polymarket.com/event/will-the-us-federal-government-take-a-stake-in-nvidia-corporation",
-      "yes": 26,
-      "change24h": -17,
-      "vol24h": 27941,
-      "headlines": [
-        {
-          "title": "S&P 500 Eyes 7,295.60 as Nvidia CEO Reinstatement and Tech Rally Test Buyer Conviction",
-          "source": "FXEmpire",
-          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOQjRvcTdzQTZ5ZVV0S1pKU3k2TFJGQjVtTENZXzB6UWpoc0RPaEt0WWU3OFh0ZGNXOGN4SGUtUElfLXMzU1J1STA5dk11WnhPc0Fwa2JFNHJ5U1ZWY3k0bnhJdG85UjRUcFVScURBN2hJS3NtMC0zcXd5NVJLWGhYb21OQXdjdTNvVS1IczRuUURBejJhdFVuWnRNaGYybU1yOGIzT2pNODQ2elF1V1ZsSHF1cktzZEpPdlptVGg5LURncGppN2dEVllMSkpsdUct?oc=5",
+          "title": "One Day Left: The S&P 500 Needs a Huge Monday to Avoid Its Worst November Since 2008",
+          "source": "24/7 Wall St.",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNdWczb3pQRmExZVZ1NGp0S1ZSWDk5Sm9VYjZFQVJjQ0g2TS1TT2VqMUtxdUcxdzJ4d3ZLMjN3REVEOGtlVDJ6amtVOVlGNDR3SnE5UEV1ei1oYWZUeXd6T1J0emV3Ml9SVjhlc3huODdPV1N0ZTlfNVFBOVI0RHIxUDQtZjMtWnYxemYxMTRUYjdoRE5pbVJCTHBNU2hTdVVJcmF3M0dMU1k3SkhaNDl5NmRNRU9nX1dMbFFZYjJuQnk0dVJ2?oc=5",
           "cat": "Markets"
+        }
+      ]
+    },
+    {
+      "question": "Will Bitcoin dip to $57,500 in November?",
+      "topic": "Markets",
+      "url": "https://polymarket.com/event/will-bitcoin-dip-to-57pt5k-in-november-2026-from-november-25",
+      "yes": 43,
+      "change24h": -10,
+      "vol24h": 40320,
+      "headlines": [
+        {
+          "title": "One Day Left: The S&P 500 Needs a Huge Monday to Avoid Its Worst November Since 2008",
+          "source": "24/7 Wall St.",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNdWczb3pQRmExZVZ1NGp0S1ZSWDk5Sm9VYjZFQVJjQ0g2TS1TT2VqMUtxdUcxdzJ4d3ZLMjN3REVEOGtlVDJ6amtVOVlGNDR3SnE5UEV1ei1oYWZUeXd6T1J0emV3Ml9SVjhlc3huODdPV1N0ZTlfNVFBOVI0RHIxUDQtZjMtWnYxemYxMTRUYjdoRE5pbVJCTHBNU2hTdVVJcmF3M0dMU1k3SkhaNDl5NmRNRU9nX1dMbFFZYjJuQnk0dVJ2?oc=5",
+          "cat": "Markets"
+        }
+      ]
+    },
+    {
+      "question": "Will the price of Bitcoin be above $64,000 on December 1?",
+      "topic": "Markets",
+      "url": "https://polymarket.com/event/bitcoin-above-64k-on-december-1-2026",
+      "yes": 7,
+      "change24h": -7,
+      "vol24h": 17407,
+      "headlines": [
+        {
+          "title": "US Third-Quarter GDP Revised Up to 4.3%; Inflation Still Above Target, Odds of a December Fed Rate Hike Near 99%",
+          "source": "BigGo Finance",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBIcnVrX3Vnb29aWG1Pb3ZjdVlJeVhFV3k3bVJ0YkF6bk1Sa2lKSEhxWEJSdnItLTVUWnhBM2E3MFl1SFozTUJHZjFVRU80QzZPRlJlWFQxY1lJbjYtQnZaNS14TGRhMmRIcTlvZEFNMVhRcmc0WEE?oc=5",
+          "cat": "Macro"
         }
       ]
     },
@@ -87,100 +53,107 @@
       "question": "Kimberly Powell announced resignation or removal by November 30, 2026?",
       "topic": "Macro",
       "url": "https://polymarket.com/event/kimberly-powell-announced-resignation-or-removal-by-november-30-2026",
-      "yes": 2,
+      "yes": 1,
       "change24h": -3,
-      "vol24h": 20183,
+      "vol24h": 18927,
       "headlines": [
         {
-          "title": "Knicks on the Court: Sunday, November 25 vs. Cleveland Cavaliers",
-          "source": "NBA.com",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOYW9FcVp2UGVoYjZ4QmtwRDNjQ1RNTGlJSjM0c3ZxV1BxZzdzMUNSZUxwTTFyX2dDcG44U1FjcFpTbjJVUDlLWGFfRkZhZmxyeUUtNGt3Y0RxY092ZFNrRWdCUnVsVmVtQWEyRFdBa1VmazRrXzhBajJTY214aVZtRHl6SmNrSUc4SVBwYTEyc1RjM05XTE9HSHJtTQ?oc=5",
-          "cat": "NBA"
-        },
-        {
-          "title": "Celebrity Row: Knicks on the Court: Sunday, November 25 vs. Cleveland Cavaliers",
-          "source": "NBA.com",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNMVhxTGxvTmliMlc2R3c0QnhqZ3U2MVNQT3c2MU5lQkt6aVBuc2VlLWtkcU80M0VURnJYd3hWOXh4T3UzOVVTSEVuYVo5X1pIU0tUS0Z4WElBWDZQenEwNjZLV3VuaEVXalFFYkZiaDZ0c1M5bVpvOFhoODdYV3MzX1FIS25XeXVGOEhrYTBSdVlWUjQwVlpYbVJjRjl2LTNDSExGY2VpVTdhQ0pERlE?oc=5",
-          "cat": "NBA"
+          "title": "One Day Left: The S&P 500 Needs a Huge Monday to Avoid Its Worst November Since 2008",
+          "source": "24/7 Wall St.",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNdWczb3pQRmExZVZ1NGp0S1ZSWDk5Sm9VYjZFQVJjQ0g2TS1TT2VqMUtxdUcxdzJ4d3ZLMjN3REVEOGtlVDJ6amtVOVlGNDR3SnE5UEV1ei1oYWZUeXd6T1J0emV3Ml9SVjhlc3huODdPV1N0ZTlfNVFBOVI0RHIxUDQtZjMtWnYxemYxMTRUYjdoRE5pbVJCTHBNU2hTdVVJcmF3M0dMU1k3SkhaNDl5NmRNRU9nX1dMbFFZYjJuQnk0dVJ2?oc=5",
+          "cat": "Markets"
         }
       ]
     },
     {
-      "question": "No change in Bank of England’s interest rates after December 2026 meeting?",
+      "question": "Kimberly Powell announced resignation or removal by December 31, 2026?",
       "topic": "Macro",
-      "url": "https://polymarket.com/event/no-change-in-bank-of-england-interest-rates-after-december-2026-meeting",
-      "yes": 21,
-      "change24h": -2,
-      "vol24h": 10971,
+      "url": "https://polymarket.com/event/kimberly-powell-announced-resignation-or-removal-by-december-31-2026",
+      "yes": 14,
+      "change24h": -1,
+      "vol24h": 20445,
       "headlines": [
         {
-          "title": "US Inflation Hits 3.8%: Will the Fed Raise Interest Rates Again in December?",
-          "source": "TradingView",
-          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOUFhyYVF6clphakpIUWg4aUl3d3p2YnhYek5IZlhLMEQybmpsTUFrazRhUzhYVzJYM3FpVDBRVkV3ZkwyNDIwZDVDdkx6d1ZKQlF4TnpGakxOOE00SEJYbUM0LWxlWk43UGZoUFJQMmFWUmExb19oVXhtZGFUaUJWdzFSdUVkMmtWWURZbXJmMUFoaDFjTW1wcG1zekJvTENIN0hodlV2WG5ubVI1RzROeTFXc0hQNlNYSzQ0REpQa3A5enpxaGZvZ3kxMklJZw?oc=5",
+          "title": "US Third-Quarter GDP Revised Up to 4.3%; Inflation Still Above Target, Odds of a December Fed Rate Hike Near 99%",
+          "source": "BigGo Finance",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBIcnVrX3Vnb29aWG1Pb3ZjdVlJeVhFV3k3bVJ0YkF6bk1Sa2lKSEhxWEJSdnItLTVUWnhBM2E3MFl1SFozTUJHZjFVRU80QzZPRlJlWFQxY1lJbjYtQnZaNS14TGRhMmRIcTlvZEFNMVhRcmc0WEE?oc=5",
           "cat": "Macro"
         }
       ]
     },
     {
-      "question": "Will New York Knicks win the 2027 NBA Finals?",
-      "topic": "NBA",
-      "url": "https://polymarket.com/event/will-new-york-knicks-win-the-2027-nba-finals",
-      "yes": 9,
-      "change24h": 1,
-      "vol24h": 33274,
-      "headlines": [
-        {
-          "title": "Knicks on the Court: Sunday, November 25 vs. Cleveland Cavaliers",
-          "source": "NBA.com",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOYW9FcVp2UGVoYjZ4QmtwRDNjQ1RNTGlJSjM0c3ZxV1BxZzdzMUNSZUxwTTFyX2dDcG44U1FjcFpTbjJVUDlLWGFfRkZhZmxyeUUtNGt3Y0RxY092ZFNrRWdCUnVsVmVtQWEyRFdBa1VmazRrXzhBajJTY214aVZtRHl6SmNrSUc4SVBwYTEyc1RjM05XTE9HSHJtTQ?oc=5",
-          "cat": "NBA"
-        },
-        {
-          "title": "Celebrity Row: Knicks on the Court: Sunday, November 25 vs. Cleveland Cavaliers",
-          "source": "NBA.com",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNMVhxTGxvTmliMlc2R3c0QnhqZ3U2MVNQT3c2MU5lQkt6aVBuc2VlLWtkcU80M0VURnJYd3hWOXh4T3UzOVVTSEVuYVo5X1pIU0tUS0Z4WElBWDZQenEwNjZLV3VuaEVXalFFYkZiaDZ0c1M5bVpvOFhoODdYV3MzX1FIS25XeXVGOEhrYTBSdVlWUjQwVlpYbVJjRjl2LTNDSExGY2VpVTdhQ0pERlE?oc=5",
-          "cat": "NBA"
-        }
-      ]
-    },
-    {
-      "question": "Will the Denver Broncos win the 2027 NFL league championship?",
-      "topic": "NFL",
-      "url": "https://polymarket.com/event/will-the-denver-broncos-win-the-2027-nfl-league-championship",
-      "yes": 5,
+      "question": "Will the Fed increase interest rates by 25 bps after the January 2027 meeting?",
+      "topic": "Macro",
+      "url": "https://polymarket.com/event/will-the-fed-increase-interest-rates-by-25-bps-after-the-january-2027-meeting-20260729233815506",
+      "yes": 54,
       "change24h": -1,
-      "vol24h": 13952,
+      "vol24h": 16817,
       "headlines": [
         {
-          "title": "Broncos-Steelers report card: Disastrous Bo Nix showing leads to blowout loss on Black Friday",
-          "source": "The Denver Post",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQQmJlcE9LTEhzVnRSTUVZQ0VtVEFDeXQtb1dWN0NsSkg5YzVhSVhJbUtPYldvTGV4cEYteEdXMnRadUFCSS1NMlE4Nzg2VHZ2Z09lZllXcWFDZF9iS2ZzY016SVE0WUk0ZFVnWkVkejFfRUVmRDF5WTVZVnVUNlNVM3BWcE9hbGFrdzZ6UVMtZw?oc=5",
-          "cat": "NFL"
+          "title": "US Third-Quarter GDP Revised Up to 4.3%; Inflation Still Above Target, Odds of a December Fed Rate Hike Near 99%",
+          "source": "BigGo Finance",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBIcnVrX3Vnb29aWG1Pb3ZjdVlJeVhFV3k3bVJ0YkF6bk1Sa2lKSEhxWEJSdnItLTVUWnhBM2E3MFl1SFozTUJHZjFVRU80QzZPRlJlWFQxY1lJbjYtQnZaNS14TGRhMmRIcTlvZEFNMVhRcmc0WEE?oc=5",
+          "cat": "Macro"
         },
         {
-          "title": "NFL Week 12 Highlights: Broncos at Steelers Stream of National Football League",
-          "source": "CBS Sports",
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxObmxhNFR0RmQ0MUxNenRta0hZRldydk9KcDU2TnVRWm52Y19ZYnY4NjluSmRvb0RwYzJVOVowVk0zTHBzZF92Z09INDZOb1BoN3cxSUstMGNWVUVxTnNLcDhISkxZSTBiVktMSGo0VWNQR3BZR3FNQm1jVEtKYkJRM1NVbDlLWWpPakdjbA?oc=5",
-          "cat": "NFL"
+          "title": "The Fed is fighting the wrong inflation battle",
+          "source": "Kitco",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOWmliMWpYM1hKcjFZem5ydWw2aTBJZ2pOblE3YWFKcWdwejRfR255RnNjUFV3Z29mVkRYLXdHMHZYR2I4bXBseHE0VXBNN19qV3dxb0RBZzY1OG1yUkpfNlNjMHZVazNLSmxPUUJoOE1EMVM5d1YwMjlrUkRSazFsbjUySHRVWEdB?oc=5",
+          "cat": "Macro"
         }
       ]
     },
     {
-      "question": "Will the Washington Commanders win the 2027 NFL league championship?",
-      "topic": "NFL",
-      "url": "https://polymarket.com/event/will-the-washington-commanders-win-the-2027-nfl-league-championship",
-      "yes": 0,
+      "question": "Will Minnesota Timberwolves win the 2027 NBA Finals?",
+      "topic": "NBA",
+      "url": "https://polymarket.com/event/will-minnesota-timberwolves-win-the-2027-nba-finals",
+      "yes": 8,
       "change24h": 0,
-      "vol24h": 10612,
+      "vol24h": 19295,
       "headlines": [
         {
-          "title": "What Ja'Marr Chase said about Bengals' energy in loss to Commanders",
-          "source": "Yahoo Sports",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPcGVkdDVYN1R0YUMxZHNrX3Z1Q0dqSEc5X0FpMlVEYVZXMUR5MmU1YUozU0FaeVN3Mk5VWlJ5ZXNXSGtGOWJ0NU9udXRKSUE3Y3NjM0VwYXZOdEI1U0U1ejR3ckpnUkNUdEk0TjNGOGlPZzNTNE5yWmNuMkt2UEZHU1NUN1lVUlhxRHdYdTh3?oc=5",
-          "cat": "NFL"
+          "title": "Grizzlies top Timberwolves 114-109 to win NBA Cup West Group B",
+          "source": "MPR News",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNWWd4TkZ0aXlsX3ZaeDU5bmNNZnlUWFZ2Y0VtclA3MkdqV2lPX0FuR2szMVZJQm5WeTUzdzZBRksxQVNuQ2JzbENvcHJLcU1OelZTbFRpeGRPNERlYklDRERfZjN4TjEtQXUxMW5EWDF3TjlNT2dfUG5FbDA1UGhNanllUVpQZnhtbFAyMDZBMTVjdjFRVTJZSXk0elZvRXBqMkNybA?oc=5",
+          "cat": "NBA"
+        }
+      ]
+    },
+    {
+      "question": "Will Memphis Grizzlies win the 2027 NBA Finals?",
+      "topic": "NBA",
+      "url": "https://polymarket.com/event/will-memphis-grizzlies-win-the-2027-nba-finals",
+      "yes": 1,
+      "change24h": 0,
+      "vol24h": 16466,
+      "headlines": [
+        {
+          "title": "Grizzlies top Timberwolves 114-109 to win NBA Cup West Group B",
+          "source": "MPR News",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNWWd4TkZ0aXlsX3ZaeDU5bmNNZnlUWFZ2Y0VtclA3MkdqV2lPX0FuR2szMVZJQm5WeTUzdzZBRksxQVNuQ2JzbENvcHJLcU1OelZTbFRpeGRPNERlYklDRERfZjN4TjEtQXUxMW5EWDF3TjlNT2dfUG5FbDA1UGhNanllUVpQZnhtbFAyMDZBMTVjdjFRVTJZSXk0elZvRXBqMkNybA?oc=5",
+          "cat": "NBA"
         }
       ]
     }
   ],
-  "moversOnly": []
+  "moversOnly": [
+    {
+      "question": "Will the US federal government take a stake in NVIDIA Corporation?",
+      "topic": "Macro",
+      "url": "https://polymarket.com/event/will-the-us-federal-government-take-a-stake-in-nvidia-corporation",
+      "yes": 23,
+      "change24h": -7,
+      "vol24h": 23465,
+      "headlines": []
+    },
+    {
+      "question": "Will Jensen Huang's resignation or removal be announced and Nvidia's market cap be below $4T at the end of 2026?",
+      "topic": "Markets",
+      "url": "https://polymarket.com/event/jensen-huang-resigned-or-removed-and-nvidia-4t-end-of-2026-resigned-under",
+      "yes": 68,
+      "change24h": 4,
+      "vol24h": 12829,
+      "headlines": []
+    }
+  ]
 }
