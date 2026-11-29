@@ -1,94 +1,94 @@
 {
-  "updated": "2026-11-29T04:17:03.921Z",
+  "updated": "2026-11-29T14:40:17.742Z",
   "withNews": [
-    {
-      "question": "Will Ethereum reach $1,700 in November?",
-      "topic": "Markets",
-      "url": "https://polymarket.com/event/will-ethereum-reach-1700-in-november-2026-from-november-27",
-      "yes": 45,
-      "change24h": -22,
-      "vol24h": 13487,
-      "headlines": [
-        {
-          "title": "Biotech Stocks Facing FDA Decision In November 2026",
-          "source": "RTTNews",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOQm5xaFdaR1pHelZ4MjBlTG9YVDRRaS1uX2o5WU00WWVrQlZrZWZqZ1N4R19oY29ZcV92a3ktSV9wbW16S0lsdEUtZ3B5eW5HTTFZWWYwV2xVNnd2eC1kd0dvcW4xaE0taDB1MmU5NlU4SmczZ3ZPb0x4QUpGVGN3RzFCc3N3R1FobVpDZXBFTFlhZw?oc=5",
-          "cat": "Biotech markets"
-        }
-      ]
-    },
     {
       "question": "Will Bitcoin dip to $57,500 in November?",
       "topic": "Markets",
       "url": "https://polymarket.com/event/will-bitcoin-dip-to-57pt5k-in-november-2026-from-november-25",
-      "yes": 42,
-      "change24h": 16,
-      "vol24h": 25718,
+      "yes": 26,
+      "change24h": -18,
+      "vol24h": 40302,
       "headlines": [
         {
-          "title": "Biotech Stocks Facing FDA Decision In November 2026",
-          "source": "RTTNews",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOQm5xaFdaR1pHelZ4MjBlTG9YVDRRaS1uX2o5WU00WWVrQlZrZWZqZ1N4R19oY29ZcV92a3ktSV9wbW16S0lsdEUtZ3B5eW5HTTFZWWYwV2xVNnd2eC1kd0dvcW4xaE0taDB1MmU5NlU4SmczZ3ZPb0x4QUpGVGN3RzFCc3N3R1FobVpDZXBFTFlhZw?oc=5",
-          "cat": "Biotech markets"
+          "title": "Bitcoin Hit $10,000 Nine Years Ago: Has It Outperformed Gold and the S&P 500 Since Then?",
+          "source": "Coinpaper",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQY0FBVnBJdjlBejdrXzFHUXRNWVRPZ3dsMHR5UUdXMjh1M21tdENMYjVHTU1BZExEX3kwNmdoTWppR1FZMy1YMTZoMFQ3TXNvOWpLV0t4T0paNmJsQ3ZTa2xZZGl2ckJBT1JnUE8yZUxuWEJVT2JJUjZvaHY1SFBoTjNNNmRrTEJod3BwUXlPNjVSbTc2QnJILUwyQWZRcENxZXAtVGZZY2RidWE3cFRqbHBpNWpTaG5U?oc=5",
+          "cat": "Markets"
         }
       ]
     },
     {
-      "question": "Will Bitcoin reach $62,500 in November?",
+      "question": "Will Bitcoin dip to $55,000 in November?",
       "topic": "Markets",
-      "url": "https://polymarket.com/event/will-bitcoin-reach-62pt5k-in-november-2026-from-november-23",
-      "yes": 16,
-      "change24h": -12,
-      "vol24h": 78390,
+      "url": "https://polymarket.com/event/will-bitcoin-dip-to-55k-in-november-2026",
+      "yes": 6,
+      "change24h": -7,
+      "vol24h": 54020,
       "headlines": [
         {
-          "title": "Biotech Stocks Facing FDA Decision In November 2026",
-          "source": "RTTNews",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOQm5xaFdaR1pHelZ4MjBlTG9YVDRRaS1uX2o5WU00WWVrQlZrZWZqZ1N4R19oY29ZcV92a3ktSV9wbW16S0lsdEUtZ3B5eW5HTTFZWWYwV2xVNnd2eC1kd0dvcW4xaE0taDB1MmU5NlU4SmczZ3ZPb0x4QUpGVGN3RzFCc3N3R1FobVpDZXBFTFlhZw?oc=5",
-          "cat": "Biotech markets"
+          "title": "Bitcoin Hit $10,000 Nine Years Ago: Has It Outperformed Gold and the S&P 500 Since Then?",
+          "source": "Coinpaper",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQY0FBVnBJdjlBejdrXzFHUXRNWVRPZ3dsMHR5UUdXMjh1M21tdENMYjVHTU1BZExEX3kwNmdoTWppR1FZMy1YMTZoMFQ3TXNvOWpLV0t4T0paNmJsQ3ZTa2xZZGl2ckJBT1JnUE8yZUxuWEJVT2JJUjZvaHY1SFBoTjNNNmRrTEJod3BwUXlPNjVSbTc2QnJILUwyQWZRcENxZXAtVGZZY2RidWE3cFRqbHBpNWpTaG5U?oc=5",
+          "cat": "Markets"
         }
       ]
     },
     {
-      "question": "Will the Fed decrease interest rates by 25 bps after the December 2026 meeting?",
-      "topic": "Macro",
-      "url": "https://polymarket.com/event/will-the-fed-decrease-interest-rates-by-25-bps-after-the-december-2026-meeting-20260729232808634",
-      "yes": 0,
-      "change24h": 0,
-      "vol24h": 1565005,
+      "question": "Will the price of Bitcoin be above $56,000 on December 2?",
+      "topic": "Markets",
+      "url": "https://polymarket.com/event/bitcoin-above-56k-on-december-2-2026",
+      "yes": 89,
+      "change24h": 6,
+      "vol24h": 10904,
       "headlines": [
         {
           "title": "Midwest economy stagnant ahead of possible December Fed rate hike",
-          "source": "FOX 2 Detroit",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNaUFadzk0QVdDZHhMenRuaXJ6TXoxSUU0OUFCZTlmTEhsSmNUdmNZdWpfNlB4YVQtSkRHY3Fpamh6VE90WDJIZ21Jd1hXNXR2ZlhiUlktNDZ3V29IT2J6WWRfYmNhajBYeVA1UFhSYnVGTjBZamdxSWlIMVRobkF6R3RTZU1HY19uNEVOVTdSZnAzTjJwSkJULUdxTQ?oc=5",
+          "source": "AOL.com",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPUXdWYlFkMGx3ZFJUZ0VlWXNNSDBpS1VOR21SNmVoTnlvY0lJMEpTV2x5aGFuQktIMU54Z0U1bUZxRHlpWGRWd0lWUXlHSjN4WDVfU0ZkMDlyX29FakRQRUxocEw4aWVmTlBjeGJGb19CVEpab3djaG03UFFoS2Zicmd1bFJJdkR4N2FB?oc=5",
           "cat": "Macro"
         },
         {
-          "title": "US Third-Quarter GDP Revised Up to 4.3%; Inflation Still Above Target, Odds of a December Fed Rate Hike Near 99%",
-          "source": "BigGo Finance",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBIcnVrX3Vnb29aWG1Pb3ZjdVlJeVhFV3k3bVJ0YkF6bk1Sa2lKSEhxWEJSdnItLTVUWnhBM2E3MFl1SFozTUJHZjFVRU80QzZPRlJlWFQxY1lJbjYtQnZaNS14TGRhMmRIcTlvZEFNMVhRcmc0WEE?oc=5",
+          "title": "Bitcoin Hit $10,000 Nine Years Ago: Has It Outperformed Gold and the S&P 500 Since Then?",
+          "source": "Coinpaper",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQY0FBVnBJdjlBejdrXzFHUXRNWVRPZ3dsMHR5UUdXMjh1M21tdENMYjVHTU1BZExEX3kwNmdoTWppR1FZMy1YMTZoMFQ3TXNvOWpLV0t4T0paNmJsQ3ZTa2xZZGl2ckJBT1JnUE8yZUxuWEJVT2JJUjZvaHY1SFBoTjNNNmRrTEJod3BwUXlPNjVSbTc2QnJILUwyQWZRcENxZXAtVGZZY2RidWE3cFRqbHBpNWpTaG5U?oc=5",
+          "cat": "Markets"
+        }
+      ]
+    },
+    {
+      "question": "Kimberly Powell announced resignation or removal by December 31, 2026?",
+      "topic": "Macro",
+      "url": "https://polymarket.com/event/kimberly-powell-announced-resignation-or-removal-by-december-31-2026",
+      "yes": 13,
+      "change24h": -1,
+      "vol24h": 33370,
+      "headlines": [
+        {
+          "title": "Midwest economy stagnant ahead of possible December Fed rate hike",
+          "source": "AOL.com",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPUXdWYlFkMGx3ZFJUZ0VlWXNNSDBpS1VOR21SNmVoTnlvY0lJMEpTV2x5aGFuQktIMU54Z0U1bUZxRHlpWGRWd0lWUXlHSjN4WDVfU0ZkMDlyX29FakRQRUxocEw4aWVmTlBjeGJGb19CVEpab3djaG03UFFoS2Zicmd1bFJJdkR4N2FB?oc=5",
           "cat": "Macro"
         }
       ]
     },
     {
-      "question": "Will there be no change in Fed interest rates after the December 2026 meeting?",
+      "question": "Will there be no change in Fed interest rates after the January 2027 meeting?",
       "topic": "Macro",
-      "url": "https://polymarket.com/event/will-there-be-no-change-in-fed-interest-rates-after-the-december-2026-meeting-20260729232808635",
-      "yes": 4,
-      "change24h": 0,
-      "vol24h": 306717,
+      "url": "https://polymarket.com/event/will-there-be-no-change-in-fed-interest-rates-after-the-january-2027-meeting-20260729233815505",
+      "yes": 44,
+      "change24h": 1,
+      "vol24h": 24130,
       "headlines": [
         {
-          "title": "Midwest economy stagnant ahead of possible December Fed rate hike",
-          "source": "FOX 2 Detroit",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNaUFadzk0QVdDZHhMenRuaXJ6TXoxSUU0OUFCZTlmTEhsSmNUdmNZdWpfNlB4YVQtSkRHY3Fpamh6VE90WDJIZ21Jd1hXNXR2ZlhiUlktNDZ3V29IT2J6WWRfYmNhajBYeVA1UFhSYnVGTjBZamdxSWlIMVRobkF6R3RTZU1HY19uNEVOVTdSZnAzTjJwSkJULUdxTQ?oc=5",
+          "title": "Thanksgiving dinner costs jump 6% as US debt hits $40.7 trillion: Why the Fed faces a tough interest rate choice",
+          "source": "Livemint",
+          "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPU1IyZFlkbFBPbFluazBiYW9vUVAzZGIxbDh2UTRIaEh3ZTJMNndjRHJORzgyNVFZZ2hxaXV5ZzNVN0dwRElhczFyUmgyVlZ5QnhFVlhKa1BISzRHSkEwQ2txNzN4VWRfUjVCYXJ1aWgwUkdWalVJMTNYYkFiVXVONjlub1c5VkFfOHVoT2RiMTIzYWx5T0ZnaTJoeEI3dzFjazRTSEdmaEdlZ1dWeFJEWTVDRUgweVdGTlh4SmtVYVZVMnJRMERZdTdBemd1bUFUOWw0QWMxM1NLWlFZVWZ0NWFUU1liZk9WRm9qM0FpbE1CN1Jt0gH6AUFVX3lxTE9ZWGlydHY1dGIxTjJDTkU0eTE5R3VCdFMzN085Vm8xSnNLMVg0SG5GdnFjV3ZjWlplRTQ2Rm4xRThUdFVBTkVuTjJONXRSeHhTcnAzN3MxUEhEeWVoYTdRMGdCUnREQWR4QVk4X2c0bUlGS3B0Z3Q0TU9HQjhxSjNkdjItWnRVQmdKWEFZUWY0U0NzUmE0MHVfLXBvUjZLUFhWbTBMeVk1aWU5Q1BESThXcE5YYzdvM1l1UGczSEZMZDdYZmRYQjdHaFd3XzVDTE1fS3dyM0Zod0lBcWFzajl1RXl5bkxYa2ZWZGlqd2x2WEtFSzBiX05BY2c?oc=5",
           "cat": "Macro"
         },
         {
-          "title": "US Third-Quarter GDP Revised Up to 4.3%; Inflation Still Above Target, Odds of a December Fed Rate Hike Near 99%",
-          "source": "BigGo Finance",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBIcnVrX3Vnb29aWG1Pb3ZjdVlJeVhFV3k3bVJ0YkF6bk1Sa2lKSEhxWEJSdnItLTVUWnhBM2E3MFl1SFozTUJHZjFVRU80QzZPRlJlWFQxY1lJbjYtQnZaNS14TGRhMmRIcTlvZEFNMVhRcmc0WEE?oc=5",
+          "title": "Midwest economy stagnant ahead of possible December Fed rate hike",
+          "source": "AOL.com",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPUXdWYlFkMGx3ZFJUZ0VlWXNNSDBpS1VOR21SNmVoTnlvY0lJMEpTV2x5aGFuQktIMU54Z0U1bUZxRHlpWGRWd0lWUXlHSjN4WDVfU0ZkMDlyX29FakRQRUxocEw4aWVmTlBjeGJGb19CVEpab3djaG03UFFoS2Zicmd1bFJJdkR4N2FB?oc=5",
           "cat": "Macro"
         }
       ]
@@ -99,75 +99,78 @@
       "url": "https://polymarket.com/event/will-the-fed-decrease-interest-rates-by-50-bps-after-the-december-2026-meeting-20260729232808633",
       "yes": 0,
       "change24h": 0,
-      "vol24h": 218530,
+      "vol24h": 463311,
       "headlines": [
+        {
+          "title": "Thanksgiving dinner costs jump 6% as US debt hits $40.7 trillion: Why the Fed faces a tough interest rate choice",
+          "source": "Livemint",
+          "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPU1IyZFlkbFBPbFluazBiYW9vUVAzZGIxbDh2UTRIaEh3ZTJMNndjRHJORzgyNVFZZ2hxaXV5ZzNVN0dwRElhczFyUmgyVlZ5QnhFVlhKa1BISzRHSkEwQ2txNzN4VWRfUjVCYXJ1aWgwUkdWalVJMTNYYkFiVXVONjlub1c5VkFfOHVoT2RiMTIzYWx5T0ZnaTJoeEI3dzFjazRTSEdmaEdlZ1dWeFJEWTVDRUgweVdGTlh4SmtVYVZVMnJRMERZdTdBemd1bUFUOWw0QWMxM1NLWlFZVWZ0NWFUU1liZk9WRm9qM0FpbE1CN1Jt0gH6AUFVX3lxTE9ZWGlydHY1dGIxTjJDTkU0eTE5R3VCdFMzN085Vm8xSnNLMVg0SG5GdnFjV3ZjWlplRTQ2Rm4xRThUdFVBTkVuTjJONXRSeHhTcnAzN3MxUEhEeWVoYTdRMGdCUnREQWR4QVk4X2c0bUlGS3B0Z3Q0TU9HQjhxSjNkdjItWnRVQmdKWEFZUWY0U0NzUmE0MHVfLXBvUjZLUFhWbTBMeVk1aWU5Q1BESThXcE5YYzdvM1l1UGczSEZMZDdYZmRYQjdHaFd3XzVDTE1fS3dyM0Zod0lBcWFzajl1RXl5bkxYa2ZWZGlqd2x2WEtFSzBiX05BY2c?oc=5",
+          "cat": "Macro"
+        },
         {
           "title": "Midwest economy stagnant ahead of possible December Fed rate hike",
-          "source": "FOX 2 Detroit",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNaUFadzk0QVdDZHhMenRuaXJ6TXoxSUU0OUFCZTlmTEhsSmNUdmNZdWpfNlB4YVQtSkRHY3Fpamh6VE90WDJIZ21Jd1hXNXR2ZlhiUlktNDZ3V29IT2J6WWRfYmNhajBYeVA1UFhSYnVGTjBZamdxSWlIMVRobkF6R3RTZU1HY19uNEVOVTdSZnAzTjJwSkJULUdxTQ?oc=5",
-          "cat": "Macro"
-        },
-        {
-          "title": "US Third-Quarter GDP Revised Up to 4.3%; Inflation Still Above Target, Odds of a December Fed Rate Hike Near 99%",
-          "source": "BigGo Finance",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBIcnVrX3Vnb29aWG1Pb3ZjdVlJeVhFV3k3bVJ0YkF6bk1Sa2lKSEhxWEJSdnItLTVUWnhBM2E3MFl1SFozTUJHZjFVRU80QzZPRlJlWFQxY1lJbjYtQnZaNS14TGRhMmRIcTlvZEFNMVhRcmc0WEE?oc=5",
+          "source": "AOL.com",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPUXdWYlFkMGx3ZFJUZ0VlWXNNSDBpS1VOR21SNmVoTnlvY0lJMEpTV2x5aGFuQktIMU54Z0U1bUZxRHlpWGRWd0lWUXlHSjN4WDVfU0ZkMDlyX29FakRQRUxocEw4aWVmTlBjeGJGb19CVEpab3djaG03UFFoS2Zicmd1bFJJdkR4N2FB?oc=5",
           "cat": "Macro"
         }
       ]
     },
     {
-      "question": "Will Houston Rockets win the 2027 NBA Finals?",
+      "question": "Will Washington Wizards win the 2027 NBA Finals?",
       "topic": "NBA",
-      "url": "https://polymarket.com/event/will-houston-rockets-win-the-2027-nba-finals",
-      "yes": 6,
-      "change24h": 0,
-      "vol24h": 16835,
-      "headlines": [
-        {
-          "title": "Rockets rout the short-handed 76ers 131-93 behind Alperen Sengun and Amen Thompson",
-          "source": "MySA",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNQVdyMVdlak5aR254eFJaM0RVVldncnFHNVFnWGwyeno2X3VYSk5uckVyVXd1OXZpRTQyajFrWXVzR1RVaFpCOVA4VGFlZEJCWUdwRmgyZDZQZ3g3TGFuUU1DY0tqUGRldy0zZUJDSkdlNE9WZTJHRHhxcHBYQnoyUlV3Z3Z3b1UxOVFOS0pSMDFsUWZJUHQyQnhmbERKd3FIejF1NFluVlFIQQ?oc=5",
-          "cat": "NBA"
-        },
-        {
-          "title": "Rockets rout the short-handed 76ers 131-93 behind Alperen Sengun and Amen Thompson",
-          "source": "Newsday",
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9EQ3BhalY2YlNBbktUTlVYckhEak5hQjVJd1RRdlZveTZtcnNlRElNUDlOSXMzUlcycUZtNGlza0NUMl9LYUx3aTZVOTRTcG45ekFyeFA2TnRSYlg1djhla0d2bHRsUE1VblVyR3VXVGF4ZXFrdjVnYQ?oc=5",
-          "cat": "NBA"
-        }
-      ]
-    },
-    {
-      "question": "Will the Washington Commanders win the 2027 NFL league championship?",
-      "topic": "NFL",
-      "url": "https://polymarket.com/event/will-the-washington-commanders-win-the-2027-nfl-league-championship",
+      "url": "https://polymarket.com/event/will-washington-wizards-win-the-2027-nba-finals",
       "yes": 0,
       "change24h": 0,
-      "vol24h": 10112,
+      "vol24h": 42002,
       "headlines": [
         {
-          "title": "Washington Wizards head coach fired, Assistant Adam Caporn named interim head coach",
-          "source": "WUSA9",
-          "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPVXBtVjFiYkNjTFZ5WWI2UzJIZF9HZGZzcGZDSUkzaTUyWnJ2dXlZb3hxaXRFWU5aWVZsR0pKbUpRbDdORnMya0Y0eDRYLTVBVURMM09uajlHVW1PUG5mMmpmLTNNNThRV2puOEdvS0F4bkJxUlZSY01Od0VmZ0dOWi1fNk5pbE5vTlRnWWJzZkpmVm1qYXRJWU51cUhoUTVJNUVPRDVSbjBHcmxfVWppNXFuMjZIRk1LcHBUZTItNEZ3dnpDTFNRR0dVVU1HSkNscEw5Q3lQLXlNSHBveGpPZ29pdkhCdUcxSlRNOUlVYjlRd25CQVRzUHk3T1dpUllKZ2pSMW1RX0drOVlF?oc=5",
+          "title": "\"The Wizards got to go and get Thibs\" - Jeff Teague believes Tom Thibodeau is the answer to Washington's struggles",
+          "source": "Yahoo Sports",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOUDBaajVrMW1CdG9HWTI0U0wwWVlyZW10cUZxazAwTFhhMTVzRG1nTm1qMXJrc0EwOGJ0N1NjZTcwVVROaVFpb0dncVczclBSX2NCQmtINkdSWHcxWDBPU2E5MVpvcWt6SUVQbFJILWF3WXk1ZGd1N09uQU1KVlRfZ0l3SnQ1SjhkRnc?oc=5",
           "cat": "NBA"
         },
         {
-          "title": "Unclear When WR Brandon Aiyuk Will Make Commanders Debut",
-          "source": "NFL Rumors - ProFootballRumors.com",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOalp3VUJhOWwyWkRDVUFiODl6M2g3ZWVQZG5qSnRHT3h3anB0dXNud1F1OEhUNFpLWGkzcGVSYlVZOEktSFpWWHJYTFhITXdiLVlYMm1tTFhlaXBDbTQ5Nm5YeFFCQVdNMTVzeXdRWEkwQXhUN0NLdmVrUEpKRTdFNU9oYWxDVTFnUlVuMzRiVEdfMDQ4RTNZSU8taXczakU?oc=5",
+          "title": "Week 12 NFL live updates, injury news, schedule: Jaguars' Parker Washington, Bhayshul Tuten out; Brock Bowers questionable; Sam Darnold returns",
+          "source": "Yahoo Sports",
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPYnhrVnRGYzBqQ2NkM3VSVmltWTJUMWREaU9UdzdpelpkOG1JZW1qdk9KQk9rSXBLbUxNaUJ4OFVwdkU0N3pVUDlVSXB6b3k2M2lVY3RLWUQ5b291b1NoeVAtT1VyUTRJWmx2dkswUmp3OVNBX2xWMzRqNlUtRlFlV2FUNDFmS3pFOVljbDlwbjlSS09GZ2NjYkY2SURPa3lyRVpzLV9TNUZOeXpIYnhxdXpqNFEwbW9RRk4tc3k1WG5iZ243SS1BY1ZLQ0ttc25jR0E?oc=5",
           "cat": "NFL"
+        }
+      ]
+    },
+    {
+      "question": "Will Utah Jazz win the 2027 NBA Finals?",
+      "topic": "NBA",
+      "url": "https://polymarket.com/event/will-utah-jazz-win-the-2027-nba-finals",
+      "yes": 0,
+      "change24h": 0,
+      "vol24h": 14553,
+      "headlines": [
+        {
+          "title": "3 Things Utah Jazz Fans Should Understand About This Season",
+          "source": "Yahoo Sports",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOS2hFUi1IZk9ESms2TlVhVFYzODR4M29ld3BENkxXZTZyLUV3dUpELXFPcUtEbUE4QWhZU1NORzZZVDVIN0tpMGkxUGV6LWJrUVE3ZEQ5eFhJc1pTSm5RNDdKVnI0N09RMHlPdUlBdWZNSmpFSURUU18zY2JobUlpMXBB?oc=5",
+          "cat": "NBA"
         }
       ]
     }
   ],
   "moversOnly": [
     {
-      "question": "Will the US federal government take a stake in NVIDIA Corporation?",
-      "topic": "Macro",
-      "url": "https://polymarket.com/event/will-the-us-federal-government-take-a-stake-in-nvidia-corporation",
-      "yes": 18,
-      "change24h": -8,
-      "vol24h": 10689,
+      "question": "Will Ethereum dip to $1,600 in November?",
+      "topic": "Markets",
+      "url": "https://polymarket.com/event/will-ethereum-dip-to-1600-in-november-2026-from-november-21",
+      "yes": 42,
+      "change24h": -14,
+      "vol24h": 19409,
+      "headlines": []
+    },
+    {
+      "question": "Will Ethereum dip to $1,500 in November?",
+      "topic": "Markets",
+      "url": "https://polymarket.com/event/will-ethereum-dip-to-1500-in-november-2026",
+      "yes": 9,
+      "change24h": -5,
+      "vol24h": 68331,
       "headlines": []
     }
   ]
