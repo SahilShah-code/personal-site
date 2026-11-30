@@ -1,51 +1,192 @@
 {
-  "updated": "2026-11-30T04:50:51.985Z",
-  "withNews": [],
-  "moversOnly": [
+  "updated": "2026-11-30T17:37:03.435Z",
+  "withNews": [
     {
-      "question": "Will the price of Bitcoin be above $58,000 on December 1?",
+      "question": "Tesla and SpaceX merger officially announced by December 31?",
       "topic": "Markets",
-      "url": "https://polymarket.com/event/bitcoin-above-58k-on-december-1-2026",
-      "yes": 87,
-      "change24h": 16,
-      "vol24h": 26388,
-      "headlines": []
-    },
-    {
-      "question": "Will the price of Bitcoin be above $56,000 on December 1?",
-      "topic": "Markets",
-      "url": "https://polymarket.com/event/bitcoin-above-56k-on-december-1-2026",
-      "yes": 96,
-      "change24h": 6,
-      "vol24h": 24037,
-      "headlines": []
-    },
-    {
-      "question": "Will the price of Bitcoin be above $54,000 on December 2?",
-      "topic": "Markets",
-      "url": "https://polymarket.com/event/bitcoin-above-54k-on-december-2-2026",
-      "yes": 98,
-      "change24h": 6,
-      "vol24h": 14218,
-      "headlines": []
-    },
-    {
-      "question": "Will the price of Bitcoin be above $54,000 on December 3?",
-      "topic": "Markets",
-      "url": "https://polymarket.com/event/bitcoin-above-54k-on-december-3-2026",
-      "yes": 96,
-      "change24h": 5,
-      "vol24h": 8411,
-      "headlines": []
-    },
-    {
-      "question": "Will Bitcoin dip to $55,000 by December 31, 2026?",
-      "topic": "Markets",
-      "url": "https://polymarket.com/event/will-bitcoin-dip-to-55000-by-december-31-2026-527-627-868-745-188-361-314-673-612-946-821-624-855-557-684-381-884-939-182-939-516",
+      "url": "https://polymarket.com/event/tesla-and-spacex-merger-officially-announced-by-december-31",
       "yes": 55,
-      "change24h": -4,
-      "vol24h": 95816,
-      "headlines": []
+      "change24h": 19,
+      "vol24h": 11025,
+      "headlines": [
+        {
+          "title": "The Latest Inflation Data all but Seals the Deal: Interest Rates Are Likely Going Up in December",
+          "source": "The Motley Fool",
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNRFBoZzhsWmhLUTJsNkdnMVBvNHAtQkFWdndCRFRubm9ydHRtVEpDcGJ5TGZRejdJd3UyVWRlaHFZaUVWcTFjVUtXMWtIYW1TSGo5OXZxYmp2X0ZHMDg5ZkxhSTFmc1ZfclZUMkFnWEkwdXJUY1BxOF9qR0ctQTZxWENHWUk2blNjUWVNVVA3SHRvbmJsV1JBT1VmNDI4U01FZUk5ckxsUXd6WW5vcmlNVS1LUmdsTEhuRVB4dG9hemsyaHJaWUFfOEZnd0NlSnpYbFFocQ?oc=5",
+          "cat": "Macro"
+        },
+        {
+          "title": "Biotech Stocks Facing FDA Decision In December 2026",
+          "source": "RTTNews",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQMWxMZ0dkVHFVMGEzSlM1ZHV6dlBRYW4xU19kODl2SUdyMjRsc1ltbXBOb1F5UWZERGJyLThkcWVDcUIwLXNfM1NudTBZd1BkLWdtUTNySHNEZ1lnNEVoSmUtR0lxYXU0UktuaHdrQ1o3cUUxUzY0Mkc0d0Q5TGF3ZWJpNHdTTjJDdkZJYk1fX2xvZw?oc=5",
+          "cat": "Biotech markets"
+        }
+      ]
+    },
+    {
+      "question": "Another NVIDIA board member announced resignation or removal by December 31, 2026?",
+      "topic": "Markets",
+      "url": "https://polymarket.com/event/another-nvidia-board-member-announced-resignation-or-removal-by-december-31-2026",
+      "yes": 32,
+      "change24h": 14,
+      "vol24h": 51995,
+      "headlines": [
+        {
+          "title": "The Latest Inflation Data all but Seals the Deal: Interest Rates Are Likely Going Up in December",
+          "source": "The Motley Fool",
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNRFBoZzhsWmhLUTJsNkdnMVBvNHAtQkFWdndCRFRubm9ydHRtVEpDcGJ5TGZRejdJd3UyVWRlaHFZaUVWcTFjVUtXMWtIYW1TSGo5OXZxYmp2X0ZHMDg5ZkxhSTFmc1ZfclZUMkFnWEkwdXJUY1BxOF9qR0ctQTZxWENHWUk2blNjUWVNVVA3SHRvbmJsV1JBT1VmNDI4U01FZUk5ckxsUXd6WW5vcmlNVS1LUmdsTEhuRVB4dG9hemsyaHJaWUFfOEZnd0NlSnpYbFFocQ?oc=5",
+          "cat": "Macro"
+        },
+        {
+          "title": "Biotech Stocks Facing FDA Decision In December 2026",
+          "source": "RTTNews",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQMWxMZ0dkVHFVMGEzSlM1ZHV6dlBRYW4xU19kODl2SUdyMjRsc1ltbXBOb1F5UWZERGJyLThkcWVDcUIwLXNfM1NudTBZd1BkLWdtUTNySHNEZ1lnNEVoSmUtR0lxYXU0UktuaHdrQ1o3cUUxUzY0Mkc0d0Q5TGF3ZWJpNHdTTjJDdkZJYk1fX2xvZw?oc=5",
+          "cat": "Biotech markets"
+        }
+      ]
+    },
+    {
+      "question": "Will the price of Bitcoin be above $58,000 on December 2?",
+      "topic": "Markets",
+      "url": "https://polymarket.com/event/bitcoin-above-58k-on-december-2-2026",
+      "yes": 68,
+      "change24h": -10,
+      "vol24h": 19364,
+      "headlines": [
+        {
+          "title": "The Latest Inflation Data all but Seals the Deal: Interest Rates Are Likely Going Up in December",
+          "source": "The Motley Fool",
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNRFBoZzhsWmhLUTJsNkdnMVBvNHAtQkFWdndCRFRubm9ydHRtVEpDcGJ5TGZRejdJd3UyVWRlaHFZaUVWcTFjVUtXMWtIYW1TSGo5OXZxYmp2X0ZHMDg5ZkxhSTFmc1ZfclZUMkFnWEkwdXJUY1BxOF9qR0ctQTZxWENHWUk2blNjUWVNVVA3SHRvbmJsV1JBT1VmNDI4U01FZUk5ckxsUXd6WW5vcmlNVS1LUmdsTEhuRVB4dG9hemsyaHJaWUFfOEZnd0NlSnpYbFFocQ?oc=5",
+          "cat": "Macro"
+        },
+        {
+          "title": "Biotech Stocks Facing FDA Decision In December 2026",
+          "source": "RTTNews",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQMWxMZ0dkVHFVMGEzSlM1ZHV6dlBRYW4xU19kODl2SUdyMjRsc1ltbXBOb1F5UWZERGJyLThkcWVDcUIwLXNfM1NudTBZd1BkLWdtUTNySHNEZ1lnNEVoSmUtR0lxYXU0UktuaHdrQ1o3cUUxUzY0Mkc0d0Q5TGF3ZWJpNHdTTjJDdkZJYk1fX2xvZw?oc=5",
+          "cat": "Biotech markets"
+        }
+      ]
+    },
+    {
+      "question": "Will the Fed increase interest rates by 25 bps after the December 2026 meeting?",
+      "topic": "Macro",
+      "url": "https://polymarket.com/event/will-the-fed-increase-interest-rates-by-25-bps-after-the-december-2026-meeting-20260729232808636",
+      "yes": 96,
+      "change24h": 2,
+      "vol24h": 1648608,
+      "headlines": [
+        {
+          "title": "What a wobbling stock market means for Fed rate hikes",
+          "source": "Axios",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE93LXpIZXNsclZ1UlpwN251b1FzdDZuMHZrWXV0ZUlzV0hWU0c4ZUFGamhVWW5nczREM2lvbWp5U1dXM2M5MUFhaVVnWnNBamc4Q2V4VkFQMkdOTVRhNEoyYzBxb0lpRW0zYjliMEJn?oc=5",
+          "cat": "Macro"
+        },
+        {
+          "title": "Fed seen raising rates further as strategist urges caution on inflation target",
+          "source": "www.tokenpost.com",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBXUkNTYTNoR1FYbnlHWlhRTml1OEkwQnprenNNbU9DbWdleDZmOUdBNUdaMVlJUHZSYWU2anFDMllqVUxtT3ZfbVlHMnNrWGUxazZEdnR4b0ludw?oc=5",
+          "cat": "Macro"
+        }
+      ]
+    },
+    {
+      "question": "Will there be no change in Fed interest rates after the December 2026 meeting?",
+      "topic": "Macro",
+      "url": "https://polymarket.com/event/will-there-be-no-change-in-fed-interest-rates-after-the-december-2026-meeting-20260729232808635",
+      "yes": 2,
+      "change24h": -2,
+      "vol24h": 816297,
+      "headlines": [
+        {
+          "title": "What a wobbling stock market means for Fed rate hikes",
+          "source": "Axios",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE93LXpIZXNsclZ1UlpwN251b1FzdDZuMHZrWXV0ZUlzV0hWU0c4ZUFGamhVWW5nczREM2lvbWp5U1dXM2M5MUFhaVVnWnNBamc4Q2V4VkFQMkdOTVRhNEoyYzBxb0lpRW0zYjliMEJn?oc=5",
+          "cat": "Macro"
+        },
+        {
+          "title": "Fed seen raising rates further as strategist urges caution on inflation target",
+          "source": "www.tokenpost.com",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBXUkNTYTNoR1FYbnlHWlhRTml1OEkwQnprenNNbU9DbWdleDZmOUdBNUdaMVlJUHZSYWU2anFDMllqVUxtT3ZfbVlHMnNrWGUxazZEdnR4b0ludw?oc=5",
+          "cat": "Macro"
+        }
+      ]
+    },
+    {
+      "question": "Another Fed rate hike in 2026?",
+      "topic": "Macro",
+      "url": "https://polymarket.com/event/another-fed-rate-hike-in-2026",
+      "yes": 98,
+      "change24h": 2,
+      "vol24h": 61502,
+      "headlines": [
+        {
+          "title": "What a wobbling stock market means for Fed rate hikes",
+          "source": "Axios",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE93LXpIZXNsclZ1UlpwN251b1FzdDZuMHZrWXV0ZUlzV0hWU0c4ZUFGamhVWW5nczREM2lvbWp5U1dXM2M5MUFhaVVnWnNBamc4Q2V4VkFQMkdOTVRhNEoyYzBxb0lpRW0zYjliMEJn?oc=5",
+          "cat": "Macro"
+        },
+        {
+          "title": "Fed seen raising rates further as strategist urges caution on inflation target",
+          "source": "www.tokenpost.com",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBXUkNTYTNoR1FYbnlHWlhRTml1OEkwQnprenNNbU9DbWdleDZmOUdBNUdaMVlJUHZSYWU2anFDMllqVUxtT3ZfbVlHMnNrWGUxazZEdnR4b0ludw?oc=5",
+          "cat": "Macro"
+        }
+      ]
+    },
+    {
+      "question": "Will the Cleveland Browns win the 2027 NFL league championship?",
+      "topic": "NFL",
+      "url": "https://polymarket.com/event/will-the-cleveland-browns-win-the-2027-nfl-league-championship",
+      "yes": 0,
+      "change24h": 0,
+      "vol24h": 99994,
+      "headlines": [
+        {
+          "title": "Deshaun Watson Injury Update: How Browns QB's Injury has Massive Fantasy Impact",
+          "source": "Yahoo Sports",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPSmtkQUx6RmkyWGF1bERKNVhVN3k1VXNUSGtYQldITURSQnlON0RVZjVPV2dNQWRYa19UVk9EcEtlYl9GSE9tcWw2RzV3UVJFbVlkX1R1OVRCam9CclBtZl9kWjdqNHlSdWxwRHlXLVVEVW5XVkk0STlUWmVZOWVpRGZ6OER5WW53S0ZiSG1lN1g?oc=5",
+          "cat": "NFL"
+        }
+      ]
+    },
+    {
+      "question": "Will Oklahoma City Thunder win the 2027 NBA Finals?",
+      "topic": "NBA",
+      "url": "https://polymarket.com/event/will-oklahoma-city-thunder-win-the-2027-nba-finals",
+      "yes": 12,
+      "change24h": 0,
+      "vol24h": 30489,
+      "headlines": [
+        {
+          "title": "Manchester City captain Alex Greenwood signs contract extension to 2029",
+          "source": "The New York Times",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPWk13Ykg2eEJoaTByMnZLTlJwWkNZVHJmVlk4ZEdBTHhOajhIX1d3SElQd05BbU5HazlzOUgwU1BCZ2lCUlhVNDZsSXFDWnR2dklfb250cTVwaEU1NG8wSEhwTjZHRGgwdllEOFNKYnhvMnM4T3I4SUdtMkMwRnFCQy1ONjJWYU5pSUw5Z204dzZfSjl6cGlfNWRLcE0?oc=5",
+          "cat": "World Cup"
+        },
+        {
+          "title": "VAR Under Fire After 3 Terrible Calls in Man City-Arsenal Thriller",
+          "source": "Yahoo Sports",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOTy1hRUVLLThra21MWXRaaXJOc0VaOHZ2RVdqdEJMWXByV0dqX0JDa1A1ZUtsYXlSZkhBNEFtUzFTdV82OGtxRzRqd1Q5Z1pEZWI5LVp5OGd3eVUzdUJfdTY0WlM5MUdxNENKRE5uRG94NktHNzlhRElSV2Z5WjFaRVZfbG1seDhp?oc=5",
+          "cat": "World Cup"
+        }
+      ]
+    },
+    {
+      "question": "Will San Antonio Spurs win the 2027 NBA Finals?",
+      "topic": "NBA",
+      "url": "https://polymarket.com/event/will-san-antonio-spurs-win-the-2027-nba-finals",
+      "yes": 24,
+      "change24h": 0,
+      "vol24h": 24752,
+      "headlines": [
+        {
+          "title": "Spurs announce schedule change after advancing to knockout round of Emirates NBA Cup",
+          "source": "KSAT",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQallSakRJLXRWd194dF9LWkU5Y25QLVJKS1gxQ1pERmg2b0JjTjczUWY5M0xTVkVfZkJwS0dBcUlvWHZnNDlZeUk4bnI2ZDk5ZWozMHZBbFIwTDdVbWJGTzR5X0JqRTlqYmppV004eUJLUWlWSVpvc2ItMmo0SzdENXdOVGN3T1NYX212SHRhd2NfYlhVYUs5c3k0UnY2SGtHbGZ4WkctSU85MlJXbERpdGpnNVZwMVNYZE5zZ3NmUzZiNG1YLXJB?oc=5",
+          "cat": "NBA"
+        }
+      ]
     }
-  ]
+  ],
+  "moversOnly": []
 }
