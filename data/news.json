@@ -1,341 +1,45 @@
 {
-  "updated": "2026-11-29T23:25:38.624Z",
+  "updated": "2026-11-30T04:50:50.174Z",
   "categories": [
     {
       "key": "nba",
       "label": "NBA",
-      "items": [
-        {
-          "title": "Winderman’s view: A little Portis spark adds to Heat’s winning juice",
-          "source": "Sun Sentinel",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPWGtTb1UxZE1OY0tuc21wNHhqVEpVUHEzSkd3OEIyb2kwZWItVG1KZVVLRHhydlhUVXY5dl9qR1Z1RE8wTHU4VlhZUkViblFsbVItdDFuaGZSVWdLanlRRzZYZjFkekZyeldpazItWGVZT3lXMlNqdUxmRFNJRy1jTkxQR2RXcXJMcFBBaFg0dEIySnFONVRPNTNYMm45RVdTdGhQNGlyNGY4QQ?oc=5",
-          "ts": 1795994340000
-        },
-        {
-          "title": "Mavericks' impressive run in NBA Cup is accelerating organization's dramatic turnaround",
-          "source": "Dallas News",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPWTUzbnM5NDU3YjFLTUR5ZHl4NVZfRmFYdUZHTUVXV0I4S28zVVBsdGYtT19JZHE2ZUdPSlRPYkxYM0V2STN1M1M5YzRNRjlFdmFkdlNZcVNXY29uNnBZWWVuM3VLZE9IQUtPMTRzQzkycmlvRWo0M1B0bTRodkVTOFhZcFRXZUhKN25WdVducnlXYnRSVzVvVkVFNmh4c2dTN1E?oc=5",
-          "ts": 1795993948000
-        },
-        {
-          "title": "Pacific Notes: Porzingis, Santos, Suns, Booker, Ingram",
-          "source": "Hoops Rumors",
-          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPTGZBSlY2TzFJUmEzUFZwSXE1VGxxVnhvMFZ0Z19lUzQtc2hfeUpVUkxETnZEUl9lOS1wRy1uSGVIaGg1eDc5cmppWVhUNW8yQUJVSEptSTY2UE1GZ0JKVWsxQkZ1dnVjX1ZjR1U3VjdvTEtWQjc0dGVQUzV0Mkp6MUdWRE9uTTk0ZjNuTlZRZW5zdERH?oc=5",
-          "ts": 1795993428000
-        },
-        {
-          "title": "NBA says Nets benefited from missed foul call in Charlotte",
-          "source": "New York Daily News",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQX1loY21aRTRFZVpVY1A0aEVWYjlMRmlaOE5HaGdOS0NIZUxtNjNrNHBYalVadnVQd0pGZkRBcC1xbHlfS09oZ3o2NFh4ZVJLeHU4djJIc1ZsN2dqdU5wQ3lMVGJlWEVEaVFKUl9XaHdRUTNyQ05wSUFLTVJValF5anpsNmhWWkdxOXdla2dWaEV4WkExNWp4dV9sWDNyb1E?oc=5",
-          "ts": 1795992042000
-        },
-        {
-          "title": "Could We Get A Quentin Grimes Swansong? | NBA Fantasy Basketball Monday Streaming",
-          "source": "KREM",
-          "url": "https://news.google.com/rss/articles/CBMipgJBVV95cUxQRTltYUNNT19uT09PSmlUb0Z1ZFVyNFZHc2lPb2NEaEoxUUZkQkwyLXk3eVFxSHpLb0lJckVWWS14eXR1LWZkbXpMdXVLUnVnVmJKSW82NER5X2pTaGxqWTF3SkJEdDBZakRHUTNEd0tiSU9jX1dVclFseTFwWTFaMGFiR29LZU1fcHZDdVRrUlFmalo0NWJIcEFWa1piZlZnUWdMMlJLUmNNcjk5ZVAxZzhJUHQ5eDNXdGpVdV9CZUh4VDBKbDkwYUxfWmE0WUlLaU02VXZITXdBdm1JaGxwVHo4UHA3ejAteXBYLVZUSlpfT0V4aDJfM0RUdEE5RXhfbk9pWWFJVkE2bUhtXzFSeUwxV2JlM3JnckdVOW52TW1PcTA2a1E?oc=5",
-          "ts": 1795992000000
-        },
-        {
-          "title": "Dwyane Wade Highlights What Makes Ayo Dosunmu Special Amid Breakout Season",
-          "source": "Yahoo Sports",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQTkIwS3Y4bUIyM1NBNGFVU0ozWHFEZFpEX001TWVLSFhvX01obDl0anZ6N2lvNTZFZFVDbG5UZDdxS2EwSFZvWG9iQjFVZjJDVnJVOWlsMWtrY0RHV0dnNExTci1iaWNfX3c0T1Q2aEttcDJEOHNfaFh3WUhyaW1HaGhVNllxOWl3d2JDN3FB?oc=5",
-          "ts": 1795991931000
-        }
-      ]
+      "items": []
     },
     {
       "key": "nfl",
       "label": "NFL",
-      "items": [
-        {
-          "title": "David Montgomery Struggles to Get Going Against Baltimore - NFL News | Fantasy Football",
-          "source": "RotoBaller",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQdE1tVFRrR2hlWC1UY1oxNmFudEJPaEZBMXRYMFhCRUh5OF9QRFpfWmlScmhhLXFzWlZxek90MFQ5MTF0NHdNamJJcWJEVmIyd242dlFQWmJ4eEhVc01MWXpjM2VrMnkzYjhKWTZiaFNpNGFEVW5jNGtvaTdTRVNKWk5YY1NtbjRoMkJ3ek1IckJPdC1WSW9KSnJhR0dYX0dTeXZBQ045UQ?oc=5",
-          "ts": 1795993995000
-        },
-        {
-          "title": "New York Giants troll Indianapolis Colts multiple times to lead NFL trolls",
-          "source": "ESPN",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAwb3BKMjVzZEpWTjNMQU5IRVdwbG4xbmZrdWtWX0lYV0treVRsX29lSUpMb0lMZkllWDBkVGV0ZGJQenNKSmJMRm1tS2diR3ZJcjB2a3ZnSmlxY2FKTkhxWC1hLWstSTZjVVpHd1l5YWE?oc=5",
-          "ts": 1795993920000
-        },
-        {
-          "title": "NFL Week 12 Highlights: Jets at Dolphins Stream of National Football League",
-          "source": "CBS Sports",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOdjFzeTZZRG50eVpJeFpYeVgxY1plUHFzZFFyWTFvcGdjMW02bTJYLVFIYUJCZEZIZE1WR0UxVG5LWVR1RWQ4R0RfcGhpbVpkdVpod3hhVng5LXJpZVBUYWg5c3pJcFlvSUdlR1M3dTlyemctSmktd2pjdGROSGhTOWhYMkRuSExo?oc=5",
-          "ts": 1795993849000
-        },
-        {
-          "title": "NFL Week 12 Highlights: Ravens at Texans Stream of National Football League",
-          "source": "CBS Sports",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNYXVSbHFxLUpCNDNGMExnNkxVM3RmQ0RRbUZGaHdMWm1kcVhROEpBcE00N29yVlRzVFcyU2ZVRmxKN0ZLU0UxeXE4RG5CZ2pDVTlIR1p2UERFVkE4LUNUdW5fejB1ZFBMX3NPanFPS2c2WFAwUThsdGtVV0VuQ3djZVJkYWxOVFM2?oc=5",
-          "ts": 1795993849000
-        },
-        {
-          "title": "NFL Week 12 Highlights: Giants at Colts Stream of National Football League",
-          "source": "CBS Sports",
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQUEdyWkItbWlVSTZ0eEdwZmFLVWppTm9IQVdON1dIbjc2M3Z1b3NCTEt2MjAwcHVHem9aMGhKV0l0LWZWcTdXa0dja0lRbVl2b2Z5Zlo4ZjJuMHFQQVZoM2JCdGJrWTRlekRtMGliX2F6YlpsZ09vWG9tcE1RVmRpdnFvdDI1cEU?oc=5",
-          "ts": 1795993849000
-        },
-        {
-          "title": "NFL Week 12 Highlights: Falcons at Vikings Stream of National Football League",
-          "source": "CBS Sports",
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQdVVGME5RYUpmeGgtc1d0dFliMjR6cFVmM1FhZkJIekkyLTB5Ty1ySTF2UG1NUzBBa2hDYzk2eWVyY0lZWDVack5Fb3ZIV1ZpeU5SN1FIeGhZdHI4anpEQ0NSMTRVc3ExczhBbFRGb3AyWmdVOU5Kc1pFMDh5TlpTc0Jld3h2OUczU01N?oc=5",
-          "ts": 1795993849000
-        }
-      ]
+      "items": []
     },
     {
       "key": "tennis",
       "label": "Tennis",
-      "items": [
-        {
-          "title": "Alex Eala backed to break into the WTA top 10 in 2027 by Greg Rusedski",
-          "source": "The Tennis Gazette",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNQmgzQjVRUDRZYXdGU0JLTDBjOW5qZUFaUDhuSlZVOVVrenNJVFJfR0NRbU9fQmVaVDlVNGRnalRzbnppVktiM3VoU24xN240MFlXR1dObDQyVTNjZjZBVWJuR0V0T0VsWXhiOFdJMkhuSkJYTXE4cXRSS0pZNFJDRWRuU3JzU2RxZEljTHhoSWlzaHBlM2dBZlhRTlJiLTdOeVF0RFVmSXFySUd1OVE?oc=5",
-          "ts": 1795982400000
-        },
-        {
-          "title": "How Often The Favourite Wins in Tennis: Ten Years of ATP and WTA Matches",
-          "source": "World Tennis Magazine",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNNXlrZXZvbGxRUzQza3oxaExsekUwaldWUThDcXN1cTFrV2cyYjA1QjA3SkxMNERJLW1uTWU4REhXb0p4NDh5MldmRHJuYkV6LVNVQXZ0bXI4RlZjbmJtYm5KYURLa3YxVXRjMFBqUzVCREhoTlNsU0Z6Rm1SbVRXeFVZNUR4Ni1oeGVCcUlkY095bUN3eFFoXzY4ZTN2ZUotMnl2el9jbw?oc=5",
-          "ts": 1795965967000
-        },
-        {
-          "title": "Two current Grand Slam champions confirmed for WTA tournament won by Elena Rybakina in 2026",
-          "source": "The Tennis Gazette",
-          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOampVNmJWTU5LS3hOTVVSYXhBSGlqVjBaQkxEZXFkaFRobWM5dFZYWEFhNTV6dXNXS0FZQU1LdC1IdFltRW5xQ1NKYUUzMnYzQnB4eXk3TXctY1Jkanh3WWpuTEFJS1oyWW52dUlyX1ozU2lCTHQzc1Izc05XRUloWXpUeXpQSnpXTDlneUZudV8zbS1SSWNUNFY4dVdLb3lrZ3ZGcFpRUklMMFp4WmZGTmNlUnJmOU92dkYxcUI5M2E4VE1MeWo3OWd3?oc=5",
-          "ts": 1795957200000
-        },
-        {
-          "title": "Leon Smith steps down as Great Britain Davis Cup captain",
-          "source": "Dosya Haber",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQWFp3TWtEWXdjOWdCeVlCLVdKRWNRSkJjblhZanlHZFNSY05jQ0hqY0VFLVBfakREVmxIWjYzTFFUZXpBZ2lxaW4yblZoRzNyY1NKbEVUSVh2OVpqRHhxNVdGMGp3RGlFaTNhblRmWkFTQzdIbUhrUTh4ZHF6X2FSTnNyc3pMcjdSZzR0RGhKNlVQZUhCUmo4WVBVZ0UzczIz?oc=5",
-          "ts": 1795953920000
-        },
-        {
-          "title": "The four players who broke the WTA top 20 for the first time in 2026, including Alex Eala",
-          "source": "The Tennis Gazette",
-          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNQURfTGxLU2NIVm0xc0pqbVdaZmwtcllOYTBWTXpBd1BpclE3eXZ1MHJSUmpXYUpXUFRDVUtfV3hzYmtHYjR5WXRhd2tucUNjZUpFN2ZWcG5Say1DV2dGN2ZzNFZFUUhNSmFWSVkwRWRhdUhUZ1FabVE2M1JLd3Z5RGR6OGJ3aDJxRF8ybF9ZcVluRFpMcFlCNmNIeGtZVUJ3R2VkbkdhazU3YVpzLUJzUEhSaElZVHVid2ZKc0RCSVhKVnF4LUtlU3Rpcw?oc=5",
-          "ts": 1795942800000
-        },
-        {
-          "title": "Rafael Jodar Beats Cameron Norrie to Put Spain Ahead in Davis Cup",
-          "source": "Dosya Haber",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRERaa0FKWWcycnZ1d09OSnNfS1RTWHR6T1U2Q2RBOXZoVmRWWW5ON1VTM3pwdVkwNW1na2dUR3hwLTRZMXNrQWhuX3p1NHFYWmNqMDZsXzlTUmM2VUlUdHhhblVYNnRNd3lrakg2SnR2NGZGWThpWmpFcnV1em5fNjhJMm1MV0VtZmt2MjlySXd6UTgzS3JYcFpBdFhmZzhYYUhEc3VuMU15ZDU5?oc=5",
-          "ts": 1795877939000
-        }
-      ]
+      "items": []
     },
     {
       "key": "worldcup",
       "label": "World Cup",
-      "items": [
-        {
-          "title": "Beach Soccer AFCON: Morocco beat Malawi 5-3, Angola win",
-          "source": "DNE Africa",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBLTFVwMm1Md05qcksycWhwclpwZVAyVmhla1FJOUdyOUVLbXdSQnJvS19DQzlLWUlCU2dzV0oteUtJYVdLYWxTd0NiRENVemtCQkdPN25tRGRMMGpjMlNvZjQ5M1lUcXhFdk5RazNyMlVjSTdNM3B3?oc=5",
-          "ts": 1795993620000
-        },
-        {
-          "title": "Mexico and Canada Seal 2027 Women's World Cup Spots as Haiti and Panama Fall",
-          "source": "懂球帝",
-          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE03dXo4bDY2bUtVZU1yTFJ0elRWNWxzSk1UcmhoSzNkR3ZTak1qWFlhZDBLemppb25wT3JoaWpyRnVwZ2lpS0FGcWVJcXMyNEE?oc=5",
-          "ts": 1795992480000
-        },
-        {
-          "title": "Mikaela Shiffrin reaches 100th World Cup slalom podium, but Camille Rast wins",
-          "source": "The New York Times",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNUE5EMHVrYm5sUzYzWjlEdjlYSm5ydENlTmdxaXJWalFpS09BVjdRbDNWdEJ4NHFKZndpYjZnQnZwOGt6cW1QaTNoWGdPOS01c3BuX1ByNDNBN20yX2xCZUdsM0FJQkh6WHVtdDJLVGJFejNPYThKRXRCZTNobmthckNhdGNaWnkwMWNOaFRRZVdKa0xnb091UmRpU3VUUjcxLWxCZ0h5UXlzLVEySUFhQ2hDX0JlcHJkN3VV?oc=5",
-          "ts": 1795985939000
-        },
-        {
-          "title": "FIFA delegation visits Tangier to assess Morocco’s preparations for 2030 World Cup",
-          "source": "HESPRESS English - Morocco News",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNMFJZLU9qTDY2RTZEQWVzMTF4Sm5oeVRTRnVjSy13OElxZU95S2JVbThadGVoclBJNDFkOFhTY2J0dFJnTWQ1djFfb19JX2lKcy1JaGhKZmpIdmFLMy1KSlcyUlhOeVJwOThWbmxaT3BVSERZRU44YkExMndUV2F3Q0NlUTBaRUVWajJMZFp0SWtBcTlPZjZCdGlxZEh0RGxHUDZERV9teTlXQWVsQzdNTm1CQV9WUzJv?oc=5",
-          "ts": 1795985497000
-        },
-        {
-          "title": "Neymar Jr reaches 500 goals: how the Brazilian joined soccer’s greats",
-          "source": "Red Bull",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE4waXJvRnlxYTZMLVVDZEo4cWl4VDEyMnJtbjdvVUI4VzZKOFQwckpsT1l2Qm0zY1pHbXZGRS1EejJKeUcwS05HOV9mazRvbU9NaTVpejl6bzd1UnJpZEl5ZkxFclVnQ1FzZm9ZVzlJYmxnZUNF?oc=5",
-          "ts": 1795985113000
-        },
-        {
-          "title": "American soccer remains fragile",
-          "source": "Sounder at Heart",
-          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFB6MVhvRmxvV2JDREFJT3VMbGkwVmpEMFVhdkN3T2x1NHM0WXdYRUFUeVF2cGNQbkdndlI3VzdDNDFCVzBOYmJTYnduN1N6bmlvZHNOWFpxMTZTdlkzcHBNQ3NuOWxNTU1VanBSbkhmcnd2VWI5ak9qcExpcw?oc=5",
-          "ts": 1795984206000
-        }
-      ]
+      "items": []
     },
     {
       "key": "macro",
       "label": "Macro",
-      "items": [
-        {
-          "title": "The Fed Is All but Guaranteed to Hike Rates in December. Here's the Good News for Investors.",
-          "source": "The Motley Fool",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOVi1teFZVZW5rLVRRNDdrNHItLVh0cmJwQ1pnYk5NRFg5dXJyV0FST0R3WUxySnBLQzBLdXpacjZ3bEgyVTZMTWR5UzB0MlF2Q282TFhoblhCNmxDaVc3RVdpV3NOZ0hGaEhHN0c4N2pKazFHWF9VZnVaTFAydFdpSFQ2aTdDNFFkUlJvcUVCZ1ptN3lZQ3VJbjVvTEpjS2tlNHFzcVRnS21ERDVmdFJEYWRn?oc=5",
-          "ts": 1795985102000
-        },
-        {
-          "title": "Steady US Job Growth Set to Keep the Fed’s Focus on Inflation",
-          "source": "Bloomberg.com",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOWFZHUS1tZm51Tm9uSVRDODVGVHFLRWduTjdZMEJQRFpOQW9hSnJweE0yNnJpUlpzal9jblpZNEpBbUUxbDVmTkstZF8yWHlqRG5VSmFpQmlhTzZuTlhtZzhEN0RhM1dSOHlMTkFDRnpEUklna29Rb05KRHB4UDJ2MzFYWWJMXzk0NWdkNEl6QkstUENtbEV3NFF0a1duRlNZRWNRMWFtNUZvT3ZYZEhGcHVn?oc=5",
-          "ts": 1795971254000
-        },
-        {
-          "title": "Thanksgiving dinner costs jump 6% as US debt hits $40.7 trillion: Why the Fed faces a tough interest rate choice",
-          "source": "Livemint",
-          "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPU1IyZFlkbFBPbFluazBiYW9vUVAzZGIxbDh2UTRIaEh3ZTJMNndjRHJORzgyNVFZZ2hxaXV5ZzNVN0dwRElhczFyUmgyVlZ5QnhFVlhKa1BISzRHSkEwQ2txNzN4VWRfUjVCYXJ1aWgwUkdWalVJMTNYYkFiVXVONjlub1c5VkFfOHVoT2RiMTIzYWx5T0ZnaTJoeEI3dzFjazRTSEdmaEdlZ1dWeFJEWTVDRUgweVdGTlh4SmtVYVZVMnJRMERZdTdBemd1bUFUOWw0QWMxM1NLWlFZVWZ0NWFUU1liZk9WRm9qM0FpbE1CN1Jt0gH6AUFVX3lxTE9ZWGlydHY1dGIxTjJDTkU0eTE5R3VCdFMzN085Vm8xSnNLMVg0SG5GdnFjV3ZjWlplRTQ2Rm4xRThUdFVBTkVuTjJONXRSeHhTcnAzN3MxUEhEeWVoYTdRMGdCUnREQWR4QVk4X2c0bUlGS3B0Z3Q0TU9HQjhxSjNkdjItWnRVQmdKWEFZUWY0U0NzUmE0MHVfLXBvUjZLUFhWbTBMeVk1aWU5Q1BESThXcE5YYzdvM1l1UGczSEZMZDdYZmRYQjdHaFd3XzVDTE1fS3dyM0Zod0lBcWFzajl1RXl5bkxYa2ZWZGlqd2x2WEtFSzBiX05BY2c?oc=5",
-          "ts": 1795959245000
-        },
-        {
-          "title": "Strong U.S. labor market puts Fed’s inflation fight to the test",
-          "source": "سانا",
-          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1qcnV5T2tkN1FxcHIySmV6bEFxM2hteWM0LW83c21sMEpXUjNsZTQtVUpyZ2E5eUJjamJ2OG11UUpIMWx5WXotcF93aUk?oc=5",
-          "ts": 1795954504000
-        },
-        {
-          "title": "President Donald Trump Recently Proclaimed That \"Inflation Is Solved\" -- but Economists and Several Economic Data Points Strongly Disagree",
-          "source": "The Motley Fool",
-          "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQS3RGblVSM0lvZGQ1dFlTSmtBR2RYMlYtOHlIMGpQUmNFam9uM0xzUENwbDZpSzVCY21KVTU4d3M4Vkt6cXQtOWVvWDNTbDQ1RjJlc1JlWTF3bHVTTHBsWVc2N1J0SGczYlVqSHNfdm9KeGJSaVNqR1NKUTk4YmZDNzFBTUNIZEJxZmprQ2JsQVhZakdIbFotLWowZWtLMVZxTkRRTEJreWg3dkRHaEpIZW53cDc5OVpCM2xsRUZBRjk5WXNxc0FOMkE1SE1kc1FFY3dpRHNoaUNzZkx2VFZySGZHdTktNGVn?oc=5",
-          "ts": 1795943162000
-        },
-        {
-          "title": "Midwest economy stagnant ahead of possible December Fed rate hike",
-          "source": "AOL.com",
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPUXdWYlFkMGx3ZFJUZ0VlWXNNSDBpS1VOR21SNmVoTnlvY0lJMEpTV2x5aGFuQktIMU54Z0U1bUZxRHlpWGRWd0lWUXlHSjN4WDVfU0ZkMDlyX29FakRQRUxocEw4aWVmTlBjeGJGb19CVEpab3djaG03UFFoS2Zicmd1bFJJdkR4N2FB?oc=5",
-          "ts": 1795918140000
-        }
-      ]
+      "items": []
     },
     {
       "key": "markets",
       "label": "Markets",
-      "items": [
-        {
-          "title": "Nasdaq futures rise slightly as Wall Street tries to build on last week’s bounce: Live updates",
-          "source": "CNBC",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE42SDBUUFlReDVySHNDbjRsYklwZzZFT3oxN1E1bVJBNlFhdTB0Y1Q5Y2lGUnBaTmtaTVF3OXM4OGctUzJ0REh0WFIwT0p0T1pjLWlER3c3enU0ODJvcEhtcWxpR0tqQ2dTVFJTU2xxaGJaVE54alc00gF8QVVfeXFMTmtrYXVNWThNVmNkUmlua0Z0MTRubTVCY1h0NjhmWnM4VEhtM2hVbDgySm45ZnhiZGRIX3hFUUxzS2lXLWUzQU5Oa0tEY0NhT3AwZGFKclloclZjVEEtdk5XeWNrNTJPMjEtSjNMT1NFTW1rd1RqR3lGMU04Tg?oc=5",
-          "ts": 1795993914000
-        },
-        {
-          "title": "\"Big Short\" Investor Steve Eisman Recommends These 4 Types of Investments to Navigate the S&P 500 Correction",
-          "source": "The Globe and Mail",
-          "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxQeU9SMUZmMm9ZSERfWjAtcC1QQnJ5WnJNZVdOVUNjdVdIS1JnM3FOVWJSTUwyN1VaVDViQk03Y0dfRzVudWtPT3hEQnA1NXJzdE9TcWxuaHY3Y054YzB6Sk1uM2hQVkpqZ25ldlhlYkhuZEVXbnFFQXNKNWFXRFJ6UktXTElRTE8tVEQtUHllT0pqQkZ1QTRfYTNoRmVCdGNKY3hua202VVNibTItMk12U0RucTMxR3p4bkRaM2dMaWxxTEdFeGFZcktoQWlKZEJtMzc3NmlyRURSSzkwSVcxaHVuTzhZMS1IWkJDV2NSWHFldkJWQTVLUG81WWl4VXk2RGNhT3Z2dkVyeEpMandHUWxJRldOS3VoSEE?oc=5",
-          "ts": 1795991429000
-        },
-        {
-          "title": "Asian Stocks Set to Gain With AI Rebound in Focus: Markets Wrap",
-          "source": "Bloomberg.com",
-          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPVHNvMndKSWJRSklyMW01NmZlOVVfRkVyR05HS0pvT3VEVzNldmM1dmc3UG5vQV94S2F2SkVDVWZrdHBnZXNFQ3hwNVFEZjZjbTBXOVR0dTdQOXlfVDdXTmFyd2hoRThFVlNkX2tfb3hrV0hGU2Y4TFFFRXNaa1NaZG93TGdybFlvZnl4WHhERjdKdXVV?oc=5",
-          "ts": 1795989780000
-        },
-        {
-          "title": "The Week Ahead: Jobs Report Tests S&P 500 Index Rebound",
-          "source": "FXEmpire",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPRW5Vcy1lS3Fsd3E0ZGktMWNiVEJNdFpfVWpYVjFRTWdaYktJVlg2N1JTaEZMOG9WbnFWYkthalgxbXM4aDY5cndjVjVUbHBNNHQ0VVBXQUVBOWFDTjBZUmNoLTk0eTdmTVl0RHpyRU80TDlDX2dSeUY4ZUxCdFlOYnAyUkMwa0JNME1ldU84X0V2cFY4MVVJTVloX0FvNjVqcWhjUDQyaw?oc=5",
-          "ts": 1795989132000
-        },
-        {
-          "title": "Ed Yardeni: S&P 500 Could Rise 8.5% by End of 2026 and Even More in 2027",
-          "source": "The Motley Fool",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPU19IR3lUcUxGb2lxR0Vkd29FdnhzZG1qWFN6anI1YW54Y05oZF9IMHNGNTdXNG4yOHFyQ1pSVU9QWVpWZWNyRHpmbzVYNFE1NW5kb3paYjd1VlFKUHExeG00ME9YYUkxWk1YcmozNDBtcFVlRW43T2gzTkxqTThaV2xmdVBYWGFSaUoyQWFETmh6R09ISWQ5MkdaWU1wMlU1a3pZT3hCR19WZFBkQ1c5emg1M2tHQQ?oc=5",
-          "ts": 1795988959000
-        },
-        {
-          "title": "\"Big Short\" Investor Steve Eisman Recommends These 4 Types of Investments to Navigate the S&P 500 Correction",
-          "source": "The Motley Fool",
-          "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQOU1UWXdDLUZYOTlIZnFJMk1FWDJBMl9VeENQbjlweUdEd3lLdkRhclJlc1pUQ2hOZGhaYnZwbUhEaVB1TFppSm84ODlPTzhKem5pRWRoSzk0RzMxWjBuZW5zc3Y2VGdMWmpCU2dUWHZrZm1pb0hpRzFDdnFhUmVRQmh1NmhrTm55Tkt0YjJ0TzE1SDBDcnpQSFFjTDBDTEVPT3RrM2NBUk9SdDJacEgyZUM1MnFKSHJYUEtHYzhGNW42azk5YU4yb0hkbi1wRC1iRVFmLWxxYUNmRW91bmJiZzFPRkZ5SnZt?oc=5",
-          "ts": 1795988702000
-        }
-      ]
+      "items": []
     },
     {
       "key": "biotech",
       "label": "Biotech",
-      "items": [
-        {
-          "title": "India targets global leadership in pharma innovation, biotech and medical research",
-          "source": "Times Kuwait",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQeUxoZHpYRFpmeVdLZ0d2UHlBMkJ2cHZyVm9kVzVHTTFGNWgtUjlCYWhfZjdjeWtLZWloN1lYSVg0c0owend1QUsxTEhtUnA3b25qVTFyUUFzbENtSENDZ3hNaE1Rd2ZyOTVhZDdvamU3QTNlTGlSTFJ2Nk5yQi1FcE4waDZNaW9FRkRGZGs4YWdyc19vQ0U3UXlfRFJxLVVCVGk5ejFBc3JzZw?oc=5",
-          "ts": 1795953279000
-        },
-        {
-          "title": "Korean biopharma firms tap China's fast drug development to expand pipelines",
-          "source": "머니투데이",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE83dGtaOUpiZU5IUVRqNGVMTTN6SEctbXhFZWd6djNnVjlwSWF3UzRGOUhNakNaLURwOW5tTm9DV05UNmxZMlpocEQ5enlzRGkyMk9CQVlLWHVJY25JVHlhcHBtN3BnR2ZxMWhEaHVn?oc=5",
-          "ts": 1795926171000
-        },
-        {
-          "title": "From Obesity Drugs to Cancer Treatments, Chinese Biotech Expands Its Role in AI-Driven Drug Discovery",
-          "source": "https://economy.ac/",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5wbmdvajF5LUpkM3puR05xUzBoUU5UazMtMm81ZUZ1LWpkS2JWZ1RLVEw0WlY5UGdLVWktbVlrMzFJdGhrMXlyQmVMc2J5ZjQ4M2VQYlJoQjJqdw?oc=5",
-          "ts": 1795916920000
-        },
-        {
-          "title": "ACT Brief: Oncology Program Decisions, Benchmarked Site Selection, and the American Biotech Edge",
-          "source": "Applied Clinical Trials Online",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOWDZrNlNQZzBYSTRJRmRRVVpIQ3ZySGdocFFsSXBHVFhkYnhpLUQ5c0p3X3FxdDVkQ1RjVDAzQ0RtUnMxanllRDFHNjhJSS1DM2hLZ0M3NGlJYkFGeVZNVHFqWU84eXd4eXhBSU11eUlyWGthNzNpdTdFVWV3cnU5MFhXeUY1elRBb2F5cFpWRlRYNThBVnM1RTEwdFJXenZnN3FYMWFlSEdiNXFDemNzYnF3SjdjTTBncmJN?oc=5",
-          "ts": 1795519621000
-        },
-        {
-          "title": "Q3 Healthcare Report Cites Federal Research Cuts and FDA Staff Losses as Pressures on Biotech",
-          "source": "Applied Clinical Trials Online",
-          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQSmtMY0Z3cS1ZQ0FfaW1DbnpZdDJKdHE5X21sWmRHcVNGTlFqRXNQUE9Yc1lJTWV4QVVPRG9Jc3pBLUd5Z1U1SGZJSzhUeFlPLThwUVpLd1RhVkRLNUpoM1JGdzl4RXRER0dIMGlHUlVNQldsbXpVcGFYSldPeXR3MDE1NVZmX1BhOEdmdnNzR25vM21lNk5wUFBOcXo1VHZtZDZsaFZDTWFNa3FMSS1GNTVCTkFiMXdnRV9xOWc3N1VIeGMxeGY0STNOb1I?oc=5",
-          "ts": 1795030017000
-        },
-        {
-          "title": "Sellas’ experimental blood cancer immunotherapy reduced risk of death in clinical trial",
-          "source": "STAT",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPeS0wYzFpWVF6bzNsZzRnWGlNYnFfWnQ0LWdXVi1lZGFUQlBhN2ZrNi0yMzZVQWY1Z2lzRnU3SHFveFh4ZVctVE83MkIwVFJJUFQtSGpRMTZvaWF0SnV1eDVadExIVHpmM1NiTDdkR1FodU9yQ3RWbmZyVlIteWpHX2daRTdFSGFnMHhJVE04d1ZnTjJqbDhGV0ln?oc=5",
-          "ts": 1794902400000
-        }
-      ]
+      "items": []
     },
     {
       "key": "biotechmkts",
       "label": "Biotech markets",
-      "items": [
-        {
-          "title": "As FDA delay sent Savara stock tumbling, analysts point to potential agency 'bandwidth issues'",
-          "source": "Fierce Pharma",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNbTg5NlN4Z3ZlempuUHE2N2w1Y3RsSGt4UGZ0MGM2TXpsNk55dDY0aTNpeUhQckpoRkd1aXhETlNxbEVtazhKZ2RuYmN0TFNhbGU5N2c5eExINXE5NEtjRGtQZWZLY2NJem04Z1djVlJxSGJNLU9QQjM4R2d3VnAtVUc4Sk1UREhxX0NLNlBFZm5pbWkzM0FLMG9wckZhQUFqaGhfZ3VXaU5jeUdHelRoU1hrWU0xQQ?oc=5",
-          "ts": 1795442460000
-        },
-        {
-          "title": "Biotech Stocks Facing FDA Decision In November 2026",
-          "source": "RTTNews",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOQm5xaFdaR1pHelZ4MjBlTG9YVDRRaS1uX2o5WU00WWVrQlZrZWZqZ1N4R19oY29ZcV92a3ktSV9wbW16S0lsdEUtZ3B5eW5HTTFZWWYwV2xVNnd2eC1kd0dvcW4xaE0taDB1MmU5NlU4SmczZ3ZPb0x4QUpGVGN3RzFCc3N3R1FobVpDZXBFTFlhZw?oc=5",
-          "ts": 1793257200000
-        },
-        {
-          "title": "Should FDA Clearance Require Action From Legend Biotech Stock Investors?",
-          "source": "Simply Wall St",
-          "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPbkdyVGljVUJVQWdULUphcThyYWNxRzdYaFFCSEpBakFJS0lBYTZkc1phOUZDVjRPbDNqZXVQVU56VkdFWnVJRXFQVEZDcWZmRnM0Vy1heE5Vc190UXBXeS1mYlJJaGw3NWo4RDdEWk5fd0xzYnFFa3VKdV84VWp3RWlwb1RkQVpfUFh1MGRMZF9PbTAxZkRvY2xlYk1DNldzUHpfOTJvbThidmxfOXZmU1pyQ1RLWVBLaDZGLWJ5M2ZfOUVXdDVodTZ1OHE3aldmNlU0M3JjcFpwbDBmb1dRd2Fn0gHnAUFVX3lxTE1Ca1BJbnhwRVNfNlhlSE5aX0VhRnRRQjVJZi1ZZ3hzd0tHU1YxNDhvbHF4RGktU3pYVUk2UWQ1dlNMeXFwZ0xZaWIwV2c1djVCcHZHcXpQcTFqb3hYMThtNlhyeXRBSjNYX2F1ZU8zQm5PVlptWE5jTHhLMVVpdDdPdk12d3BCY1JNaWJnaXNQeWxVV0gySWhIVXNuWGhnd2NEajdISEdxT1BDSHJqdUFXQ0VhejJISFp1YW03VzFsdWlOa2RCV0YwRU9WRWdZWnhkc21RbTB1NmpFc3RZelRsWmxBT0RKYw?oc=5",
-          "ts": 1792911600000
-        },
-        {
-          "title": "Gilead Sciences Is on an FDA Approval Hot Streak. Should You Buy the Stock Like There's No Tomorrow?",
-          "source": "The Motley Fool",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPUG1mRUc1a2FwWDh5UHBhd1JMM2hHaWpuQ1BDUlBMR1VHR09fbDBoeEk5eElrU2x6X0I2U1NmaW5JTU10NXIxN0xUd0V6X3VTdVo3NVdPejlxUjFaYkFwUXo2dEx6d2pXR3BGQlRxYXhVX2FVUVlqaHVZdWFJbnJBcjNkYndob1BsWDlqN2U4YW80eUxlWmNaSQ?oc=5",
-          "ts": 1792306800000
-        },
-        {
-          "title": "Biotech Stocks Facing FDA Decision In October 2026",
-          "source": "RTTNews",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQRDdPVGtOYlRCN0l3S1BkaW5OTHVsUDVDWXFWV2g5T3BQNVJaU21oVUV4MFN2X05jSW9BVlBXejZJN2pGcW11UlpZTlN0OVVhV2pyVHdSTGdDWDFIQXhUQ3l2ZUE1dWsxWHF4MWVITjdXUjh6YVAxdzlZbEFOTGpoa2dyUGtsQTJ0NnFrbUtMbEY?oc=5",
-          "ts": 1790665200000
-        },
-        {
-          "title": "5 Best Biotech Stocks for 2026 and How to Invest",
-          "source": "The Motley Fool",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQUzJDQTRnQ2pOU0JoUUJRT2YxYm9Qc3hIaFY4WktwR09HeDFLaVRCQ0dRRzF4RHJ1RnN3cTFVUFUyVzVjVFJjZmpuS3VCbTlpQ1RTQi1OcnhPWFZ1ZUJWTHpDN1hwbW51UGlBdUlFU3NrYzdXSWRob1Y0Q3F1QUs3c3dNcl9sNU16amtjT2lB?oc=5",
-          "ts": 1789369200000
-        }
-      ]
+      "items": []
     }
   ]
 }
