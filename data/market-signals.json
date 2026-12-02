@@ -1,164 +1,211 @@
 {
-  "updated": "2026-12-01T07:59:58.335Z",
+  "updated": "2026-12-02T09:37:49.534Z",
   "withNews": [
-    {
-      "question": "Will Ethereum dip to $1,600 November 30-December 6?",
-      "topic": "Markets",
-      "url": "https://polymarket.com/event/will-ethereum-dip-to-1600-november-30-december-6-2026",
-      "yes": 42,
-      "change24h": -25,
-      "vol24h": 7592,
-      "headlines": [
-        {
-          "title": "Bond traders are betting on more Fed rate hikes beyond December",
-          "source": "MarketWatch",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOZ2wtemxPcjdyUV9jTmhQSTNhTHJwSEtQRnhnOTVBV19PNHF0aDJCeXU2ZzhLM29UbnprSk5XZ0wxYU11UkdEQl9RWUliNFFzTVlENkVCajBvb2NJS0VGQjNFb2dmd2x6bUpqSndpWXdKQ1kwcHVpX0MzcEgyWTZTMk54cTVLT2RNc0t0SVhnak5KbEJOdWpzZk1nTkhBUGd1OVUtc1R0UTF5QQ?oc=5",
-          "cat": "Macro"
-        },
-        {
-          "title": "Fed Rate Hike Expected December 9 As Inflation Stays High",
-          "source": "Forbes",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPV2YxNGt2Wnc2eW9XS19zS01FQlctTk44ZmMydmc3cW96RDg1V05WMFpZdF81RVM2dVFHcXdqQkxLM2xmTUlzbVhXaHJJbVJxMk1lV3VHWWM1d2FHQlpic1BHOHVnQi12NHlyWklsWERWMWxYa1JvTHpodUJ1ZmtZZC1CUkpVRWZFemFLZEhZUlVPcXQzeXNRVDdKQQ?oc=5",
-          "cat": "Macro"
-        }
-      ]
-    },
-    {
-      "question": "Will Bitcoin dip to $56,000 November 30-December 6?",
-      "topic": "Markets",
-      "url": "https://polymarket.com/event/will-bitcoin-dip-to-56k-november-30-december-6-2026",
-      "yes": 23,
-      "change24h": -20,
-      "vol24h": 23323,
-      "headlines": [
-        {
-          "title": "Bond traders are betting on more Fed rate hikes beyond December",
-          "source": "MarketWatch",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOZ2wtemxPcjdyUV9jTmhQSTNhTHJwSEtQRnhnOTVBV19PNHF0aDJCeXU2ZzhLM29UbnprSk5XZ0wxYU11UkdEQl9RWUliNFFzTVlENkVCajBvb2NJS0VGQjNFb2dmd2x6bUpqSndpWXdKQ1kwcHVpX0MzcEgyWTZTMk54cTVLT2RNc0t0SVhnak5KbEJOdWpzZk1nTkhBUGd1OVUtc1R0UTF5QQ?oc=5",
-          "cat": "Macro"
-        },
-        {
-          "title": "Fed Rate Hike Expected December 9 As Inflation Stays High",
-          "source": "Forbes",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPV2YxNGt2Wnc2eW9XS19zS01FQlctTk44ZmMydmc3cW96RDg1V05WMFpZdF81RVM2dVFHcXdqQkxLM2xmTUlzbVhXaHJJbVJxMk1lV3VHWWM1d2FHQlpic1BHOHVnQi12NHlyWklsWERWMWxYa1JvTHpodUJ1ZmtZZC1CUkpVRWZFemFLZEhZUlVPcXQzeXNRVDdKQQ?oc=5",
-          "cat": "Macro"
-        }
-      ]
-    },
     {
       "question": "Will Bitcoin reach $62,000 November 30-December 6?",
       "topic": "Markets",
       "url": "https://polymarket.com/event/will-bitcoin-reach-62k-november-30-december-6-2026",
-      "yes": 72,
-      "change24h": 13,
-      "vol24h": 19982,
+      "yes": 45,
+      "change24h": -33,
+      "vol24h": 16830,
       "headlines": [
         {
-          "title": "Bond traders are betting on more Fed rate hikes beyond December",
-          "source": "MarketWatch",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOZ2wtemxPcjdyUV9jTmhQSTNhTHJwSEtQRnhnOTVBV19PNHF0aDJCeXU2ZzhLM29UbnprSk5XZ0wxYU11UkdEQl9RWUliNFFzTVlENkVCajBvb2NJS0VGQjNFb2dmd2x6bUpqSndpWXdKQ1kwcHVpX0MzcEgyWTZTMk54cTVLT2RNc0t0SVhnak5KbEJOdWpzZk1nTkhBUGd1OVUtc1R0UTF5QQ?oc=5",
-          "cat": "Macro"
-        },
-        {
-          "title": "Fed Rate Hike Expected December 9 As Inflation Stays High",
-          "source": "Forbes",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPV2YxNGt2Wnc2eW9XS19zS01FQlctTk44ZmMydmc3cW96RDg1V05WMFpZdF81RVM2dVFHcXdqQkxLM2xmTUlzbVhXaHJJbVJxMk1lV3VHWWM1d2FHQlpic1BHOHVnQi12NHlyWklsWERWMWxYa1JvTHpodUJ1ZmtZZC1CUkpVRWZFemFLZEhZUlVPcXQzeXNRVDdKQQ?oc=5",
-          "cat": "Macro"
-        }
-      ]
-    },
-    {
-      "question": "Will the US federal government take a stake in NVIDIA Corporation?",
-      "topic": "Macro",
-      "url": "https://polymarket.com/event/will-the-us-federal-government-take-a-stake-in-nvidia-corporation",
-      "yes": 17,
-      "change24h": -2,
-      "vol24h": 8117,
-      "headlines": [
-        {
-          "title": "Oracle down 70%, NVIDIA down 40%; S&P P/E ratio at a three-year low yet still not cheap—has the AI bubble truly burst?",
-          "source": "Moomoo",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPNXdwa2RFVHlWeHg1UWpoc3dfb2hKaFlnemNHVFBjMkJrMWVKc2o3eWZqWjEyZ2RES2lvanIyTUdWVmV1Q0RFMWxWZXNDLWFSUjlpY0g3Z3MxY05sNnVIdGhaNG9nMUdNOWUxdkUtVVVuWHRQZHcza2lEcTh0RVpHTkJCZUtIaWIt?oc=5",
+          "title": "S&P 500, Nasdaq climb as AI trade surges to begin December trading",
+          "source": "CNBC",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5tTDJQZ3hGdElIM3plQlpIQTlsQ3REZElyQmxMaWVYOWhDMENpNlN4TXI4NnhpMmVvZDMweUE0YUFnZ05XNjNLN3k0akQ0QTRmeTFfZWVBMGhuM1lMREtBM3JaRXVOemQzcGhwbHhraENHYzFTalBR0gF8QVVfeXFMTzdtemp4aUlIT3U3ejAxempRd3paWHRvVGIzYUhnSmVWSnp3VEhiM3EtOGxpZldzNWRoRlg2MHlSMjFGWmJLeXJfaWluTGkwZ29fTl9iN2pybHQ1RHdFbVViZlh0bHFiZDNLQmdHN1MxYUdyYm5WLUNPaFh2Uw?oc=5",
           "cat": "Markets"
+        },
+        {
+          "title": "4 Biotech Stocks to Watch Ahead of December FDA Decisions",
+          "source": "InvestorPlace",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPa0ZhSDlhT0lUWW83WVpkaTkxNmtFeEYxSFgzVTR4NDIxTjI0Tkd6NU16Sm9GajFlV2N5eVZrRDVaZlU2c0tWdHlub0tja245OE9TQWRYV2ZBa3Nqb1NQU0JIX1FnNmM1Z24tbjdNaE1Cby1HYVp2N2tVVkI5bm9EbmhWMWhheXNWS3c?oc=5",
+          "cat": "Biotech markets"
         }
       ]
     },
     {
-      "question": "Will there be no change in Fed interest rates after the December 2026 meeting?",
-      "topic": "Macro",
-      "url": "https://polymarket.com/event/will-there-be-no-change-in-fed-interest-rates-after-the-december-2026-meeting-20260729232808635",
-      "yes": 2,
-      "change24h": -1,
-      "vol24h": 1217184,
+      "question": "Will Bitcoin reach $64,000 November 30-December 6?",
+      "topic": "Markets",
+      "url": "https://polymarket.com/event/will-bitcoin-reach-64k-november-30-december-6-2026",
+      "yes": 17,
+      "change24h": -23,
+      "vol24h": 24341,
       "headlines": [
         {
-          "title": "Bond traders are betting on more Fed rate hikes beyond December",
-          "source": "MarketWatch",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOZ2wtemxPcjdyUV9jTmhQSTNhTHJwSEtQRnhnOTVBV19PNHF0aDJCeXU2ZzhLM29UbnprSk5XZ0wxYU11UkdEQl9RWUliNFFzTVlENkVCajBvb2NJS0VGQjNFb2dmd2x6bUpqSndpWXdKQ1kwcHVpX0MzcEgyWTZTMk54cTVLT2RNc0t0SVhnak5KbEJOdWpzZk1nTkhBUGd1OVUtc1R0UTF5QQ?oc=5",
+          "title": "S&P 500, Nasdaq climb as AI trade surges to begin December trading",
+          "source": "CNBC",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5tTDJQZ3hGdElIM3plQlpIQTlsQ3REZElyQmxMaWVYOWhDMENpNlN4TXI4NnhpMmVvZDMweUE0YUFnZ05XNjNLN3k0akQ0QTRmeTFfZWVBMGhuM1lMREtBM3JaRXVOemQzcGhwbHhraENHYzFTalBR0gF8QVVfeXFMTzdtemp4aUlIT3U3ejAxempRd3paWHRvVGIzYUhnSmVWSnp3VEhiM3EtOGxpZldzNWRoRlg2MHlSMjFGWmJLeXJfaWluTGkwZ29fTl9iN2pybHQ1RHdFbVViZlh0bHFiZDNLQmdHN1MxYUdyYm5WLUNPaFh2Uw?oc=5",
+          "cat": "Markets"
+        },
+        {
+          "title": "4 Biotech Stocks to Watch Ahead of December FDA Decisions",
+          "source": "InvestorPlace",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPa0ZhSDlhT0lUWW83WVpkaTkxNmtFeEYxSFgzVTR4NDIxTjI0Tkd6NU16Sm9GajFlV2N5eVZrRDVaZlU2c0tWdHlub0tja245OE9TQWRYV2ZBa3Nqb1NQU0JIX1FnNmM1Z24tbjdNaE1Cby1HYVp2N2tVVkI5bm9EbmhWMWhheXNWS3c?oc=5",
+          "cat": "Biotech markets"
+        }
+      ]
+    },
+    {
+      "question": "Will Ethereum reach $1,800 November 30-December 6?",
+      "topic": "Markets",
+      "url": "https://polymarket.com/event/will-ethereum-reach-1800-november-30-december-6-2026",
+      "yes": 20,
+      "change24h": -20,
+      "vol24h": 12523,
+      "headlines": [
+        {
+          "title": "S&P 500, Nasdaq climb as AI trade surges to begin December trading",
+          "source": "CNBC",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5tTDJQZ3hGdElIM3plQlpIQTlsQ3REZElyQmxMaWVYOWhDMENpNlN4TXI4NnhpMmVvZDMweUE0YUFnZ05XNjNLN3k0akQ0QTRmeTFfZWVBMGhuM1lMREtBM3JaRXVOemQzcGhwbHhraENHYzFTalBR0gF8QVVfeXFMTzdtemp4aUlIT3U3ejAxempRd3paWHRvVGIzYUhnSmVWSnp3VEhiM3EtOGxpZldzNWRoRlg2MHlSMjFGWmJLeXJfaWluTGkwZ29fTl9iN2pybHQ1RHdFbVViZlh0bHFiZDNLQmdHN1MxYUdyYm5WLUNPaFh2Uw?oc=5",
+          "cat": "Markets"
+        },
+        {
+          "title": "4 Biotech Stocks to Watch Ahead of December FDA Decisions",
+          "source": "InvestorPlace",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPa0ZhSDlhT0lUWW83WVpkaTkxNmtFeEYxSFgzVTR4NDIxTjI0Tkd6NU16Sm9GajFlV2N5eVZrRDVaZlU2c0tWdHlub0tja245OE9TQWRYV2ZBa3Nqb1NQU0JIX1FnNmM1Z24tbjdNaE1Cby1HYVp2N2tVVkI5bm9EbmhWMWhheXNWS3c?oc=5",
+          "cat": "Biotech markets"
+        }
+      ]
+    },
+    {
+      "question": "Kimberly Powell announced resignation or removal by December 31, 2026?",
+      "topic": "Macro",
+      "url": "https://polymarket.com/event/kimberly-powell-announced-resignation-or-removal-by-december-31-2026",
+      "yes": 26,
+      "change24h": 14,
+      "vol24h": 152467,
+      "headlines": [
+        {
+          "title": "S&P 500, Nasdaq climb as AI trade surges to begin December trading",
+          "source": "CNBC",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5tTDJQZ3hGdElIM3plQlpIQTlsQ3REZElyQmxMaWVYOWhDMENpNlN4TXI4NnhpMmVvZDMweUE0YUFnZ05XNjNLN3k0akQ0QTRmeTFfZWVBMGhuM1lMREtBM3JaRXVOemQzcGhwbHhraENHYzFTalBR0gF8QVVfeXFMTzdtemp4aUlIT3U3ejAxempRd3paWHRvVGIzYUhnSmVWSnp3VEhiM3EtOGxpZldzNWRoRlg2MHlSMjFGWmJLeXJfaWluTGkwZ29fTl9iN2pybHQ1RHdFbVViZlh0bHFiZDNLQmdHN1MxYUdyYm5WLUNPaFh2Uw?oc=5",
+          "cat": "Markets"
+        },
+        {
+          "title": "4 Biotech Stocks to Watch Ahead of December FDA Decisions",
+          "source": "InvestorPlace",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPa0ZhSDlhT0lUWW83WVpkaTkxNmtFeEYxSFgzVTR4NDIxTjI0Tkd6NU16Sm9GajFlV2N5eVZrRDVaZlU2c0tWdHlub0tja245OE9TQWRYV2ZBa3Nqb1NQU0JIX1FnNmM1Z24tbjdNaE1Cby1HYVp2N2tVVkI5bm9EbmhWMWhheXNWS3c?oc=5",
+          "cat": "Biotech markets"
+        }
+      ]
+    },
+    {
+      "question": "Will the Fed increase interest rates by 25 bps after the January 2027 meeting?",
+      "topic": "Macro",
+      "url": "https://polymarket.com/event/will-the-fed-increase-interest-rates-by-25-bps-after-the-january-2027-meeting-20260729233815506",
+      "yes": 57,
+      "change24h": 4,
+      "vol24h": 126221,
+      "headlines": [
+        {
+          "title": "Fed may raise rates as inflation persists, AI-driven stock market at risk",
+          "source": "Crypto Briefing",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPR1JuRzd2cDR1N205blRFbEt1RS1OYi1xUTVUVjlBLW50NlM3NVRlU3lqZFMyY2FoV0pfOXlHanM5dUtXSjF4OFo0dTNDUWhOUUNpU0xmRGQ2TGRtMlBicVhYYlExVTMzYlNuVFZmVURDUTczWmJrdjhmWmFEM3dONmZ0NGY3ZGNzM0g1bzlGOG5JQy00NHBGQVctZ2tJWjFkcXc?oc=5",
           "cat": "Macro"
         },
         {
-          "title": "Fed Rate Hike Expected December 9 As Inflation Stays High",
-          "source": "Forbes",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPV2YxNGt2Wnc2eW9XS19zS01FQlctTk44ZmMydmc3cW96RDg1V05WMFpZdF81RVM2dVFHcXdqQkxLM2xmTUlzbVhXaHJJbVJxMk1lV3VHWWM1d2FHQlpic1BHOHVnQi12NHlyWklsWERWMWxYa1JvTHpodUJ1ZmtZZC1CUkpVRWZFemFLZEhZUlVPcXQzeXNRVDdKQQ?oc=5",
+          "title": "What is the Federal Reserve? A former Fed official explains",
+          "source": "University of Rochester",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOenhreWFud1lNY0FJTTVXOG16bjcyUnd2RHBFcHVtWE92VEtpazdMbzFhdGJKWTFiZldLeHpDc2F2RWlLcks3SXltQnBZUW1zaTNYdzZWaHNveWdESDhhSl9kV05ZRzBpemRaV3NlZ1lPYU9YQ3I5LUJmbzZDdGljYl9peWgtMnBPT0RoZlFGcHE5YTJtVnBtZ2NuNVFSMWdMcjNDUEVXZEY4YnBX?oc=5",
           "cat": "Macro"
         }
       ]
     },
     {
-      "question": "Another Fed rate hike in 2026?",
+      "question": "Will there be no change in Fed interest rates after the January 2027 meeting?",
       "topic": "Macro",
-      "url": "https://polymarket.com/event/another-fed-rate-hike-in-2026",
-      "yes": 97,
-      "change24h": 1,
-      "vol24h": 45078,
+      "url": "https://polymarket.com/event/will-there-be-no-change-in-fed-interest-rates-after-the-january-2027-meeting-20260729233815505",
+      "yes": 39,
+      "change24h": -4,
+      "vol24h": 29776,
       "headlines": [
         {
-          "title": "Bond traders are betting on more Fed rate hikes beyond December",
-          "source": "MarketWatch",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOZ2wtemxPcjdyUV9jTmhQSTNhTHJwSEtQRnhnOTVBV19PNHF0aDJCeXU2ZzhLM29UbnprSk5XZ0wxYU11UkdEQl9RWUliNFFzTVlENkVCajBvb2NJS0VGQjNFb2dmd2x6bUpqSndpWXdKQ1kwcHVpX0MzcEgyWTZTMk54cTVLT2RNc0t0SVhnak5KbEJOdWpzZk1nTkhBUGd1OVUtc1R0UTF5QQ?oc=5",
+          "title": "Fed may raise rates as inflation persists, AI-driven stock market at risk",
+          "source": "Crypto Briefing",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPR1JuRzd2cDR1N205blRFbEt1RS1OYi1xUTVUVjlBLW50NlM3NVRlU3lqZFMyY2FoV0pfOXlHanM5dUtXSjF4OFo0dTNDUWhOUUNpU0xmRGQ2TGRtMlBicVhYYlExVTMzYlNuVFZmVURDUTczWmJrdjhmWmFEM3dONmZ0NGY3ZGNzM0g1bzlGOG5JQy00NHBGQVctZ2tJWjFkcXc?oc=5",
           "cat": "Macro"
         },
         {
-          "title": "Fed Rate Hike Expected December 9 As Inflation Stays High",
-          "source": "Forbes",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPV2YxNGt2Wnc2eW9XS19zS01FQlctTk44ZmMydmc3cW96RDg1V05WMFpZdF81RVM2dVFHcXdqQkxLM2xmTUlzbVhXaHJJbVJxMk1lV3VHWWM1d2FHQlpic1BHOHVnQi12NHlyWklsWERWMWxYa1JvTHpodUJ1ZmtZZC1CUkpVRWZFemFLZEhZUlVPcXQzeXNRVDdKQQ?oc=5",
+          "title": "What is the Federal Reserve? A former Fed official explains",
+          "source": "University of Rochester",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOenhreWFud1lNY0FJTTVXOG16bjcyUnd2RHBFcHVtWE92VEtpazdMbzFhdGJKWTFiZldLeHpDc2F2RWlLcks3SXltQnBZUW1zaTNYdzZWaHNveWdESDhhSl9kV05ZRzBpemRaV3NlZ1lPYU9YQ3I5LUJmbzZDdGljYl9peWgtMnBPT0RoZlFGcHE5YTJtVnBtZ2NuNVFSMWdMcjNDUEVXZEY4YnBX?oc=5",
           "cat": "Macro"
         }
       ]
     },
     {
-      "question": "Will San Antonio Spurs win the 2027 NBA Finals?",
+      "question": "Will Memphis Grizzlies win the 2027 NBA Finals?",
       "topic": "NBA",
-      "url": "https://polymarket.com/event/will-san-antonio-spurs-win-the-2027-nba-finals",
-      "yes": 24,
+      "url": "https://polymarket.com/event/will-memphis-grizzlies-win-the-2027-nba-finals",
+      "yes": 1,
       "change24h": 0,
-      "vol24h": 20592,
+      "vol24h": 29648,
       "headlines": [
         {
-          "title": "3 takeaways as Spurs lose to woeful Bucks without Wembanyama, Harper",
-          "source": "Yahoo Sports",
-          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQZ3IwT0x3VEpUT2ZaMHJiZWxRZjVZZ0JDTk5FZ1dGNHh3Uzk1cGx1X2MyaExtSW5odzgydjNhSVBZOW03MjZNTHZueFphVjVBTFJmU25ITW1qUUdlT1Y2SVRDUlVCQkFUaXhseldGM1dkSFNqdDJxSTdCekVwbEVUTFMxeEJYZDIyR1E?oc=5",
+          "title": "Fantastic Finish: LeBron James, Tyrese Maxey take over to beat Grizzlies",
+          "source": "NBA.com",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPWDhMZ2t0MlFNODNrV0E0dVNpSGg5aTV2VFlpQ0ZaaGQ1eHhmSnFlck5YNVB5dERkR2tBa2xhaHVVUDZweHFqZVk0M09QZzVTanpFQ3FPamw5ZXpBZTdLTWRTT2NfZTQyVmUtNURBZGJLRnVPRXZEOWYyV3hHTWVuQkk0ejh1NFNZN29zM3dySVBaWjA?oc=5",
           "cat": "NBA"
         }
       ]
     },
     {
-      "question": "Will the Tampa Bay Buccaneers win the 2027 NFL league championship?",
-      "topic": "NFL",
-      "url": "https://polymarket.com/event/will-the-tampa-bay-buccaneers-win-the-2027-nfl-league-championship",
-      "yes": 0,
+      "question": "Will Golden State Warriors win the 2027 NBA Finals?",
+      "topic": "NBA",
+      "url": "https://polymarket.com/event/will-golden-state-warriors-win-the-2027-nba-finals",
+      "yes": 2,
       "change24h": 0,
-      "vol24h": 16390,
+      "vol24h": 24592,
       "headlines": [
         {
-          "title": "Carolina Panthers vs. Tampa Bay Buccaneers Week 12 MNF Recap | NFL Daily",
-          "source": "NFL.com",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQYjhNTkM3UjRiNkZQQlZPLUd2bWtpLTYzUlhlOW5hTVJxamR5SnM1M1VjNXBzcVZLcFlBQnRBZjRkODNkdEw1czNBLTJScnVoV0pCWW54ZEtjWnZBcmg1ZWgwMGJadmtuUTJfVUh1UDhWMVBlTGRBQ3hIZUVMR21IOXdZcw?oc=5",
+          "title": "Postgame Warriors Talk: Yaxel Lendeborg ‑ 12/01/2026",
+          "source": "NBA.com",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNam9GWXhabExBUVVGYzJNSGRGcGN5R0lwNENaTnZ6ZElPVmN5eWFMVjJyVTdjc2Z5T3IzOWx5VDNjV041bWZVdHN6d19DTVJSQkV3S1d4X19HZTNzbU96Y2ozc3Q0T0JKdFRYQTd2elRQY0lLeEJyX1Q1R0FJQzV3XzhTRFRBVG9UWXVVNFJR?oc=5",
+          "cat": "NBA"
+        }
+      ]
+    },
+    {
+      "question": "Will the Minnesota Vikings win the 2027 NFL league championship?",
+      "topic": "NFL",
+      "url": "https://polymarket.com/event/will-the-minnesota-vikings-win-the-2027-nfl-league-championship",
+      "yes": 5,
+      "change24h": 0,
+      "vol24h": 9938,
+      "headlines": [
+        {
+          "title": "Micah Nori Postgame Interview |Portland Trail Blazers 104, Minnesota Timberwolves 113 | Dec. 1, 2026",
+          "source": "NBA.com",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQcnVWeHBvQU9GSDVKTy15SkNNcUVXcE1fUmtaN2hUTXA5UFZ6VUZVZjBEdW1UWnJBWnpqalVCRE9FczE0WjZ2RjI4djhOeFBUelZiTjFYUlNiVFlUeWx2R0JPUktTVlQtcnhTdkJQa3lFVlhrRzdBRWswWXJlWkFPa2NzdUtXeW93bUF4clhDeXdvUDl4bkctbk9YX2NWMklGWW16bGhFY041eVk2NWdaVnRuSm4ycFBZWjdTMHJmMWdlTzdpaEN1Sg?oc=5",
+          "cat": "NBA"
+        },
+        {
+          "title": "Vikings Making Moves to Prepare for the Stretch Run",
+          "source": "Yahoo Sports",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOLTY4clQwaGlCdVU5eFY5cmF3VkxZVHg3NG5ZYjlUZC1TNWNOVUgyRmIzTnJQSXRjT24xRDZIaVRtX25nYTM5MEdwRWV2V2hlcmpYQ21VQzRveGZCWDhEOE43MnFGTHBsaHZfLWRUSnMtY1hxaG91X3VFM09xZ3c3N0xwMGp3NUxzQTJ6bU1WVTZiVkU?oc=5",
           "cat": "NFL"
         }
       ]
     }
   ],
-  "moversOnly": []
+  "moversOnly": [
+    {
+      "question": "Will NVIDIA (NVDA) get a credit rating downgrade before 2028?",
+      "topic": "Markets",
+      "url": "https://polymarket.com/event/will-nvidia-get-a-credit-rating-downgrade-before-2028",
+      "yes": 60,
+      "change24h": 14,
+      "vol24h": 11876,
+      "headlines": []
+    },
+    {
+      "question": "Will the US federal government take a stake in NVIDIA Corporation?",
+      "topic": "Macro",
+      "url": "https://polymarket.com/event/will-the-us-federal-government-take-a-stake-in-nvidia-corporation",
+      "yes": 23,
+      "change24h": 6,
+      "vol24h": 34274,
+      "headlines": []
+    }
+  ]
 }
