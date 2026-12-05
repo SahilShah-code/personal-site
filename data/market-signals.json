@@ -1,13 +1,13 @@
 {
-  "updated": "2026-12-04T19:59:45.840Z",
+  "updated": "2026-12-05T04:56:49.983Z",
   "withNews": [
     {
-      "question": "Will Bitcoin dip to $48,000 November 30-December 6?",
+      "question": "Will the price of Ethereum be above $1,500 on December 6?",
       "topic": "Markets",
-      "url": "https://polymarket.com/event/will-bitcoin-dip-to-48k-november-30-december-6-2026",
-      "yes": 80,
-      "change24h": 32,
-      "vol24h": 127452,
+      "url": "https://polymarket.com/event/ethereum-above-1500-on-december-6-2026",
+      "yes": 11,
+      "change24h": -66,
+      "vol24h": 20152,
       "headlines": [
         {
           "title": "The U.S. Just Lost 6,000 Jobs and Wage Growth Fell Behind 3.8% Inflation. Why Kevin Warsh's Fed Is Still Poised to Raise Rates in December",
@@ -16,32 +16,10 @@
           "cat": "Macro"
         },
         {
-          "title": "Fed Interest-Rate Decision: A December Hike Is Expected. What Comes Next?",
-          "source": "Barron's",
-          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOZVFDUF9neHZnVmN3MDlXc2VHN2NYNUtrVlVIN3gxbUM4ZDFnX3RxR1JENG5HZkdRY1h3X1dVSUp2OGJITEk5Qm5DQTBvYU51dGQwU091enNTLXhKNGotcUp6X0xWSExSMXhua1Z2WWhjODJRWDlXWXdIbGJkdzdDV21nREZSTmM2MEE?oc=5",
-          "cat": "Macro"
-        }
-      ]
-    },
-    {
-      "question": "Will the price of Bitcoin be above $52,000 on December 6?",
-      "topic": "Markets",
-      "url": "https://polymarket.com/event/bitcoin-above-52k-on-december-6-2026",
-      "yes": 14,
-      "change24h": -32,
-      "vol24h": 16965,
-      "headlines": [
-        {
-          "title": "The U.S. Just Lost 6,000 Jobs and Wage Growth Fell Behind 3.8% Inflation. Why Kevin Warsh's Fed Is Still Poised to Raise Rates in December",
-          "source": "24/7 Wall St.",
-          "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOTktibmZoS3g5YUgwNlF3bWdqT09WZUtRa1UtWm5jR0o5TGJSTDBCZXZNWEZRd0FqUW85RFhQLTN3ZEtFazB0SFhtc2hrQnVMS1BUX1lCMlhlT0o3REJvclVFQlI4V0hXRFFDZ3JrYV8wZHFmNWRfYWV0Z3dudGc0ejVuMG0yN2FzeEdraHdTVGt3R2V1SHFQNjhRQ0NBVnlzOWl4MTdrcXFVQnJPaW9JY3l6YVNRNVBrODZ3MGVrSmc0NXBnODRtMHRFYmJzakVxdy14RkRJQUppRVdlMzFXcldFNW8zY0hLNmJWMEFOeTRRWjVmcjlIS29EVGRLUlVFd2w4aENB?oc=5",
-          "cat": "Macro"
-        },
-        {
-          "title": "Fed Interest-Rate Decision: A December Hike Is Expected. What Comes Next?",
-          "source": "Barron's",
-          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOZVFDUF9neHZnVmN3MDlXc2VHN2NYNUtrVlVIN3gxbUM4ZDFnX3RxR1JENG5HZkdRY1h3X1dVSUp2OGJITEk5Qm5DQTBvYU51dGQwU091enNTLXhKNGotcUp6X0xWSExSMXhua1Z2WWhjODJRWDlXWXdIbGJkdzdDV21nREZSTmM2MEE?oc=5",
-          "cat": "Macro"
+          "title": "4 Biotech Stocks to Watch Ahead of December FDA Decisions",
+          "source": "TradingView",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNRW14bzFtQndCUjl0VkRyTld6U0dkUFRncHZVUEExbFh5NlFYbXFGNmVZYm1YVDQwNG4xMndWNmxsNThhZC1WS1FSVFVFX05oY1dEUm1kYVRqZ1dGS0VtX2FtaWZXZDNQSy1wdHlEYU5yREJFWGFNLXFMaTNwSXdqREgxUUo2RUR2SEtjWGNUZ2IzRHB3TU4ySGVnVEo3YnNydzlQTi1SQlhJYzhoSW56bm1mMmtYLXMzXzVUcQ?oc=5",
+          "cat": "Biotech markets"
         }
       ]
     },
@@ -49,9 +27,9 @@
       "question": "Will the price of Bitcoin be above $50,000 on December 6?",
       "topic": "Markets",
       "url": "https://polymarket.com/event/bitcoin-above-50k-on-december-6-2026",
-      "yes": 35,
-      "change24h": -29,
-      "vol24h": 11405,
+      "yes": 7,
+      "change24h": -62,
+      "vol24h": 37438,
       "headlines": [
         {
           "title": "The U.S. Just Lost 6,000 Jobs and Wage Growth Fell Behind 3.8% Inflation. Why Kevin Warsh's Fed Is Still Poised to Raise Rates in December",
@@ -60,10 +38,32 @@
           "cat": "Macro"
         },
         {
-          "title": "Fed Interest-Rate Decision: A December Hike Is Expected. What Comes Next?",
-          "source": "Barron's",
-          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOZVFDUF9neHZnVmN3MDlXc2VHN2NYNUtrVlVIN3gxbUM4ZDFnX3RxR1JENG5HZkdRY1h3X1dVSUp2OGJITEk5Qm5DQTBvYU51dGQwU091enNTLXhKNGotcUp6X0xWSExSMXhua1Z2WWhjODJRWDlXWXdIbGJkdzdDV21nREZSTmM2MEE?oc=5",
+          "title": "Stocks Slump as the Rout in Tech and Bitcoin Deepens",
+          "source": "Nasdaq",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBUOFBJdTZPZHlJc1hNaEFGbVpFSjE5dkktTHVYMTFaX0Q2c0JpTEVLbm52cVYxMnBkTThuOXR4RHVVUFlDSEV2eEU0VE5ZUVVHUFJVYkkyUThGYUNPNUVpUDZRZW1CYWcyanR5NjhxOFBYUUo2ZDVDd0FOdF9reGs?oc=5",
+          "cat": "Markets"
+        }
+      ]
+    },
+    {
+      "question": "Will the price of Bitcoin be above $48,000 on December 7?",
+      "topic": "Markets",
+      "url": "https://polymarket.com/event/bitcoin-above-48k-on-december-7-2026",
+      "yes": 23,
+      "change24h": -56,
+      "vol24h": 21879,
+      "headlines": [
+        {
+          "title": "The U.S. Just Lost 6,000 Jobs and Wage Growth Fell Behind 3.8% Inflation. Why Kevin Warsh's Fed Is Still Poised to Raise Rates in December",
+          "source": "24/7 Wall St.",
+          "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOTktibmZoS3g5YUgwNlF3bWdqT09WZUtRa1UtWm5jR0o5TGJSTDBCZXZNWEZRd0FqUW85RFhQLTN3ZEtFazB0SFhtc2hrQnVMS1BUX1lCMlhlT0o3REJvclVFQlI4V0hXRFFDZ3JrYV8wZHFmNWRfYWV0Z3dudGc0ejVuMG0yN2FzeEdraHdTVGt3R2V1SHFQNjhRQ0NBVnlzOWl4MTdrcXFVQnJPaW9JY3l6YVNRNVBrODZ3MGVrSmc0NXBnODRtMHRFYmJzakVxdy14RkRJQUppRVdlMzFXcldFNW8zY0hLNmJWMEFOeTRRWjVmcjlIS29EVGRLUlVFd2w4aENB?oc=5",
           "cat": "Macro"
+        },
+        {
+          "title": "Stocks Slump as the Rout in Tech and Bitcoin Deepens",
+          "source": "Nasdaq",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBUOFBJdTZPZHlJc1hNaEFGbVpFSjE5dkktTHVYMTFaX0Q2c0JpTEVLbm52cVYxMnBkTThuOXR4RHVVUFlDSEV2eEU0VE5ZUVVHUFJVYkkyUThGYUNPNUVpUDZRZW1CYWcyanR5NjhxOFBYUUo2ZDVDd0FOdF9reGs?oc=5",
+          "cat": "Markets"
         }
       ]
     },
@@ -71,146 +71,157 @@
       "question": "Will the US federal government take a stake in NVIDIA Corporation?",
       "topic": "Macro",
       "url": "https://polymarket.com/event/will-the-us-federal-government-take-a-stake-in-nvidia-corporation",
-      "yes": 8,
-      "change24h": -17,
-      "vol24h": 47074,
+      "yes": 9,
+      "change24h": -9,
+      "vol24h": 53337,
       "headlines": [
         {
-          "title": "S&P 500 falls 1%, Nasdaq slides 2% as investors move out of Nvidia and other AI stocks: Live updates",
-          "source": "CNBC",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBFbDlLX1dkMmdLMVhtUkpPNHlRQUdhNi1COF9CZU1EMXo5X2RJQ2Y2Z0Vtbm1GM0FBNFo2VmtGcm1lSXFvT3ZLT1V3TjVvdmtidUdoREktMWhRUnBqNVN0NVJFQUljUmZiNGdrUC1jWVN2bkpQcWY00gF8QVVfeXFMT3RMbzFIMEJJUFR1eko2eDNIeGpXanpsSTNHbll1YVBGUnpMTkU5aUxkY1pBdV9GY2xDclVPTUwzaXJWZlFzRXUzR3RWQzdTTXJEWS1JdEhaX29iSFhmelhla2Q1alotcDlBYldROGlqWGdrdXFvaTJ0RU1TQw?oc=5",
+          "title": "S&P 500 Breaks Support As Nvidia Delays 10-Q; Fed Set To Hike",
+          "source": "Investor's Business Daily",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQODBLbnU0UTFldDVQNktuMFBka2M1U1dyYWthWkQwOHBHTXc0Zk5Xd0pNSEs1OWhhME5qZl9OTlhwZ2lrbDNfU04zT25vbklCV3NsZGVuUVZCTzM3RGgyNmgzV0twT0pwaWlFVkRZNmpWUm5QXzc5WlFmdDFuYjhBaHdSSnpmZUZlaGx1ZEpqWjI2bU5aVlZZTV9WZ0tqUFVMWVFqR3gwWEpMd1dBRVlQdmV4U2dNNDZuN210RnhCMHhuc2xySXFhczRrTHJ2SWM?oc=5",
           "cat": "Markets"
         }
       ]
     },
     {
-      "question": "Will the Bank of Canada increase the target for the overnight rate by 25 bps at the December interest rate announcement?",
+      "question": "Will the Fed increase interest rates by 25 bps after the March 2027 meeting?",
       "topic": "Macro",
-      "url": "https://polymarket.com/event/will-the-bank-of-canada-increase-the-target-for-the-overnight-rate-by-25-bps-at-the-december-interest-rate-announcement-20260908230600013",
-      "yes": 97,
-      "change24h": 6,
-      "vol24h": 33281,
-      "headlines": [
-        {
-          "title": "‘Winning brings winning’: Canada keen to close out 2026 with W Championship title",
-          "source": "The Lethbridge Herald",
-          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNVGNVaXBQQnNHNXEtam1IcnZjeWZRdHdJQXpFSlBpYVNsR2lLTC15SzhVTl9TRDhGQmd6OW1vSUpIS3pkZXNYc21SckVHeVBmUDNoQTNHMkx1azFxY0xwUUczZDliTUhteF9CR2RLejZkRHhRRXlYYWVvV0RvU3pXOC1YalgyLUxNN25UNHRTenJTYWt6ZU42TVRXR1doLXBXcXkzTndrR2FWNURtMWhyVDVnd21hQmJKSDYxSm9RcHZtcDlOM2FER1hoYTlyb3J2TUM3YUpPWk4yQQ?oc=5",
-          "cat": "World Cup"
-        },
-        {
-          "title": "The U.S. Just Lost 6,000 Jobs and Wage Growth Fell Behind 3.8% Inflation. Why Kevin Warsh's Fed Is Still Poised to Raise Rates in December",
-          "source": "24/7 Wall St.",
-          "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOTktibmZoS3g5YUgwNlF3bWdqT09WZUtRa1UtWm5jR0o5TGJSTDBCZXZNWEZRd0FqUW85RFhQLTN3ZEtFazB0SFhtc2hrQnVMS1BUX1lCMlhlT0o3REJvclVFQlI4V0hXRFFDZ3JrYV8wZHFmNWRfYWV0Z3dudGc0ejVuMG0yN2FzeEdraHdTVGt3R2V1SHFQNjhRQ0NBVnlzOWl4MTdrcXFVQnJPaW9JY3l6YVNRNVBrODZ3MGVrSmc0NXBnODRtMHRFYmJzakVxdy14RkRJQUppRVdlMzFXcldFNW8zY0hLNmJWMEFOeTRRWjVmcjlIS29EVGRLUlVFd2w4aENB?oc=5",
-          "cat": "Macro"
-        }
-      ]
-    },
-    {
-      "question": "Will there be no change in Fed interest rates after the January 2027 meeting?",
-      "topic": "Macro",
-      "url": "https://polymarket.com/event/will-there-be-no-change-in-fed-interest-rates-after-the-january-2027-meeting-20260729233815505",
-      "yes": 42,
-      "change24h": 5,
-      "vol24h": 120757,
+      "url": "https://polymarket.com/event/will-the-fed-increase-interest-rates-by-25-bps-after-the-march-2027-meeting",
+      "yes": 53,
+      "change24h": -9,
+      "vol24h": 19409,
       "headlines": [
         {
           "title": "Fed rate hike seen next week, with two on tap in 2027",
-          "source": "Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPLWpJNGhNc3ZpMVR5cVEtY0k4RzJkbzRXQzVrNVJyeWEtb0VfaWhWZ1lMZTJCNXBQamZPdW9FazllU0M3TllQTjFRby1LSWJOUHZoVEFuS3A4Z3ZCekNwSFVUVUwzOGxYSnF4azlfUXBQYW5JYmdrNnBDYU1aelFpdUtDVzM3UVlVVjhyWUUyQU5MQQ?oc=5",
+          "source": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQbmR0bU1XcFhZTEdVbG1mMU9JSlJieDRSR3VHVUs5X2tQYXNBM2JXS0FLdk5mVDBpRklrRnFpcVFUcDdQY1lwMEo0WGpyeGZiSmFpZWkxd2JKM084QUdnd3gzUnVoNWFoVE1Xdjd1MTJIR2tHcUUtNlFsQlUyYlVUWktOY25BRTNDNHc?oc=5",
           "cat": "Macro"
         },
         {
-          "title": "Fed to Raise Rates to Curb Inflation",
-          "source": "Wisevoter",
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPYTJRMFJabTNUaENab2VXSm9zeElxS1ZJZXQ2M2R2b2phVzJMdENMRElTR2xJSXZFYndibldVVXZXSTFBMGhrc1kxZXlIb1dDTWF2ZF81alpFVXNjbWo0dklremp6UkxvTGpPNlN5SDVheTdISVZEV0VlWS1aQy13RXYxZFc4ZUkzZlZuUA?oc=5",
+          "title": "Gold’s recovery faces a critical test as the Fed and inflation take center stage",
+          "source": "Kitco",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNTV9PN0Q3QVI0RFJOSTN4QXd1cTBwUEpRckdaY2d6cGVrMzc3U254SFFsM1NvQzNoNGtHRmNuZEtmTkdyeXZtZUU0R0hLWVlIV3VfYzVGWVdFbGY2Z3Y4TEE5S3F4eW9oc3hBdGt6ZHRYM2E2bVA1Wkd2YmdFZ2UwVGxpRWhQQU05ek9vWWRXRlYwVS1yWWd6V3l4SENuWERod2JrVVdyd0RyeE5zZDBuZGNzU25EdDA?oc=5",
           "cat": "Macro"
         }
       ]
     },
     {
-      "question": "Will the Seattle Seahawks win the 2027 NFL league championship?",
-      "topic": "NFL",
-      "url": "https://polymarket.com/event/will-the-seattle-seahawks-win-the-2027-nfl-league-championship",
-      "yes": 3,
-      "change24h": 0,
-      "vol24h": 33082,
+      "question": "Will the Fed increase interest rates by 25 bps after the January 2027 meeting?",
+      "topic": "Macro",
+      "url": "https://polymarket.com/event/will-the-fed-increase-interest-rates-by-25-bps-after-the-january-2027-meeting-20260729233815506",
+      "yes": 54,
+      "change24h": -7,
+      "vol24h": 188911,
       "headlines": [
         {
-          "title": "Cowboys vs. Seahawks: Where to watch 'Monday Night Football'",
-          "source": "ESPN",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQQkZmS0hxX2RFaWszM2gtOVo0ZVVLWU54WGZ6LWxzQWZCaVItWWxXNERta1o4SWE1ZmRHVkh0VVowWlBXcGJiTTNWTDU4enBfN3dtcERSSGgwamxudmVjNGVMNG9xdzhPbHB1VkdBRV8tRnJia2lqMjRZRnA3em5EX2Npd2VVMlBTZ3Awbi1MOVloNzNvc2twU0s1LVpRZk5QMHc?oc=5",
+          "title": "Fed rate hike seen next week, with two on tap in 2027",
+          "source": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQbmR0bU1XcFhZTEdVbG1mMU9JSlJieDRSR3VHVUs5X2tQYXNBM2JXS0FLdk5mVDBpRklrRnFpcVFUcDdQY1lwMEo0WGpyeGZiSmFpZWkxd2JKM084QUdnd3gzUnVoNWFoVE1Xdjd1MTJIR2tHcUUtNlFsQlUyYlVUWktOY25BRTNDNHc?oc=5",
+          "cat": "Macro"
+        },
+        {
+          "title": "Gold’s recovery faces a critical test as the Fed and inflation take center stage",
+          "source": "Kitco",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNTV9PN0Q3QVI0RFJOSTN4QXd1cTBwUEpRckdaY2d6cGVrMzc3U254SFFsM1NvQzNoNGtHRmNuZEtmTkdyeXZtZUU0R0hLWVlIV3VfYzVGWVdFbGY2Z3Y4TEE5S3F4eW9oc3hBdGt6ZHRYM2E2bVA1Wkd2YmdFZ2UwVGxpRWhQQU05ek9vWWRXRlYwVS1yWWd6V3l4SENuWERod2JrVVdyd0RyeE5zZDBuZGNzU25EdDA?oc=5",
+          "cat": "Macro"
+        }
+      ]
+    },
+    {
+      "question": "Will the Chicago Bears win the 2027 NFL league championship?",
+      "topic": "NFL",
+      "url": "https://polymarket.com/event/will-the-chicago-bears-win-the-2027-nfl-league-championship",
+      "yes": 8,
+      "change24h": -1,
+      "vol24h": 20498,
+      "headlines": [
+        {
+          "title": "NFC North Playoff Picture: Can Caleb Williams & the Bears HOLD OFF the Lions and Vikings?",
+          "source": "Yahoo Sports",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPVllpbGlEOF85cFQzOTdlTlpPd0thWUVhNVg4U3FxaUFWTDFkX0tONnZyWXkwWTVkSGZNZEVlY3AwR1VubkxzVnhMTDhteGdjTVllREI5XzNSeV93dGtCYlFTeWQxNjR2TVFqTnEyZ0ZQSnZzcFE3ZFFHUzhiYUVqcnF6NkVGRzZWbXVURnk2QQ?oc=5",
           "cat": "NFL"
         }
       ]
     },
     {
-      "question": "Will Detroit Pistons win the 2027 NBA Finals?",
+      "question": "Will Atlanta Hawks win the 2027 NBA Finals?",
       "topic": "NBA",
-      "url": "https://polymarket.com/event/will-detroit-pistons-win-the-2027-nba-finals",
-      "yes": 4,
+      "url": "https://polymarket.com/event/will-atlanta-hawks-win-the-2027-nba-finals",
+      "yes": 2,
       "change24h": 0,
-      "vol24h": 17905,
+      "vol24h": 46655,
       "headlines": [
         {
-          "title": "Celtics set to face Pistons in return to NBA Cup quarterfinals",
-          "source": "Boston Herald",
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPY1hQT1ZJeHJZWjlaV3lSamNTQWpMV05ocDhDSEt6NmJ2c21FR0c3RnBDU0poU2RjRm1jRW1ieU8wdDhwQmZxRC1VbGxEd0JhSnFkblQ2SHJnU2E3WEM2RFF1cE1xc2NFM19wU2ZoNzF1YTdBVkxsTlNacGZwYWVpMGVSUnIzb09LQ0tVVHNHdG5nUi00Y0J3b1ZrczJJOUNMV21QcWlB?oc=5",
+          "title": "Hawks' Lu Dort exits NBA Cup quarterfinal win with left shoulder contusion",
+          "source": "ESPN",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPMFZIUmRlWlo1WGVrV3J2SFhBQVFWNzFHWDhvMlgza215MjY1X2ZuWVQ3c0FaVGtsb0J2a09SMk5ERHlrTlNJa0VPbGlXeWdSd3VyN2N0S0tBTnFSdzZyLW1kaWtpNmdpd0k3RVZfSnEzdERJSjh2TWdsTFgzYW1OU2I0eDNOTExKc25HVXdRUUhCZDNlN3NtMDR0WlJZZHc3MlhKRVlOX1NzaE5LOVQ4?oc=5",
+          "cat": "NBA"
+        },
+        {
+          "title": "Aaron Wiggins explodes for 18 PTS in the 4th in Hawks NBA Cup Quarterfinal Win vs. 76ers",
+          "source": "NBA.com",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNcmxwZkp6R0VRcUMwUmI1OFo2dzU4cWpBdkpyWXdoTHVKSjdkcWR2Z2xHV21sUkFRTDhScnMwZjZpblMyNFVGV1E0WWRNUVpEX3FkTHNpV3AxQU1jd1pVa3RmLWNtMmxnczNDbGJwcXR6Mi04U1N4eW9TMGJTN2dDSmNBTWpPQndUU0ZZeTdNSEJGd1M2N2U3MTFkWDNJdW5uYTRfU2ZZN3djSEF6Y3E0YW5rSGtnZmVSbEpTNQ?oc=5",
           "cat": "NBA"
         }
       ]
     },
     {
-      "question": "Will San Antonio Spurs win the 2027 NBA Finals?",
+      "question": "Will Denver Nuggets win the 2027 NBA Finals?",
       "topic": "NBA",
-      "url": "https://polymarket.com/event/will-san-antonio-spurs-win-the-2027-nba-finals",
-      "yes": 26,
+      "url": "https://polymarket.com/event/will-denver-nuggets-win-the-2027-nba-finals",
+      "yes": 3,
       "change24h": 0,
-      "vol24h": 13013,
+      "vol24h": 30552,
       "headlines": [
         {
-          "title": "Spurs' Tarris Reed Jr., Mavs' Dusty May enjoy mutual respect",
+          "title": "Brian Windhorst points out the biggest concern for Denver if Nikola Jokic re-signs",
           "source": "Yahoo Sports",
-          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxObzZvMEt4Tk1tc085S2VUQlRVSDNkX3gyNWlUV0pLTTdMY2tjdnl5QVNSX0lxNFpYTVJnVk5jM3pycjVINzNkc3hjcEx3SzJnM3g0Z1NnSmZvcXdBekY1Z2t5UXlrSDk4NVdtSFRMMkhVTHNKWC1GcE82a3E2dlFnRWRDS04?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNLTloU3NCeFRfZ2dWTUIxQ0s1a1NLWWF3c2FqNkdFMlNHU3ZUTkxIZ1hvZlp3aEw2dktuZ0x6WmNUU3Z1SmRHblc0OVBOOXBSMFd6eTdSVkZIb2hiTHV0NFRNY3d2Z3dKSWgzdC1jUjByWXFtcmgwS2VBWUI1Znl5TzlzZlpuREJ3dnBvaU9PbldVMHdEeXc?oc=5",
           "cat": "NBA"
+        }
+      ]
+    },
+    {
+      "question": "Will the Kansas City Chiefs win the 2027 NFL league championship?",
+      "topic": "NFL",
+      "url": "https://polymarket.com/event/will-the-kansas-city-chiefs-win-the-2027-nfl-league-championship",
+      "yes": 10,
+      "change24h": 0,
+      "vol24h": 10825,
+      "headlines": [
+        {
+          "title": "AFC West Playoff Picture: Can the Broncos BEAT Mahomes & the Chiefs for the Division?",
+          "source": "Yahoo Sports",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNd2ZJbkVINi12dkQ1QmgybWVxN2dXUzRFckZkWGg2UDVIcy0xUy1QNlg2T2ZkVjYtekdoRVdDTEt2SHljeEZjbnBORC1RQnJ0UERmWXJZOTVVbkJsUzJjSWh3cUdWU3JXenZjcmoyRjU5TDdMelItUFYwT1U3RVJWNVBhNkZUZGl5RlJwRm9RXzc?oc=5",
+          "cat": "NFL"
+        }
+      ]
+    },
+    {
+      "question": "Will the Jacksonville Jaguars win the 2027 NFL league championship?",
+      "topic": "NFL",
+      "url": "https://polymarket.com/event/will-the-jacksonville-jaguars-win-the-2027-nfl-league-championship",
+      "yes": 9,
+      "change24h": 0,
+      "vol24h": 10723,
+      "headlines": [
+        {
+          "title": "AFC South Playoff Picture: C.J. Stroud's Texans SURGING! Can They Catch the Jaguars?",
+          "source": "Yahoo Sports",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNTk1yandnSTBUU2dKYTVKQjB3SjFuZDZWT3JKQnRLNkNNSFRnSDFqSkRGb3FRQm80Vm52d1VHcWthc3BNM1pOQWwtNGZwWms3eFU2Sll3b2UyZ2p5U0hoZjg0ZnFYaHFvY3ptQllSWHk5eHJ3Y2twWDd1TndQRGlfcG8xRVRjVDlEcVE?oc=5",
+          "cat": "NFL"
         }
       ]
     }
   ],
   "moversOnly": [
     {
-      "question": "Bitcoin quantum-resistant upgrade activated by June 30, 2027?",
-      "topic": "Markets",
-      "url": "https://polymarket.com/event/bitcoin-quantum-resistant-upgrade-activated-by-june-30-2027",
-      "yes": 16,
-      "change24h": -28,
-      "vol24h": 19044,
-      "headlines": []
-    },
-    {
       "question": "Will Nvidia’s market capitalization be less than $4.00T at the end of 2026?",
       "topic": "Markets",
       "url": "https://polymarket.com/event/will-nvidias-market-capitalization-be-less-than-3pt50t-at-the-end-of-2026-1785882876109",
-      "yes": 84,
-      "change24h": 13,
-      "vol24h": 11274,
-      "headlines": []
-    },
-    {
-      "question": "Will Satoshi move any Bitcoin by June 30, 2027?",
-      "topic": "Markets",
-      "url": "https://polymarket.com/event/will-satoshi-move-any-bitcoin-by-june-30-2027",
-      "yes": 15,
-      "change24h": 4,
-      "vol24h": 52527,
-      "headlines": []
-    },
-    {
-      "question": "Bitcoin quantum-resistant upgrade activated by March 31, 2027?",
-      "topic": "Markets",
-      "url": "https://polymarket.com/event/bitcoin-quantum-resistant-upgrade-activated-by-march-31-2027",
-      "yes": 7,
-      "change24h": -4,
-      "vol24h": 20859,
+      "yes": 86,
+      "change24h": 12,
+      "vol24h": 16988,
       "headlines": []
     }
   ]
