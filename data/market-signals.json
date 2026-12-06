@@ -1,123 +1,133 @@
 {
-  "updated": "2026-12-05T23:32:53.311Z",
+  "updated": "2026-12-06T04:36:02.147Z",
   "withNews": [
     {
-      "question": "Will Satoshi move any Bitcoin by December 31, 2027?",
+      "question": "Bitcoin quantum-resistant upgrade activated by June 30, 2027?",
       "topic": "Markets",
-      "url": "https://polymarket.com/event/will-satoshi-move-any-bitcoin-by-december-31-2027",
-      "yes": 59,
-      "change24h": 39,
-      "vol24h": 98104,
+      "url": "https://polymarket.com/event/bitcoin-quantum-resistant-upgrade-activated-by-june-30-2027",
+      "yes": 20,
+      "change24h": -9,
+      "vol24h": 19721,
       "headlines": [
         {
-          "title": "4 Biotech Stocks to Watch Ahead of December FDA Decisions",
-          "source": "TradingView",
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNRW14bzFtQndCUjl0VkRyTld6U0dkUFRncHZVUEExbFh5NlFYbXFGNmVZYm1YVDQwNG4xMndWNmxsNThhZC1WS1FSVFVFX05oY1dEUm1kYVRqZ1dGS0VtX2FtaWZXZDNQSy1wdHlEYU5yREJFWGFNLXFMaTNwSXdqREgxUUo2RUR2SEtjWGNUZ2IzRHB3TU4ySGVnVEo3YnNydzlQTi1SQlhJYzhoSW56bm1mMmtYLXMzXzVUcQ?oc=5",
-          "cat": "Biotech markets"
-        },
-        {
-          "title": "Biotech Stocks Facing FDA Decision In December 2026",
-          "source": "RTTNews",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQMWxMZ0dkVHFVMGEzSlM1ZHV6dlBRYW4xU19kODl2SUdyMjRsc1ltbXBOb1F5UWZERGJyLThkcWVDcUIwLXNfM1NudTBZd1BkLWdtUTNySHNEZ1lnNEVoSmUtR0lxYXU0UktuaHdrQ1o3cUUxUzY0Mkc0d0Q5TGF3ZWJpNHdTTjJDdkZJYk1fX2xvZw?oc=5",
-          "cat": "Biotech markets"
+          "title": "Futures: Bitcoin, Nvidia, Fed Hike, 23-Hour Trading In Focus",
+          "source": "Investor's Business Daily",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQODBLbnU0UTFldDVQNktuMFBka2M1U1dyYWthWkQwOHBHTXc0Zk5Xd0pNSEs1OWhhME5qZl9OTlhwZ2lrbDNfU04zT25vbklCV3NsZGVuUVZCTzM3RGgyNmgzV0twT0pwaWlFVkRZNmpWUm5QXzc5WlFmdDFuYjhBaHdSSnpmZUZlaGx1ZEpqWjI2bU5aVlZZTV9WZ0tqUFVMWVFqR3gwWEpMd1dBRVlQdmV4U2dNNDZuN210RnhCMHhuc2xySXFhczRrTHJ2SWM?oc=5",
+          "cat": "Markets"
         }
       ]
     },
     {
-      "question": "Will Ethereum reach $1,600 in December?",
+      "question": "Bitcoin quantum-resistant upgrade activated by March 31, 2027?",
       "topic": "Markets",
-      "url": "https://polymarket.com/event/will-ethereum-reach-1600-in-december-2026",
-      "yes": 39,
-      "change24h": -31,
-      "vol24h": 15222,
+      "url": "https://polymarket.com/event/bitcoin-quantum-resistant-upgrade-activated-by-march-31-2027",
+      "yes": 17,
+      "change24h": -8,
+      "vol24h": 26085,
       "headlines": [
-        {
-          "title": "4 Biotech Stocks to Watch Ahead of December FDA Decisions",
-          "source": "TradingView",
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNRW14bzFtQndCUjl0VkRyTld6U0dkUFRncHZVUEExbFh5NlFYbXFGNmVZYm1YVDQwNG4xMndWNmxsNThhZC1WS1FSVFVFX05oY1dEUm1kYVRqZ1dGS0VtX2FtaWZXZDNQSy1wdHlEYU5yREJFWGFNLXFMaTNwSXdqREgxUUo2RUR2SEtjWGNUZ2IzRHB3TU4ySGVnVEo3YnNydzlQTi1SQlhJYzhoSW56bm1mMmtYLXMzXzVUcQ?oc=5",
-          "cat": "Biotech markets"
-        },
-        {
-          "title": "Biotech Stocks Facing FDA Decision In December 2026",
-          "source": "RTTNews",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQMWxMZ0dkVHFVMGEzSlM1ZHV6dlBRYW4xU19kODl2SUdyMjRsc1ltbXBOb1F5UWZERGJyLThkcWVDcUIwLXNfM1NudTBZd1BkLWdtUTNySHNEZ1lnNEVoSmUtR0lxYXU0UktuaHdrQ1o3cUUxUzY0Mkc0d0Q5TGF3ZWJpNHdTTjJDdkZJYk1fX2xvZw?oc=5",
-          "cat": "Biotech markets"
-        }
-      ]
-    },
-    {
-      "question": "Will the price of Ethereum be above $1,400 on December 7?",
-      "topic": "Markets",
-      "url": "https://polymarket.com/event/ethereum-above-1400-on-december-7-2026",
-      "yes": 23,
-      "change24h": -31,
-      "vol24h": 11740,
-      "headlines": [
-        {
-          "title": "4 Biotech Stocks to Watch Ahead of December FDA Decisions",
-          "source": "TradingView",
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNRW14bzFtQndCUjl0VkRyTld6U0dkUFRncHZVUEExbFh5NlFYbXFGNmVZYm1YVDQwNG4xMndWNmxsNThhZC1WS1FSVFVFX05oY1dEUm1kYVRqZ1dGS0VtX2FtaWZXZDNQSy1wdHlEYU5yREJFWGFNLXFMaTNwSXdqREgxUUo2RUR2SEtjWGNUZ2IzRHB3TU4ySGVnVEo3YnNydzlQTi1SQlhJYzhoSW56bm1mMmtYLXMzXzVUcQ?oc=5",
-          "cat": "Biotech markets"
-        },
-        {
-          "title": "Biotech Stocks Facing FDA Decision In December 2026",
-          "source": "RTTNews",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQMWxMZ0dkVHFVMGEzSlM1ZHV6dlBRYW4xU19kODl2SUdyMjRsc1ltbXBOb1F5UWZERGJyLThkcWVDcUIwLXNfM1NudTBZd1BkLWdtUTNySHNEZ1lnNEVoSmUtR0lxYXU0UktuaHdrQ1o3cUUxUzY0Mkc0d0Q5TGF3ZWJpNHdTTjJDdkZJYk1fX2xvZw?oc=5",
-          "cat": "Biotech markets"
-        }
-      ]
-    },
-    {
-      "question": "Kimberly Powell announced resignation or removal by December 31, 2026?",
-      "topic": "Macro",
-      "url": "https://polymarket.com/event/kimberly-powell-announced-resignation-or-removal-by-december-31-2026",
-      "yes": 15,
-      "change24h": -5,
-      "vol24h": 25759,
-      "headlines": [
-        {
-          "title": "4 Biotech Stocks to Watch Ahead of December FDA Decisions",
-          "source": "TradingView",
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNRW14bzFtQndCUjl0VkRyTld6U0dkUFRncHZVUEExbFh5NlFYbXFGNmVZYm1YVDQwNG4xMndWNmxsNThhZC1WS1FSVFVFX05oY1dEUm1kYVRqZ1dGS0VtX2FtaWZXZDNQSy1wdHlEYU5yREJFWGFNLXFMaTNwSXdqREgxUUo2RUR2SEtjWGNUZ2IzRHB3TU4ySGVnVEo3YnNydzlQTi1SQlhJYzhoSW56bm1mMmtYLXMzXzVUcQ?oc=5",
-          "cat": "Biotech markets"
-        },
-        {
-          "title": "Biotech Stocks Facing FDA Decision In December 2026",
-          "source": "RTTNews",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQMWxMZ0dkVHFVMGEzSlM1ZHV6dlBRYW4xU19kODl2SUdyMjRsc1ltbXBOb1F5UWZERGJyLThkcWVDcUIwLXNfM1NudTBZd1BkLWdtUTNySHNEZ1lnNEVoSmUtR0lxYXU0UktuaHdrQ1o3cUUxUzY0Mkc0d0Q5TGF3ZWJpNHdTTjJDdkZJYk1fX2xvZw?oc=5",
-          "cat": "Biotech markets"
-        }
-      ]
-    },
-    {
-      "question": "Will there be no change in Fed interest rates after the January 2027 meeting?",
-      "topic": "Macro",
-      "url": "https://polymarket.com/event/will-there-be-no-change-in-fed-interest-rates-after-the-january-2027-meeting-20260729233815505",
-      "yes": 41,
-      "change24h": -2,
-      "vol24h": 12357,
-      "headlines": [
-        {
-          "title": "Fed, Bank of Canada to Kick Off Year-End Round of Rate Hikes",
-          "source": "Bloomberg.com",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOa3VGWUJKYllqaDFkXzBuZFlYa2V3WXF2dzVhbUdnYzFNODluRlRJeG5McEhwaXFBajZkUWRhQWdVVWFZY1J3bnlZb2FKQmpfemFOczM4cU5LejdleWlvZFZ5bi1MTTgwY2lKQWZpblo2QWg5LTZ3WlNESnMyWUlEa0lncE5GVTZXRUZOaFYzOXBDVmYtX2d6eEFQcDY5MkcyM1VrMlBZRUJLUUxnRGlF?oc=5",
-          "cat": "Macro"
-        },
         {
           "title": "Fed Expected to Continue Tightening, with Some Projections Pointing to Three Hikes Through Next March",
           "source": "news.sbs.co.kr",
           "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9wUml5MHExeXQ1bk5Yc2xNSTh4LWlINkpNM0lxcm1raFBwbEZXblE1YXZhRkRsaFNiU3g3N3VCcmJjOEMzVTNOYy1KSjc0MXl3ZzRmWTlIcUdETV9zSDVOOE5zdjJkeXpTdnIwNDFR?oc=5",
           "cat": "Macro"
+        },
+        {
+          "title": "Futures: Bitcoin, Nvidia, Fed Hike, 23-Hour Trading In Focus",
+          "source": "Investor's Business Daily",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQODBLbnU0UTFldDVQNktuMFBka2M1U1dyYWthWkQwOHBHTXc0Zk5Xd0pNSEs1OWhhME5qZl9OTlhwZ2lrbDNfU04zT25vbklCV3NsZGVuUVZCTzM3RGgyNmgzV0twT0pwaWlFVkRZNmpWUm5QXzc5WlFmdDFuYjhBaHdSSnpmZUZlaGx1ZEpqWjI2bU5aVlZZTV9WZ0tqUFVMWVFqR3gwWEpMd1dBRVlQdmV4U2dNNDZuN210RnhCMHhuc2xySXFhczRrTHJ2SWM?oc=5",
+          "cat": "Markets"
         }
       ]
     },
     {
-      "question": "Will the Fed decrease interest rates by 25 bps after the January 2027 meeting?",
+      "question": "Will Bitcoin reach $52,500 in December?",
+      "topic": "Markets",
+      "url": "https://polymarket.com/event/will-bitcoin-reach-52pt5k-in-december-2026",
+      "yes": 43,
+      "change24h": -7,
+      "vol24h": 70361,
+      "headlines": [
+        {
+          "title": "Futures: Bitcoin, Nvidia, Fed Hike, 23-Hour Trading In Focus",
+          "source": "Investor's Business Daily",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQODBLbnU0UTFldDVQNktuMFBka2M1U1dyYWthWkQwOHBHTXc0Zk5Xd0pNSEs1OWhhME5qZl9OTlhwZ2lrbDNfU04zT25vbklCV3NsZGVuUVZCTzM3RGgyNmgzV0twT0pwaWlFVkRZNmpWUm5QXzc5WlFmdDFuYjhBaHdSSnpmZUZlaGx1ZEpqWjI2bU5aVlZZTV9WZ0tqUFVMWVFqR3gwWEpMd1dBRVlQdmV4U2dNNDZuN210RnhCMHhuc2xySXFhczRrTHJ2SWM?oc=5",
+          "cat": "Markets"
+        },
+        {
+          "title": "4 Biotech Stocks to Watch Ahead of December FDA Decisions",
+          "source": "InvestorPlace",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPa0ZhSDlhT0lUWW83WVpkaTkxNmtFeEYxSFgzVTR4NDIxTjI0Tkd6NU16Sm9GajFlV2N5eVZrRDVaZlU2c0tWdHlub0tja245OE9TQWRYV2ZBa3Nqb1NQU0JIX1FnNmM1Z24tbjdNaE1Cby1HYVp2N2tVVkI5bm9EbmhWMWhheXNWS3c?oc=5",
+          "cat": "Biotech markets"
+        }
+      ]
+    },
+    {
+      "question": "Will the Detroit Pistons win the 2026 NBA Cup?",
+      "topic": "NBA",
+      "url": "https://polymarket.com/event/will-the-detroit-pistons-win-the-2026-nba-cup",
+      "yes": 0,
+      "change24h": -5,
+      "vol24h": 10757,
+      "headlines": [
+        {
+          "title": "Paul George heckler ejected after altercation in Celtics-Pistons game",
+          "source": "Boston Herald",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQeHQ3Y1RiNFVVRmV6OW5fa1RkNGFDdmd6ODJGSTRrQ28zNk5BbjBtYkNjWVNUaVVBQTNicXliTWU3bTNrVnMzTkFUNU8ySzVkTVBVZW1JQVloRi0temhiaTg5ajBvMXlTTWZwUWZJYXhLd1NZVTAwYnJveEZMb2dqUDN0bmRmeElwVWNWc0J6WjBHN2NUZzJwWnZQVjRrUEE2U0t1ampLRGFNTHItd3pF?oc=5",
+          "cat": "NBA"
+        },
+        {
+          "title": "Tatum and Pritchard lead Celtics past Pistons in NBA Cup quarterfinal, 117-103",
+          "source": "Macomb Daily",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQdDd6SzV0UmpWTHpMSjVxR1BLLWVCYlBJWjFOQXkwZGVmaEgxTEpTXy16dkVHNUNfVW00X0UzcktVWmJBWEU2dEN4ampibjZTeHJ0YS1tYmFFU3JMV29yQmtzR2VIVE1mV2RNNkt1SU85TkR3c0FLUmpKNGI0N1N1LXFadGYxdl80amJmVklvM0h0Y1hYNVkwbGRZdUhEWnlVcmd1RVlaUFdaNXBlQVJCaWJyS0F1Q0Jy?oc=5",
+          "cat": "NBA"
+        }
+      ]
+    },
+    {
+      "question": "Will the US federal government take a stake in NVIDIA Corporation?",
       "topic": "Macro",
-      "url": "https://polymarket.com/event/will-the-fed-decrease-interest-rates-by-25-bps-after-the-january-2027-meeting-20260729233815504",
-      "yes": 2,
+      "url": "https://polymarket.com/event/will-the-us-federal-government-take-a-stake-in-nvidia-corporation",
+      "yes": 11,
+      "change24h": 3,
+      "vol24h": 10297,
+      "headlines": [
+        {
+          "title": "Futures: Bitcoin, Nvidia, Fed Hike, 23-Hour Trading In Focus",
+          "source": "Investor's Business Daily",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQODBLbnU0UTFldDVQNktuMFBka2M1U1dyYWthWkQwOHBHTXc0Zk5Xd0pNSEs1OWhhME5qZl9OTlhwZ2lrbDNfU04zT25vbklCV3NsZGVuUVZCTzM3RGgyNmgzV0twT0pwaWlFVkRZNmpWUm5QXzc5WlFmdDFuYjhBaHdSSnpmZUZlaGx1ZEpqWjI2bU5aVlZZTV9WZ0tqUFVMWVFqR3gwWEpMd1dBRVlQdmV4U2dNNDZuN210RnhCMHhuc2xySXFhczRrTHJ2SWM?oc=5",
+          "cat": "Markets"
+        }
+      ]
+    },
+    {
+      "question": "Will the Bank of Canada increase the target for the overnight rate by 25 bps at the December interest rate announcement?",
+      "topic": "Macro",
+      "url": "https://polymarket.com/event/will-the-bank-of-canada-increase-the-target-for-the-overnight-rate-by-25-bps-at-the-december-interest-rate-announcement-20260908230600013",
+      "yes": 94,
       "change24h": 1,
-      "vol24h": 20717,
+      "vol24h": 11202,
+      "headlines": [
+        {
+          "title": "Glory for Canada in Concacaf W Championship win",
+          "source": "Equalizer Soccer",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNaGhWSVJEVnZNcGNUWjczN2p3cENDQnNmaUlaMDBUN3V0Nkp1eXFBR2ZpTVhYNHZGdkc2b0VyYkpQUWd1RDBjeUJJMmkyMlF2dVI0QzBTX0FNdFhSQkxyMmV0V082aEd6b0NJNTZEVDNRLThTc09IREJFU0RFMll0TVZTWFBfQ1lOdnlBVnctN1E?oc=5",
+          "cat": "World Cup"
+        },
+        {
+          "title": "Fed, Bank of Canada to Kick Off Year-End Round of Rate Hikes",
+          "source": "Bloomberg.com",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOa3VGWUJKYllqaDFkXzBuZFlYa2V3WXF2dzVhbUdnYzFNODluRlRJeG5McEhwaXFBajZkUWRhQWdVVWFZY1J3bnlZb2FKQmpfemFOczM4cU5LejdleWlvZFZ5bi1MTTgwY2lKQWZpblo2QWg5LTZ3WlNESnMyWUlEa0lncE5GVTZXRUZOaFYzOXBDVmYtX2d6eEFQcDY5MkcyM1VrMlBZRUJLUUxnRGlF?oc=5",
+          "cat": "Macro"
+        }
+      ]
+    },
+    {
+      "question": "Will the Fed decrease interest rates by 50+ bps after the December 2026 meeting?",
+      "topic": "Macro",
+      "url": "https://polymarket.com/event/will-the-fed-decrease-interest-rates-by-50-bps-after-the-december-2026-meeting-20260729232808633",
+      "yes": 0,
+      "change24h": 0,
+      "vol24h": 924606,
       "headlines": [
         {
           "title": "Fed, Bank of Canada to Kick Off Year-End Round of Rate Hikes",
@@ -139,44 +149,38 @@
       "url": "https://polymarket.com/event/will-detroit-pistons-win-the-2027-nba-finals",
       "yes": 4,
       "change24h": 0,
-      "vol24h": 15766,
+      "vol24h": 15526,
       "headlines": [
         {
-          "title": "Pistons first-round pick available vs. Celtics, but will he play?",
-          "source": "MLive.com",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPR2FyWGtpa3JzcG9YRl9KVG1XS3N4OXBjRGc3SEJMSTl1enpfa0xQRVVWTHZjNG1FbjBLY2pFdW5zQlhva2tvSm1pcERoWU9HblY0UHZpc040UWx4LTlqXzdEVnhIdkdydC1WdkZyVHVCRDNUVS1DYkg0eHVIRDNlanlSRUdkYjZFVFZiTVBRd2UwVjdXdFVNWm9QTXNrOUV5aVYw?oc=5",
+          "title": "Paul George heckler ejected after altercation in Celtics-Pistons game",
+          "source": "Boston Herald",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQeHQ3Y1RiNFVVRmV6OW5fa1RkNGFDdmd6ODJGSTRrQ28zNk5BbjBtYkNjWVNUaVVBQTNicXliTWU3bTNrVnMzTkFUNU8ySzVkTVBVZW1JQVloRi0temhiaTg5ajBvMXlTTWZwUWZJYXhLd1NZVTAwYnJveEZMb2dqUDN0bmRmeElwVWNWc0J6WjBHN2NUZzJwWnZQVjRrUEE2U0t1ampLRGFNTHItd3pF?oc=5",
           "cat": "NBA"
+        },
+        {
+          "title": "Tatum and Pritchard lead Celtics past Pistons in NBA Cup quarterfinal, 117-103",
+          "source": "Macomb Daily",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQdDd6SzV0UmpWTHpMSjVxR1BLLWVCYlBJWjFOQXkwZGVmaEgxTEpTXy16dkVHNUNfVW00X0UzcktVWmJBWEU2dEN4ampibjZTeHJ0YS1tYmFFU3JMV29yQmtzR2VIVE1mV2RNNkt1SU85TkR3c0FLUmpKNGI0N1N1LXFadGYxdl80amJmVklvM0h0Y1hYNVkwbGRZdUhEWnlVcmd1RVlaUFdaNXBlQVJCaWJyS0F1Q0Jy?oc=5",
+          "cat": "NBA"
+        }
+      ]
+    },
+    {
+      "question": "Will the Washington Commanders win the 2027 NFL league championship?",
+      "topic": "NFL",
+      "url": "https://polymarket.com/event/will-the-washington-commanders-win-the-2027-nfl-league-championship",
+      "yes": 0,
+      "change24h": 0,
+      "vol24h": 8994,
+      "headlines": [
+        {
+          "title": "Since Week 6 loss to 49ers, Commanders have surged",
+          "source": "Yahoo Sports",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNU3RlRlZFVm9kSFVsUUc4ZUFQejlEbngydVNBUndCRjRZRVViTVMwbkdZYm5SWGFZRHUwTkZ1aVlEamJpUDZFR1A5U1dqX2EtcXJqUDNxaTctbWRQYmxZOUwxclFnOURPTUVJZUh1M1I0Z3FRbmNhS2lwOEo1Ul9Qd0Z3?oc=5",
+          "cat": "NFL"
         }
       ]
     }
   ],
-  "moversOnly": [
-    {
-      "question": "Will Satoshi move any Bitcoin in 2026?",
-      "topic": "Markets",
-      "url": "https://polymarket.com/event/will-satoshi-move-any-bitcoin-in-2026",
-      "yes": 50,
-      "change24h": 45,
-      "vol24h": 7464305,
-      "headlines": []
-    },
-    {
-      "question": "Will Satoshi move any Bitcoin by June 30, 2027?",
-      "topic": "Markets",
-      "url": "https://polymarket.com/event/will-satoshi-move-any-bitcoin-by-june-30-2027",
-      "yes": 58,
-      "change24h": 42,
-      "vol24h": 159494,
-      "headlines": []
-    },
-    {
-      "question": "US recession by end of 2027?",
-      "topic": "Macro",
-      "url": "https://polymarket.com/event/us-recession-by-end-of-2027-20260807185409760",
-      "yes": 42,
-      "change24h": 8,
-      "vol24h": 10208,
-      "headlines": []
-    }
-  ]
+  "moversOnly": []
 }
