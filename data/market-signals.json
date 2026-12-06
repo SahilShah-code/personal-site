@@ -1,13 +1,13 @@
 {
-  "updated": "2026-12-06T14:47:58.590Z",
+  "updated": "2026-12-06T23:41:52.974Z",
   "withNews": [
     {
-      "question": "Will Ethereum dip to $1,200 in December?",
+      "question": "Will Satoshi move any Bitcoin by December 31, 2027?",
       "topic": "Markets",
-      "url": "https://polymarket.com/event/will-ethereum-dip-to-1200-in-december-2026",
-      "yes": 48,
-      "change24h": -27,
-      "vol24h": 15162,
+      "url": "https://polymarket.com/event/will-satoshi-move-any-bitcoin-by-december-31-2027",
+      "yes": 14,
+      "change24h": -45,
+      "vol24h": 130519,
       "headlines": [
         {
           "title": "4 Biotech Stocks to Watch Ahead of December FDA Decisions",
@@ -24,40 +24,84 @@
       ]
     },
     {
-      "question": "Will Bitcoin dip to $40,000 by December 31, 2026?",
+      "question": "Will Bitcoin dip to $40,000 in December?",
       "topic": "Markets",
-      "url": "https://polymarket.com/event/will-bitcoin-dip-to-40000-by-december-31-2026-593-522-842-874-931-776-991-167-531-959",
-      "yes": 50,
-      "change24h": -26,
-      "vol24h": 240339,
+      "url": "https://polymarket.com/event/will-bitcoin-dip-to-40k-in-december-2026",
+      "yes": 53,
+      "change24h": -22,
+      "vol24h": 32415,
       "headlines": [
-        {
-          "title": "Futures: Bitcoin, Nvidia, Fed Hike, 23-Hour Trading In Focus",
-          "source": "Investor's Business Daily",
-          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQODBLbnU0UTFldDVQNktuMFBka2M1U1dyYWthWkQwOHBHTXc0Zk5Xd0pNSEs1OWhhME5qZl9OTlhwZ2lrbDNfU04zT25vbklCV3NsZGVuUVZCTzM3RGgyNmgzV0twT0pwaWlFVkRZNmpWUm5QXzc5WlFmdDFuYjhBaHdSSnpmZUZlaGx1ZEpqWjI2bU5aVlZZTV9WZ0tqUFVMWVFqR3gwWEpMd1dBRVlQdmV4U2dNNDZuN210RnhCMHhuc2xySXFhczRrTHJ2SWM?oc=5",
-          "cat": "Markets"
-        },
         {
           "title": "4 Biotech Stocks to Watch Ahead of December FDA Decisions",
           "source": "InvestorPlace",
           "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPa0ZhSDlhT0lUWW83WVpkaTkxNmtFeEYxSFgzVTR4NDIxTjI0Tkd6NU16Sm9GajFlV2N5eVZrRDVaZlU2c0tWdHlub0tja245OE9TQWRYV2ZBa3Nqb1NQU0JIX1FnNmM1Z24tbjdNaE1Cby1HYVp2N2tVVkI5bm9EbmhWMWhheXNWS3c?oc=5",
           "cat": "Biotech markets"
+        },
+        {
+          "title": "Biotech Stocks Facing FDA Decision In December 2026",
+          "source": "RTTNews",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQMWxMZ0dkVHFVMGEzSlM1ZHV6dlBRYW4xU19kODl2SUdyMjRsc1ltbXBOb1F5UWZERGJyLThkcWVDcUIwLXNfM1NudTBZd1BkLWdtUTNySHNEZ1lnNEVoSmUtR0lxYXU0UktuaHdrQ1o3cUUxUzY0Mkc0d0Q5TGF3ZWJpNHdTTjJDdkZJYk1fX2xvZw?oc=5",
+          "cat": "Biotech markets"
         }
       ]
     },
     {
-      "question": "Will Bitcoin dip to $40,000 in December?",
+      "question": "Will Bitcoin reach $47,500 in December?",
       "topic": "Markets",
-      "url": "https://polymarket.com/event/will-bitcoin-dip-to-40k-in-december-2026",
-      "yes": 52,
-      "change24h": -24,
-      "vol24h": 40264,
+      "url": "https://polymarket.com/event/will-bitcoin-reach-47pt5k-in-december-2026",
+      "yes": 90,
+      "change24h": 22,
+      "vol24h": 12394,
       "headlines": [
         {
-          "title": "Futures: Bitcoin, Nvidia, Fed Hike, 23-Hour Trading In Focus",
-          "source": "Investor's Business Daily",
-          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQODBLbnU0UTFldDVQNktuMFBka2M1U1dyYWthWkQwOHBHTXc0Zk5Xd0pNSEs1OWhhME5qZl9OTlhwZ2lrbDNfU04zT25vbklCV3NsZGVuUVZCTzM3RGgyNmgzV0twT0pwaWlFVkRZNmpWUm5QXzc5WlFmdDFuYjhBaHdSSnpmZUZlaGx1ZEpqWjI2bU5aVlZZTV9WZ0tqUFVMWVFqR3gwWEpMd1dBRVlQdmV4U2dNNDZuN210RnhCMHhuc2xySXFhczRrTHJ2SWM?oc=5",
-          "cat": "Markets"
+          "title": "4 Biotech Stocks to Watch Ahead of December FDA Decisions",
+          "source": "InvestorPlace",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPa0ZhSDlhT0lUWW83WVpkaTkxNmtFeEYxSFgzVTR4NDIxTjI0Tkd6NU16Sm9GajFlV2N5eVZrRDVaZlU2c0tWdHlub0tja245OE9TQWRYV2ZBa3Nqb1NQU0JIX1FnNmM1Z24tbjdNaE1Cby1HYVp2N2tVVkI5bm9EbmhWMWhheXNWS3c?oc=5",
+          "cat": "Biotech markets"
+        },
+        {
+          "title": "Biotech Stocks Facing FDA Decision In December 2026",
+          "source": "RTTNews",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQMWxMZ0dkVHFVMGEzSlM1ZHV6dlBRYW4xU19kODl2SUdyMjRsc1ltbXBOb1F5UWZERGJyLThkcWVDcUIwLXNfM1NudTBZd1BkLWdtUTNySHNEZ1lnNEVoSmUtR0lxYXU0UktuaHdrQ1o3cUUxUzY0Mkc0d0Q5TGF3ZWJpNHdTTjJDdkZJYk1fX2xvZw?oc=5",
+          "cat": "Biotech markets"
+        }
+      ]
+    },
+    {
+      "question": "Will the Fed Pause-Hike-Hike in the next three decisions (Oct-Dec-Jan)?",
+      "topic": "Macro",
+      "url": "https://polymarket.com/event/will-the-fed-pausehikehike-in-the-next-three-decisions-octdecjan",
+      "yes": 51,
+      "change24h": -5,
+      "vol24h": 19881,
+      "headlines": [
+        {
+          "title": "Wizards vs. Knicks (Dec 6, 2026) Box Score",
+          "source": "ESPN",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5OdV84elk1QVNSWTBHdkEtVVRmV3JicUh2UE9fRF9lR3JEQ1ZwZVVtdUJXblpvb194VS1IUEtqYlZOdXIwZktyTVRmT3l2MU8yX0xnS3ZpWTM4ZnhCYTFfS2Vn?oc=5",
+          "cat": "NBA"
+        },
+        {
+          "title": "Wall Street is worried the Fed is about to wreck the economy because it's relying on old data",
+          "source": "Fortune",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOdkdYbmdoRDAydFFkc2ZncXU0R3Z2MlVhM1QyNERrMXJuSzh2SVlJaGhaYXAyaWVXSU1BYnNMeXE2NUVVSkJ2N2tEcmZCdE5ablNlLTFlc3pZTUdPZDJMV0pnT2k0X0czcDN1cGUwb04wQW9VU1hOaDRKYi1Ib3pCdkF6VW5rYVM4bTRmMFNaMThEV25zR0hjQjVUMDVrMzlLZ0E?oc=5",
+          "cat": "Macro"
+        }
+      ]
+    },
+    {
+      "question": "Bank of Japan increases interest rates by 25 bps after the December 2026 meeting?",
+      "topic": "Macro",
+      "url": "https://polymarket.com/event/bank-of-japan-increases-interest-rates-by-25-bps-after-the-december-2026-meeting-20260918",
+      "yes": 98,
+      "change24h": 2,
+      "vol24h": 14838,
+      "headlines": [
+        {
+          "title": "Fed, Bank of Canada to Kick Off Year-End Round of Rate Hikes",
+          "source": "Bloomberg",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOa3VGWUJKYllqaDFkXzBuZFlYa2V3WXF2dzVhbUdnYzFNODluRlRJeG5McEhwaXFBajZkUWRhQWdVVWFZY1J3bnlZb2FKQmpfemFOczM4cU5LejdleWlvZFZ5bi1MTTgwY2lKQWZpblo2QWg5LTZ3WlNESnMyWUlEa0lncE5GVTZXRUZOaFYzOXBDVmYtX2d6eEFQcDY5MkcyM1VrMlBZRUJLUUxnRGlF?oc=5",
+          "cat": "Macro"
         },
         {
           "title": "4 Biotech Stocks to Watch Ahead of December FDA Decisions",
@@ -71,9 +115,9 @@
       "question": "Kimberly Powell announced resignation or removal by December 31, 2026?",
       "topic": "Macro",
       "url": "https://polymarket.com/event/kimberly-powell-announced-resignation-or-removal-by-december-31-2026",
-      "yes": 16,
-      "change24h": 1,
-      "vol24h": 16662,
+      "yes": 14,
+      "change24h": -1,
+      "vol24h": 13247,
       "headlines": [
         {
           "title": "4 Biotech Stocks to Watch Ahead of December FDA Decisions",
@@ -90,65 +134,58 @@
       ]
     },
     {
-      "question": "Will there be no change in Fed interest rates after the December 2026 meeting?",
-      "topic": "Macro",
-      "url": "https://polymarket.com/event/will-there-be-no-change-in-fed-interest-rates-after-the-december-2026-meeting-20260729232808635",
+      "question": "Will the Cleveland Browns win the 2027 NFL league championship?",
+      "topic": "NFL",
+      "url": "https://polymarket.com/event/will-the-cleveland-browns-win-the-2027-nfl-league-championship",
       "yes": 1,
       "change24h": 0,
-      "vol24h": 781774,
+      "vol24h": 23770,
       "headlines": [
         {
-          "title": "Opinion: U.S. dollar rally faces a major test as the Fed and a key inflation report loom",
-          "source": "MarketWatch",
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPMVk3VmNfMGUzLVVDdUhVV3ZrWU1PekFleWFRMEVoQkNQNThlaVVTbVRwdTJuUktPR3k2NEVkTC1CMlR1MG1Rc2NiNmVSX3VnNlk3WWZPTkswWVRlVFZfcHBzcWk2RGE3SVZNSG5zSXd4TlF6SVNuNUhLQk40Sk1qSzluUktQUnA2THdHQ2hhUDh3MVdublc1ME9HRmpDV2VkMEZDZ1RNVWRkWnhvNUdDOXBpR3N0ZHlXdHZIZ0VR?oc=5",
-          "cat": "Macro"
-        },
-        {
-          "title": "Fed expected to raise rates again this week, putting Warsh at odds with Trump",
-          "source": "The Washington Post",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNMGNvNmhkVV8ySDR5ZWdHMmtxclM3cUR6Z05HMDBMZE1mc1UzX0VUeENSQUs0OEx1bUdYVml4NEs2UzVzLTFJQ0FwM2xwcVFFcHhPZEIyNHh4STBqLXhCNUp6cG51cWxkU01NbTNtYkpZblRfRjV4TjhDVTRhSkVja090TUcwa1pZc0dNalQtNkpUdWVXMFIzQTNfMUdxUmxTREJzeEVJTmNOOUtPM2QxNjlR?oc=5",
-          "cat": "Macro"
-        }
-      ]
-    },
-    {
-      "question": "Will the Fed decrease interest rates by 25 bps after the December 2026 meeting?",
-      "topic": "Macro",
-      "url": "https://polymarket.com/event/will-the-fed-decrease-interest-rates-by-25-bps-after-the-december-2026-meeting-20260729232808634",
-      "yes": 0,
-      "change24h": 0,
-      "vol24h": 470381,
-      "headlines": [
-        {
-          "title": "Opinion: U.S. dollar rally faces a major test as the Fed and a key inflation report loom",
-          "source": "MarketWatch",
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPMVk3VmNfMGUzLVVDdUhVV3ZrWU1PekFleWFRMEVoQkNQNThlaVVTbVRwdTJuUktPR3k2NEVkTC1CMlR1MG1Rc2NiNmVSX3VnNlk3WWZPTkswWVRlVFZfcHBzcWk2RGE3SVZNSG5zSXd4TlF6SVNuNUhLQk40Sk1qSzluUktQUnA2THdHQ2hhUDh3MVdublc1ME9HRmpDV2VkMEZDZ1RNVWRkWnhvNUdDOXBpR3N0ZHlXdHZIZ0VR?oc=5",
-          "cat": "Macro"
-        },
-        {
-          "title": "Fed expected to raise rates again this week, putting Warsh at odds with Trump",
-          "source": "The Washington Post",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNMGNvNmhkVV8ySDR5ZWdHMmtxclM3cUR6Z05HMDBMZE1mc1UzX0VUeENSQUs0OEx1bUdYVml4NEs2UzVzLTFJQ0FwM2xwcVFFcHhPZEIyNHh4STBqLXhCNUp6cG51cWxkU01NbTNtYkpZblRfRjV4TjhDVTRhSkVja090TUcwa1pZc0dNalQtNkpUdWVXMFIzQTNfMUdxUmxTREJzeEVJTmNOOUtPM2QxNjlR?oc=5",
-          "cat": "Macro"
-        }
-      ]
-    },
-    {
-      "question": "Will the Detroit Lions win the 2027 NFL league championship?",
-      "topic": "NFL",
-      "url": "https://polymarket.com/event/will-the-detroit-lions-win-the-2027-nfl-league-championship",
-      "yes": 4,
-      "change24h": 0,
-      "vol24h": 27485,
-      "headlines": [
-        {
-          "title": "NFL Network: Falcons QB Michael Penix Jr. (back) expected to start Sunday's game vs. Lions",
-          "source": "NFL.com",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOczdWdGxNQ0tpMVpKdU9zMGJveTFNeEV0VTJ1aHBvVlpMRjN5Z3pTME5sYmx1UFlyRDE4WFBYYzNKV252b3pEYWM5RnpSLWltdm83RFB4LWE5RHh0QndhOWUwZ0dyRWVGdEl6dGVodEw2dHdiQW5hUUxCSm02YzNwYmpQeDlMMDgy?oc=5",
+          "title": "Bengals Fall to Browns 27-10 | POSTGAME RECAP, NOTES & QUOTES",
+          "source": "Cincinnati Bengals",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQdy1IeHgtbGFqdl9KaHRxZmR4dmRyaTdCMUx1N2p1SHZMQ18yNW1yUGM5SmZKbnNuM0EyV3czU0hJREtVQ2txOXBoaDFIOUU3VkNMcWt2Ymh4Z004dzMzNDI1V0oyTUprLVlyYnBPLXpqdURjQmxzVkZ1RWVtczJveHE2Qk9HTDRhTjlJX1lOb1hHS1N3?oc=5",
           "cat": "NFL"
         }
       ]
     }
   ],
-  "moversOnly": []
+  "moversOnly": [
+    {
+      "question": "Will Satoshi move any Bitcoin by June 30, 2027?",
+      "topic": "Markets",
+      "url": "https://polymarket.com/event/will-satoshi-move-any-bitcoin-by-june-30-2027",
+      "yes": 12,
+      "change24h": -45,
+      "vol24h": 165735,
+      "headlines": []
+    },
+    {
+      "question": "Will Satoshi move any Bitcoin in 2026?",
+      "topic": "Markets",
+      "url": "https://polymarket.com/event/will-satoshi-move-any-bitcoin-in-2026",
+      "yes": 5,
+      "change24h": -43,
+      "vol24h": 5322734,
+      "headlines": []
+    },
+    {
+      "question": "Will Brock Purdy win the 2026 NFL MVP?",
+      "topic": "NFL",
+      "url": "https://polymarket.com/event/will-brock-purdy-win-the-2026-nfl-mvp",
+      "yes": 62,
+      "change24h": 28,
+      "vol24h": 17328,
+      "headlines": []
+    },
+    {
+      "question": "Will Joe Burrow win the 2026 NFL MVP?",
+      "topic": "NFL",
+      "url": "https://polymarket.com/event/will-joe-burrow-win-the-2026-nfl-mvp",
+      "yes": 21,
+      "change24h": -21,
+      "vol24h": 24087,
+      "headlines": []
+    }
+  ]
 }
