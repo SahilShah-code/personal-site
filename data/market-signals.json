@@ -1,151 +1,19 @@
 {
-  "updated": "2026-12-08T05:50:57.890Z",
+  "updated": "2026-12-08T17:20:15.102Z",
   "withNews": [
     {
-      "question": "Tesla and SpaceX merger officially announced by February 28, 2027?",
+      "question": "Will the price of Bitcoin be above $38,000 on December 14?",
       "topic": "Markets",
-      "url": "https://polymarket.com/event/tesla-and-spacex-merger-officially-announced-by-february-28-2027",
-      "yes": 17,
-      "change24h": -67,
-      "vol24h": 45542,
+      "url": "https://polymarket.com/event/bitcoin-above-38k-on-december-14-2026",
+      "yes": 94,
+      "change24h": 19,
+      "vol24h": 14050,
       "headlines": [
         {
-          "title": "Wall Street drops as AI growth worries mount, Tesla tumbles",
-          "source": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQSGpWN0Y1bUNFR3Y2RHEySTRFTy1JWEhVWmNXSTk2X1YtY2VXNmV5LWVMajJlNlFDQlFuQkU1Rkl1UmtEQW4zaGN0c2NDaVhHU3FfcXdhU01rSmxkQUd2ZG9xWmhhblAtWmV3c2xXczlmZ3hDQW42RWdlaW42SGVSQTRka0R6YlpQTlFKMklkV0RuM0JKMG51RHJZcXdYMGx0N3VfNFE1OUZRa3FxYkE?oc=5",
+          "title": "Stocks Erase Early Gains as Nvidia and Bitcoin Turn Lower",
+          "source": "Barchart.com",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQUUYxMjRFX1BsWUZZMVMwMUNiM3lyQTZ3ZzVqZ2lhX2h4WTNFYmlNOGN1TXNKbnhuVHZjQWdwSGZRRXBoYVlnTnFXWVRTQ0o5WnZuWDFEb0N2TDNsRDU5dnBZQkEtejNrVVM1eXR1ZWpPVGhwQUZFVkZGMWk2LWRUQlJrMGNnOGxoangwYVF3STJHM2JuRFVlcDV4VnpGZ2hRblNn?oc=5",
           "cat": "Markets"
-        },
-        {
-          "title": "S&P 500, Nasdaq End Lower, Pulled Down By Weakness In Nvidia, Tesla — NVDA, TSLA, SPCX, MSFT In Focus",
-          "source": "Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQbWZReTZCWHJqanZxU1IxZlZENGVxd283cGtBaHJRR1NzUW1tTjBWSHBqeV82U1BwVlpWbWJzU1Vra2xlYVVlSllEZkdmbVpTekVKR09OV0hfQTd4WXg5TVdFM29BOGJwSmtRT2twc29EVU5SZzhCOTJ2SHJzenB6Z0ZOVm5BeENPa0VpRHBRSEc?oc=5",
-          "cat": "Markets"
-        }
-      ]
-    },
-    {
-      "question": "Tesla and SpaceX merger officially announced by June 30, 2027?",
-      "topic": "Markets",
-      "url": "https://polymarket.com/event/tesla-and-spacex-merger-officially-announced-by-june-30-2027",
-      "yes": 29,
-      "change24h": -63,
-      "vol24h": 41097,
-      "headlines": [
-        {
-          "title": "Wall Street drops as AI growth worries mount, Tesla tumbles",
-          "source": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQSGpWN0Y1bUNFR3Y2RHEySTRFTy1JWEhVWmNXSTk2X1YtY2VXNmV5LWVMajJlNlFDQlFuQkU1Rkl1UmtEQW4zaGN0c2NDaVhHU3FfcXdhU01rSmxkQUd2ZG9xWmhhblAtWmV3c2xXczlmZ3hDQW42RWdlaW42SGVSQTRka0R6YlpQTlFKMklkV0RuM0JKMG51RHJZcXdYMGx0N3VfNFE1OUZRa3FxYkE?oc=5",
-          "cat": "Markets"
-        },
-        {
-          "title": "S&P 500, Nasdaq End Lower, Pulled Down By Weakness In Nvidia, Tesla — NVDA, TSLA, SPCX, MSFT In Focus",
-          "source": "Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQbWZReTZCWHJqanZxU1IxZlZENGVxd283cGtBaHJRR1NzUW1tTjBWSHBqeV82U1BwVlpWbWJzU1Vra2xlYVVlSllEZkdmbVpTekVKR09OV0hfQTd4WXg5TVdFM29BOGJwSmtRT2twc29EVU5SZzhCOTJ2SHJzenB6Z0ZOVm5BeENPa0VpRHBRSEc?oc=5",
-          "cat": "Markets"
-        }
-      ]
-    },
-    {
-      "question": "Tesla and SpaceX merger officially announced by January 31, 2027?",
-      "topic": "Markets",
-      "url": "https://polymarket.com/event/tesla-and-spacex-merger-officially-announced-by-january-31-2027",
-      "yes": 9,
-      "change24h": -61,
-      "vol24h": 30593,
-      "headlines": [
-        {
-          "title": "Wall Street drops as AI growth worries mount, Tesla tumbles",
-          "source": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQSGpWN0Y1bUNFR3Y2RHEySTRFTy1JWEhVWmNXSTk2X1YtY2VXNmV5LWVMajJlNlFDQlFuQkU1Rkl1UmtEQW4zaGN0c2NDaVhHU3FfcXdhU01rSmxkQUd2ZG9xWmhhblAtWmV3c2xXczlmZ3hDQW42RWdlaW42SGVSQTRka0R6YlpQTlFKMklkV0RuM0JKMG51RHJZcXdYMGx0N3VfNFE1OUZRa3FxYkE?oc=5",
-          "cat": "Markets"
-        },
-        {
-          "title": "S&P 500, Nasdaq End Lower, Pulled Down By Weakness In Nvidia, Tesla — NVDA, TSLA, SPCX, MSFT In Focus",
-          "source": "Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQbWZReTZCWHJqanZxU1IxZlZENGVxd283cGtBaHJRR1NzUW1tTjBWSHBqeV82U1BwVlpWbWJzU1Vra2xlYVVlSllEZkdmbVpTekVKR09OV0hfQTd4WXg5TVdFM29BOGJwSmtRT2twc29EVU5SZzhCOTJ2SHJzenB6Z0ZOVm5BeENPa0VpRHBRSEc?oc=5",
-          "cat": "Markets"
-        }
-      ]
-    },
-    {
-      "question": "Will the Dallas Cowboys have more than 9.5 wins during the 2026 NFL season?",
-      "topic": "NFL",
-      "url": "https://polymarket.com/event/will-the-dallas-cowboys-have-more-than-9pt5-wins-during-the-2026-nfl-season",
-      "yes": 0,
-      "change24h": -4,
-      "vol24h": 53938,
-      "headlines": [
-        {
-          "title": "Jerry Jones gets testy with reporters after being pushed on why Brian Schottenheimer is still Cowboys coach",
-          "source": "Yahoo Sports",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNZXhWU3ZXSmdNZk5PZldWVUJ1VFBrSDZ6M2tNRGFPSG4tLTV6cHB3ZDY0S04wZUVxZ2VRdDhTcTZCOG00VnRaQkcxS0NQdElhenpfdkpXeFU2eFFPVWtDTXNXZmdlTTNsSm1PR0ZxUVh3LUpOOTR0SXJvTFNJNnA3YnFLeDE3QkZvdE1BRHFn?oc=5",
-          "cat": "NFL"
-        },
-        {
-          "title": "National reaction to Cowboys-Seahawks: Watching Dallas defense is ‘humiliation ritual’",
-          "source": "Dallas News",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNbGJpRVlDcG8tTDNIcW96QVVvbnJ3cDI2MjRqZkhDWnpaMWFkbDJHOEs1LU5oSzExZUZuMkFCQ3VXN2gxZG5LOUJieHRKYlB0cjMxQ1JIZXI0Ynl4NGtuSFVyOUktYnpQWnJrVDRlam5VeEQwNlg2NlZIRUdQUzNxR3Z6Z3VtWDB5M3R1Yk9DQUYwNi1zTG1zYng2NGoyYW9RR0xHTzN6RDZybkVSYUlPNEhn?oc=5",
-          "cat": "NFL"
-        }
-      ]
-    },
-    {
-      "question": "Will the Fed Pause-Hike-Hike in the next three decisions (Oct-Dec-Jan)?",
-      "topic": "Macro",
-      "url": "https://polymarket.com/event/will-the-fed-pausehikehike-in-the-next-three-decisions-octdecjan",
-      "yes": 55,
-      "change24h": 3,
-      "vol24h": 12799,
-      "headlines": [
-        {
-          "title": "San Antonio Spurs vs Memphis Grizzlies Dec 8, 2026 Game Summary",
-          "source": "NBA.com",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1qMUdrb0pDeG13eXpsLUNvSjJkd01lSkowVElOXy1aZ0lIa1RHWmFEMVh6TFBhQkQxUzE1a3NHYzZVdmI3RmI1NS1PUmVFclM1cVY1c3NhV205UQ?oc=5",
-          "cat": "NBA"
-        },
-        {
-          "title": "Fed interest rate hike anticipated with inflation remaining stubbornly persistent",
-          "source": "News-Times",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNLTFFZVJaUWxWWDVJa25LazlsaEtYMldRa25LWk9Vc3VxSy1OWS1jZkFHSUU2bFFtX21KOWZmQzJZR3lKTHg3UVU2QWdxUTRVVERwcTRocDQ4QVk5Y0g4bHkwc1ROOVY1TW0zYUJ1ckVQYkIyckxwaFlnLUFKOE9BVWtuREhYMkItS1FMdnBZNFVFX1RoeDlpS2xaY3F0Qy1xTENiNXc3MHdlRklyVkNv?oc=5",
-          "cat": "Macro"
-        }
-      ]
-    },
-    {
-      "question": "Will there be no change in Fed interest rates after the January 2027 meeting?",
-      "topic": "Macro",
-      "url": "https://polymarket.com/event/will-there-be-no-change-in-fed-interest-rates-after-the-january-2027-meeting-20260729233815505",
-      "yes": 42,
-      "change24h": 2,
-      "vol24h": 35522,
-      "headlines": [
-        {
-          "title": "Fed interest rate hike anticipated with inflation remaining stubbornly persistent",
-          "source": "News-Times",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNLTFFZVJaUWxWWDVJa25LazlsaEtYMldRa25LWk9Vc3VxSy1OWS1jZkFHSUU2bFFtX21KOWZmQzJZR3lKTHg3UVU2QWdxUTRVVERwcTRocDQ4QVk5Y0g4bHkwc1ROOVY1TW0zYUJ1ckVQYkIyckxwaFlnLUFKOE9BVWtuREhYMkItS1FMdnBZNFVFX1RoeDlpS2xaY3F0Qy1xTENiNXc3MHdlRklyVkNv?oc=5",
-          "cat": "Macro"
-        },
-        {
-          "title": "U.S. Fed interest rate decision looms, global markets brace",
-          "source": "Ticker News",
-          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNQUhBa3B6WFplYTJIeHRwdTE0SGhVM3c1UHhsNzlMYl9rWmJSR1Nkb19pLVJ3empjX1R4ZUJfY3Z5QmtOOXlxWGYzZlNJbEJDaWRZRk1wMnMzZFJWX1pPV3BaWS1CQU03Z2Z2dnllRFJLUXpCQkdmektuaU0xVUQzdUJlRWQ0OHdNTUhWQ0lWU1FMT3c?oc=5",
-          "cat": "Macro"
-        }
-      ]
-    },
-    {
-      "question": "Bank of England increases interest rates by 25 bps after December 2026 meeting?",
-      "topic": "Macro",
-      "url": "https://polymarket.com/event/bank-of-england-increases-interest-rates-by-25-bps-after-december-2026-meeting",
-      "yes": 84,
-      "change24h": 2,
-      "vol24h": 23074,
-      "headlines": [
-        {
-          "title": "Five things England need to do if they are to win the Women’s World Cup",
-          "source": "The New York Times",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOZ2hLdjF2ZFNBUjFrWUpBdmQyWUpvN3BwazVTQ1pmZ2loNDFiS1NoUmtXNldYNE10RHR5YV83SGNKR0pIbGpKYzVKY3NsSWJjaURsbE5ySm5JWFRXb0NUajhRQkxVZlMzX1E5Q2twTHFFUDRSc19XMHRtaVRmY2hKN3dOQVZJdHJSZnZBV2l5QQ?oc=5",
-          "cat": "World Cup"
         },
         {
           "title": "Biotech Stocks Open December Strong — Arrowhead’s Obesity Bet, Lilly’s Cancer Test And Vanda’s FDA Deadline Are Up Next",
@@ -156,77 +24,127 @@
       ]
     },
     {
-      "question": "Will San Antonio Spurs win the 2027 NBA Finals?",
-      "topic": "NBA",
-      "url": "https://polymarket.com/event/will-san-antonio-spurs-win-the-2027-nba-finals",
-      "yes": 27,
-      "change24h": 1,
-      "vol24h": 29515,
+      "question": "Will Bitcoin reach $52,000 December 7-13?",
+      "topic": "Markets",
+      "url": "https://polymarket.com/event/will-bitcoin-reach-52k-december-7-13-2026",
+      "yes": 22,
+      "change24h": -15,
+      "vol24h": 11788,
       "headlines": [
         {
-          "title": "San Antonio Spurs vs Memphis Grizzlies Dec 8, 2026 Game Summary",
-          "source": "NBA.com",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1qMUdrb0pDeG13eXpsLUNvSjJkd01lSkowVElOXy1aZ0lIa1RHWmFEMVh6TFBhQkQxUzE1a3NHYzZVdmI3RmI1NS1PUmVFclM1cVY1c3NhV205UQ?oc=5",
-          "cat": "NBA"
+          "title": "Stocks Erase Early Gains as Nvidia and Bitcoin Turn Lower",
+          "source": "Barchart.com",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQUUYxMjRFX1BsWUZZMVMwMUNiM3lyQTZ3ZzVqZ2lhX2h4WTNFYmlNOGN1TXNKbnhuVHZjQWdwSGZRRXBoYVlnTnFXWVRTQ0o5WnZuWDFEb0N2TDNsRDU5dnBZQkEtejNrVVM1eXR1ZWpPVGhwQUZFVkZGMWk2LWRUQlJrMGNnOGxoangwYVF3STJHM2JuRFVlcDV4VnpGZ2hRblNn?oc=5",
+          "cat": "Markets"
+        },
+        {
+          "title": "Biotech Stocks Open December Strong — Arrowhead’s Obesity Bet, Lilly’s Cancer Test And Vanda’s FDA Deadline Are Up Next",
+          "source": "TradingView",
+          "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOQTRBZVhqS2JmUTQwcmktOUgxQXNLeGh5Mk5QYldDVUpfUUYzSkd6YmFtRGYweUNiX0RsYUxQSlJsQnlvWG5rM3gtSnF4bVNXWXFjbVdDaVA2dG43ZXpBUHJsQW1ERDRsUFktTHJNVTJlMzJyMDF3dEs4V3dTUmN3OUprN3ItdWtYWkZkTmc0ZWNtVVdtd2pYdXlXMHNsVGhFaDJ0b3BfRkZQQ0t4Zm9VaWl1N2twMUJ2VEdKb2ZwMlpNWGlTYnJHVjdtT01FZVNaWFVHRE4tM05BSi1VM1d4dXI2REJLMG13OW14SHNnQXotQjRBNDRNNzd6bWo5eC1KRGtmTnRVb3o?oc=5",
+          "cat": "Biotech markets"
         }
       ]
     },
     {
-      "question": "Will Toronto Raptors win the 2027 NBA Finals?",
-      "topic": "NBA",
-      "url": "https://polymarket.com/event/will-toronto-raptors-win-the-2027-nba-finals",
-      "yes": 3,
-      "change24h": 0,
-      "vol24h": 75679,
+      "question": "Will the US approve NVIDIA Blackwell sales to China by December 31, 2027?",
+      "topic": "Markets",
+      "url": "https://polymarket.com/event/us-approves-nvidia-blackwell-sales-to-china-by-december-31-2027",
+      "yes": 18,
+      "change24h": -15,
+      "vol24h": 9440,
       "headlines": [
         {
-          "title": "‘The AI bubble topped’: A Toronto trader warns the Fed could be hiking rates right into a recession",
-          "source": "MoneyWise.com",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNVHVGeElGcEtBVjZUcWxaZlVkUGlBNmxRVUdsWVlvbDBCbExjb3BTRDZhSHdlUW8xNXg2TGwzU2NCcHBYWGhycWFuM3BaT1RPekozcFhxaHdhUi1mUW9xTFNCMTUwR3I0V0Vndjl6eW96UVlnYUFkVHplV3ZCWmE4Ump0ZXFkeG1SM1F0cm9YdkM2U003QVpOV01iNlFUWkRZc1E?oc=5",
+          "title": "China Open 2026: Prize Money For Joint ATP/WTA Tournament In Beijing",
+          "source": "sports.betmgm.com",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPb295V1JqcmhOTGJXLW1faF9tcVVBSzg3SXRVSndFUHEzR1BaNVZEdUhsM0Q2ZjJEdnQxWVFRRmxJZ3VBUENxZG1EQWtxRl8wYzZZTXZIYnhKbkVvV0dFbXJncVRFQkx4V2YxdUhlXzNrSEx0dmpXWUR0aFpNY3pJbFVrRXpUcEY0SGEwWENB?oc=5",
+          "cat": "Tennis"
+        },
+        {
+          "title": "Stock Market Today: Nasdaq and S&P 500 Rise as Nvidia Rebounds Ahead of Fed Decision",
+          "source": "FinanceFeeds",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOQ3cyVzRkTmJ0MzRhakVROEJkOHliR1c2Z2xJMGFJTHE2XzMwWmh1ZTVHcy1CUXR4NndqMlZ1eVdpeEV6NFN1OHRNM2NScWFPOXRXdjZBSFM3Tnl4c0h5TnNVZEsyRFJLNFFiR0VKbFpCTElZRmJoRUR2czAzVldwdk5CRDVTb3VxUUhWNnlMVFFyeXlLR2hnZmZpaE9XUkJrakJEYmpleGlvYmls?oc=5",
+          "cat": "Markets"
+        }
+      ]
+    },
+    {
+      "question": "Bank of England increases interest rates by 25 bps after December 2026 meeting?",
+      "topic": "Macro",
+      "url": "https://polymarket.com/event/bank-of-england-increases-interest-rates-by-25-bps-after-december-2026-meeting",
+      "yes": 84,
+      "change24h": 4,
+      "vol24h": 16160,
+      "headlines": [
+        {
+          "title": "Biotech Stocks Open December Strong — Arrowhead’s Obesity Bet, Lilly’s Cancer Test And Vanda’s FDA Deadline Are Up Next",
+          "source": "TradingView",
+          "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOQTRBZVhqS2JmUTQwcmktOUgxQXNLeGh5Mk5QYldDVUpfUUYzSkd6YmFtRGYweUNiX0RsYUxQSlJsQnlvWG5rM3gtSnF4bVNXWXFjbVdDaVA2dG43ZXpBUHJsQW1ERDRsUFktTHJNVTJlMzJyMDF3dEs4V3dTUmN3OUprN3ItdWtYWkZkTmc0ZWNtVVdtd2pYdXlXMHNsVGhFaDJ0b3BfRkZQQ0t4Zm9VaWl1N2twMUJ2VEdKb2ZwMlpNWGlTYnJHVjdtT01FZVNaWFVHRE4tM05BSi1VM1d4dXI2REJLMG13OW14SHNnQXotQjRBNDRNNzd6bWo5eC1KRGtmTnRVb3o?oc=5",
+          "cat": "Biotech markets"
+        },
+        {
+          "title": "4 Biotech Stocks to Watch Ahead of December FDA Decisions",
+          "source": "InvestorPlace",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPa0ZhSDlhT0lUWW83WVpkaTkxNmtFeEYxSFgzVTR4NDIxTjI0Tkd6NU16Sm9GajFlV2N5eVZrRDVaZlU2c0tWdHlub0tja245OE9TQWRYV2ZBa3Nqb1NQU0JIX1FnNmM1Z24tbjdNaE1Cby1HYVp2N2tVVkI5bm9EbmhWMWhheXNWS3c?oc=5",
+          "cat": "Biotech markets"
+        }
+      ]
+    },
+    {
+      "question": "Will there be no change in Fed interest rates after the January 2027 meeting?",
+      "topic": "Macro",
+      "url": "https://polymarket.com/event/will-there-be-no-change-in-fed-interest-rates-after-the-january-2027-meeting-20260729233815505",
+      "yes": 45,
+      "change24h": 3,
+      "vol24h": 49503,
+      "headlines": [
+        {
+          "title": "The Fed is expected to raise interest rates on Wednesday. How many more hikes could follow in 2027?",
+          "source": "CBS News",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5TMzlhNmo2dGZmWEtkd3RYQjA2aWdSTjVpNi1TN2JjOGNSSFJWWnVNOTVlUDN6MXlROUViV2xpSGo5V3lPZUdWckRMNE1TQVRFVlY2Y3F3OE5wVEpMSnpHMk9SRUpuS0tvTGVaWlgzalBEMTd2TUFvS1J0SjhCdw?oc=5",
+          "cat": "Macro"
+        },
+        {
+          "title": "Fed interest rate hike anticipated with inflation remaining stubbornly persistent",
+          "source": "Pittsburgh Post-Gazette",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOQnl5XzBUMnV3N0NUNy0yWkhob0puSU5MVExVc3NmOFlqSWhLaE5HNm1lS2s5SzFDVWVzMy1iR0VuS0laZXVHcDB2MlBqbmc5M0ZwU3ppczZNY1V3QmEwZzRVc1JxbWRRRjV5NDBYRUQ4VjQ1N1lSZ3Q5RDU2RXY4SWJHWDVyaUdDRGt4RTRveFFOR1RnVFZGWUNxZnFIVzlQWUtheXVEME56UkpQZXl0a29BMzk?oc=5",
           "cat": "Macro"
         }
       ]
     },
     {
-      "question": "Will the Dallas Cowboys win the 2027 NFL league championship?",
-      "topic": "NFL",
-      "url": "https://polymarket.com/event/will-the-dallas-cowboys-win-the-2027-nfl-league-championship",
-      "yes": 0,
-      "change24h": 0,
-      "vol24h": 22436,
+      "question": "Will there be no change in Fed interest rates after the April 2027 meeting?",
+      "topic": "Macro",
+      "url": "https://polymarket.com/event/will-there-be-no-change-in-fed-interest-rates-after-the-april-2027-meeting",
+      "yes": 66,
+      "change24h": 2,
+      "vol24h": 9426,
       "headlines": [
         {
-          "title": "Jerry Jones gets testy with reporters after being pushed on why Brian Schottenheimer is still Cowboys coach",
-          "source": "Yahoo Sports",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNZXhWU3ZXSmdNZk5PZldWVUJ1VFBrSDZ6M2tNRGFPSG4tLTV6cHB3ZDY0S04wZUVxZ2VRdDhTcTZCOG00VnRaQkcxS0NQdElhenpfdkpXeFU2eFFPVWtDTXNXZmdlTTNsSm1PR0ZxUVh3LUpOOTR0SXJvTFNJNnA3YnFLeDE3QkZvdE1BRHFn?oc=5",
-          "cat": "NFL"
+          "title": "The Fed is expected to raise interest rates on Wednesday. How many more hikes could follow in 2027?",
+          "source": "CBS News",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5TMzlhNmo2dGZmWEtkd3RYQjA2aWdSTjVpNi1TN2JjOGNSSFJWWnVNOTVlUDN6MXlROUViV2xpSGo5V3lPZUdWckRMNE1TQVRFVlY2Y3F3OE5wVEpMSnpHMk9SRUpuS0tvTGVaWlgzalBEMTd2TUFvS1J0SjhCdw?oc=5",
+          "cat": "Macro"
         },
         {
-          "title": "National reaction to Cowboys-Seahawks: Watching Dallas defense is ‘humiliation ritual’",
-          "source": "Dallas News",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNbGJpRVlDcG8tTDNIcW96QVVvbnJ3cDI2MjRqZkhDWnpaMWFkbDJHOEs1LU5oSzExZUZuMkFCQ3VXN2gxZG5LOUJieHRKYlB0cjMxQ1JIZXI0Ynl4NGtuSFVyOUktYnpQWnJrVDRlam5VeEQwNlg2NlZIRUdQUzNxR3Z6Z3VtWDB5M3R1Yk9DQUYwNi1zTG1zYng2NGoyYW9RR0xHTzN6RDZybkVSYUlPNEhn?oc=5",
-          "cat": "NFL"
+          "title": "Fed interest rate hike anticipated with inflation remaining stubbornly persistent",
+          "source": "Pittsburgh Post-Gazette",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOQnl5XzBUMnV3N0NUNy0yWkhob0puSU5MVExVc3NmOFlqSWhLaE5HNm1lS2s5SzFDVWVzMy1iR0VuS0laZXVHcDB2MlBqbmc5M0ZwU3ppczZNY1V3QmEwZzRVc1JxbWRRRjV5NDBYRUQ4VjQ1N1lSZ3Q5RDU2RXY4SWJHWDVyaUdDRGt4RTRveFFOR1RnVFZGWUNxZnFIVzlQWUtheXVEME56UkpQZXl0a29BMzk?oc=5",
+          "cat": "Macro"
         }
       ]
     },
     {
-      "question": "Will Golden State Warriors win the 2027 NBA Finals?",
+      "question": "Will Los Angeles Lakers win the 2027 NBA Finals?",
       "topic": "NBA",
-      "url": "https://polymarket.com/event/will-golden-state-warriors-win-the-2027-nba-finals",
-      "yes": 1,
+      "url": "https://polymarket.com/event/will-los-angeles-lakers-win-the-2027-nba-finals",
+      "yes": 5,
       "change24h": 0,
-      "vol24h": 18821,
+      "vol24h": 18808,
       "headlines": [
         {
-          "title": "Warriors coach uses 2-word truth bomb to sum up Steph Curry’s greatness",
+          "title": "Lakers legend exposes harsh reality of LeBron James era in Los Angeles",
           "source": "Yahoo Sports",
-          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQcVo3c2c2X1ZoQjNmYnNULWNEY1YySGtaLTBzb0RaSnZURnlWanZ0YlB2cU5uZTJzZVdBc25RNURQZlNwVFZtQU9BVTRKX2wyZ2laRHNudUhQV0xhYWlCOXJaNXJ4QldENlBiSkwySU0zY1g0T0NmY1ZhRzU4Wkl4VWUzTEc2UQ?oc=5",
-          "cat": "NBA"
-        },
-        {
-          "title": "Pregame Warriors Talk: Steve Kerr ‑ 12/07/2026",
-          "source": "NBA.com",
-          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQNmxSZlNOSEFVMHBxQ3ZKd0xpbEVOUldMeHZOWm5HajhLc1c2bGUxWmkzSUFjSXhZemlPQ1lLQWthYUlfTWpja25YMUF6TXZ6Q0NZR1laQzNUekp1cXNQYnFXMTNIOTlXa3lpVzZyQWpfWk9xRHNzSUl1UU1nQXpOVWpkVDRvZw?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOX3ZzUnlBY2E4eGg3Mkc5VDMtYW9mdUpXSlRRSWx2ZU84aHdWbVBOSFc2LVRsbmFycFVZbWEyRVJZcGhkbHF3QjlqM19HbmNBc21Sb0RyWjJkdzhqU1dkS3pHM3J6Z01YNHNUWTg0aFRSVDVLYTdVRTBMUW9ZS2RUZkFKWlpkMGozcWptZFRFeXVVdw?oc=5",
           "cat": "NBA"
         }
       ]
@@ -234,48 +152,21 @@
   ],
   "moversOnly": [
     {
-      "question": "Will Marco Chiesa win the Swiss Federal Council by-election?",
+      "question": "Federico Cina vs. Darwin Blanch: Total Sets O/U 2.5",
       "topic": "Macro",
-      "url": "https://polymarket.com/event/will-marco-chiesa-win-the-swiss-federal-council-by-election",
-      "yes": 71,
-      "change24h": 69,
-      "vol24h": 7593,
-      "headlines": []
-    },
-    {
-      "question": "Will Pierre Alain Schnegg win the Swiss Federal Council by-election?",
-      "topic": "Macro",
-      "url": "https://polymarket.com/event/will-pierre-alain-schnegg-win-the-swiss-federal-council-by-election",
-      "yes": 4,
-      "change24h": -64,
-      "vol24h": 11645,
-      "headlines": []
-    },
-    {
-      "question": "Will Thomas Aeschi win the Swiss Federal Council by-election?",
-      "topic": "Macro",
-      "url": "https://polymarket.com/event/will-thomas-aeschi-win-the-swiss-federal-council-by-election",
-      "yes": 21,
-      "change24h": -5,
-      "vol24h": 9281,
-      "headlines": []
-    },
-    {
-      "question": "Will Jensen Huang's resignation or removal be announced and Nvidia's market cap be below $4T at the end of 2026?",
-      "topic": "Markets",
-      "url": "https://polymarket.com/event/jensen-huang-resigned-or-removed-and-nvidia-4t-end-of-2026-resigned-under",
+      "url": "https://polymarket.com/event/atp-cina-blanc-2026-12-09-set-totals-2pt5",
       "yes": 88,
-      "change24h": 4,
-      "vol24h": 9247,
+      "change24h": 39,
+      "vol24h": 12163,
       "headlines": []
     },
     {
-      "question": "Will Ethereum hit $3k by March 31, 2027?",
+      "question": "Will Nvidia’s market capitalization be between $4.00T and $4.50T at the end of 2026?",
       "topic": "Markets",
-      "url": "https://polymarket.com/event/will-ethereum-hit-3k-by-march-31-2027",
-      "yes": 9,
-      "change24h": -4,
-      "vol24h": 7440,
+      "url": "https://polymarket.com/event/will-nvidias-market-capitalization-be-between-3pt50t-and-4pt00t-at-the-end-of-2026-1785882876110",
+      "yes": 6,
+      "change24h": -5,
+      "vol24h": 11252,
       "headlines": []
     }
   ]
