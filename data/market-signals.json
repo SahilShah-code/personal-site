@@ -1,13 +1,13 @@
 {
-  "updated": "2026-12-10T11:49:55.942Z",
+  "updated": "2026-12-11T04:54:58.483Z",
   "withNews": [
     {
-      "question": "Will Ethereum dip to $1,400 December 7-13?",
+      "question": "Will Bitcoin have 6 green days the week of December 7?",
       "topic": "Markets",
-      "url": "https://polymarket.com/event/will-ethereum-dip-to-1400-december-7-13-2026",
-      "yes": 53,
-      "change24h": -17,
-      "vol24h": 26258,
+      "url": "https://polymarket.com/event/will-bitcoin-have-6-green-days-the-week-of-december-7-2026",
+      "yes": 50,
+      "change24h": 48,
+      "vol24h": 26005,
       "headlines": [
         {
           "title": "Biotech Stocks Open December Strong — Arrowhead’s Obesity Bet, Lilly’s Cancer Test And Vanda’s FDA Deadline Are Up Next",
@@ -24,56 +24,56 @@
       ]
     },
     {
-      "question": "Will the Fed increase interest rates by 25 bps after the January 2027 meeting?",
+      "question": "Will Bitcoin dip to $46,000 December 7-13?",
+      "topic": "Markets",
+      "url": "https://polymarket.com/event/will-bitcoin-dip-to-46k-december-7-13-2026",
+      "yes": 77,
+      "change24h": 33,
+      "vol24h": 32561,
+      "headlines": [
+        {
+          "title": "Biotech Stocks Open December Strong — Arrowhead’s Obesity Bet, Lilly’s Cancer Test And Vanda’s FDA Deadline Are Up Next",
+          "source": "TradingView",
+          "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOQTRBZVhqS2JmUTQwcmktOUgxQXNLeGh5Mk5QYldDVUpfUUYzSkd6YmFtRGYweUNiX0RsYUxQSlJsQnlvWG5rM3gtSnF4bVNXWXFjbVdDaVA2dG43ZXpBUHJsQW1ERDRsUFktTHJNVTJlMzJyMDF3dEs4V3dTUmN3OUprN3ItdWtYWkZkTmc0ZWNtVVdtd2pYdXlXMHNsVGhFaDJ0b3BfRkZQQ0t4Zm9VaWl1N2twMUJ2VEdKb2ZwMlpNWGlTYnJHVjdtT01FZVNaWFVHRE4tM05BSi1VM1d4dXI2REJLMG13OW14SHNnQXotQjRBNDRNNzd6bWo5eC1KRGtmTnRVb3o?oc=5",
+          "cat": "Biotech markets"
+        },
+        {
+          "title": "4 Biotech Stocks to Watch Ahead of December FDA Decisions",
+          "source": "InvestorPlace",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPa0ZhSDlhT0lUWW83WVpkaTkxNmtFeEYxSFgzVTR4NDIxTjI0Tkd6NU16Sm9GajFlV2N5eVZrRDVaZlU2c0tWdHlub0tja245OE9TQWRYV2ZBa3Nqb1NQU0JIX1FnNmM1Z24tbjdNaE1Cby1HYVp2N2tVVkI5bm9EbmhWMWhheXNWS3c?oc=5",
+          "cat": "Biotech markets"
+        }
+      ]
+    },
+    {
+      "question": "Will the price of Bitcoin be above $48,000 on December 12?",
+      "topic": "Markets",
+      "url": "https://polymarket.com/event/bitcoin-above-48k-on-december-12-2026",
+      "yes": 28,
+      "change24h": -33,
+      "vol24h": 9747,
+      "headlines": [
+        {
+          "title": "Biotech Stocks Open December Strong — Arrowhead’s Obesity Bet, Lilly’s Cancer Test And Vanda’s FDA Deadline Are Up Next",
+          "source": "TradingView",
+          "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOQTRBZVhqS2JmUTQwcmktOUgxQXNLeGh5Mk5QYldDVUpfUUYzSkd6YmFtRGYweUNiX0RsYUxQSlJsQnlvWG5rM3gtSnF4bVNXWXFjbVdDaVA2dG43ZXpBUHJsQW1ERDRsUFktTHJNVTJlMzJyMDF3dEs4V3dTUmN3OUprN3ItdWtYWkZkTmc0ZWNtVVdtd2pYdXlXMHNsVGhFaDJ0b3BfRkZQQ0t4Zm9VaWl1N2twMUJ2VEdKb2ZwMlpNWGlTYnJHVjdtT01FZVNaWFVHRE4tM05BSi1VM1d4dXI2REJLMG13OW14SHNnQXotQjRBNDRNNzd6bWo5eC1KRGtmTnRVb3o?oc=5",
+          "cat": "Biotech markets"
+        },
+        {
+          "title": "4 Biotech Stocks to Watch Ahead of December FDA Decisions",
+          "source": "InvestorPlace",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPa0ZhSDlhT0lUWW83WVpkaTkxNmtFeEYxSFgzVTR4NDIxTjI0Tkd6NU16Sm9GajFlV2N5eVZrRDVaZlU2c0tWdHlub0tja245OE9TQWRYV2ZBa3Nqb1NQU0JIX1FnNmM1Z24tbjdNaE1Cby1HYVp2N2tVVkI5bm9EbmhWMWhheXNWS3c?oc=5",
+          "cat": "Biotech markets"
+        }
+      ]
+    },
+    {
+      "question": "No change in Bank of England’s interest rates after December 2026 meeting?",
       "topic": "Macro",
-      "url": "https://polymarket.com/event/will-the-fed-increase-interest-rates-by-25-bps-after-the-january-2027-meeting-20260729233815506",
-      "yes": 68,
+      "url": "https://polymarket.com/event/no-change-in-bank-of-england-interest-rates-after-december-2026-meeting",
+      "yes": 17,
       "change24h": 13,
-      "vol24h": 455094,
-      "headlines": [
-        {
-          "title": "Fed raises rates, sees more hikes coming; Warsh says inflation is too high",
-          "source": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNa0RHcS00ZkNJeWRWMlpTN1kzUnpYT1U1WHJtLWtmdDVKcEpyVXl0dk1xUllKajVtMjNhbmI1ZGlWX1RIVEpYQmppWGpVaThGaXQ1aEtKVTdnWG1ONDR0UGJfYmhick56NmZXdHd0OTBCbDFLZnU0aS1ZUDZ4OG1PMnFKUjZqMTFzR3oxdU1saU5mOFJZS1cwWnhFd2liVUhtQXBZT3EzQQ?oc=5",
-          "cat": "Macro"
-        },
-        {
-          "title": "Inflation report will land a day after Fed hikes rates",
-          "source": "ABC News - Breaking News, Latest News and Videos",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxObE9jaGNma2pBQWoya2pzODhXdWVsN1RZTUpmQmw2SnJPSDItb21BTFVoSVpJeVhuek4yMWt6UGl2WHBzRnVZb0pIcHRtODc0VFlVVDhuTjZNMV9nVTNETXhBOVJNLUdwODVVa0hOV2hHckZnTkJ3T3BabUtGR2dkbW44MWhTR2dqYlZBdGJWVXdKa1Roc0IwR096Z9IBoAFBVV95cUxNS0R3QVR1Zk9VY0xEUjVsLXZUVDcyTGprNDM1dk5icERMb1plWHVXcHVPVHNvTV9XRDRMbjBQSUgtR0xFdnJWejNhM0xueGNTcmFOTzktTDRNeUxEMUktYUxZX1NiRmpXMDYxRjJCNmQtbU5LamduU2tneXNrTlc4NUlrWWJZSUwtc24xOU4zR2huQjJwaXVRTldGQU41Ny02?oc=5",
-          "cat": "Macro"
-        }
-      ]
-    },
-    {
-      "question": "Will there be no change in Fed interest rates after the January 2027 meeting?",
-      "topic": "Macro",
-      "url": "https://polymarket.com/event/will-there-be-no-change-in-fed-interest-rates-after-the-january-2027-meeting-20260729233815505",
-      "yes": 31,
-      "change24h": -12,
-      "vol24h": 480925,
-      "headlines": [
-        {
-          "title": "Fed raises rates, sees more hikes coming; Warsh says inflation is too high",
-          "source": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNa0RHcS00ZkNJeWRWMlpTN1kzUnpYT1U1WHJtLWtmdDVKcEpyVXl0dk1xUllKajVtMjNhbmI1ZGlWX1RIVEpYQmppWGpVaThGaXQ1aEtKVTdnWG1ONDR0UGJfYmhick56NmZXdHd0OTBCbDFLZnU0aS1ZUDZ4OG1PMnFKUjZqMTFzR3oxdU1saU5mOFJZS1cwWnhFd2liVUhtQXBZT3EzQQ?oc=5",
-          "cat": "Macro"
-        },
-        {
-          "title": "Inflation report will land a day after Fed hikes rates",
-          "source": "ABC News - Breaking News, Latest News and Videos",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxObE9jaGNma2pBQWoya2pzODhXdWVsN1RZTUpmQmw2SnJPSDItb21BTFVoSVpJeVhuek4yMWt6UGl2WHBzRnVZb0pIcHRtODc0VFlVVDhuTjZNMV9nVTNETXhBOVJNLUdwODVVa0hOV2hHckZnTkJ3T3BabUtGR2dkbW44MWhTR2dqYlZBdGJWVXdKa1Roc0IwR096Z9IBoAFBVV95cUxNS0R3QVR1Zk9VY0xEUjVsLXZUVDcyTGprNDM1dk5icERMb1plWHVXcHVPVHNvTV9XRDRMbjBQSUgtR0xFdnJWejNhM0xueGNTcmFOTzktTDRNeUxEMUktYUxZX1NiRmpXMDYxRjJCNmQtbU5LamduU2tneXNrTlc4NUlrWWJZSUwtc24xOU4zR2huQjJwaXVRTldGQU41Ny02?oc=5",
-          "cat": "Macro"
-        }
-      ]
-    },
-    {
-      "question": "Will Bitcoin reach $52,000 December 7-13?",
-      "topic": "Markets",
-      "url": "https://polymarket.com/event/will-bitcoin-reach-52k-december-7-13-2026",
-      "yes": 27,
-      "change24h": -10,
-      "vol24h": 42120,
+      "vol24h": 28242,
       "headlines": [
         {
           "title": "Biotech Stocks Open December Strong — Arrowhead’s Obesity Bet, Lilly’s Cancer Test And Vanda’s FDA Deadline Are Up Next",
@@ -90,12 +90,12 @@
       ]
     },
     {
-      "question": "Will Ethereum dip to $1,300 December 7-13?",
-      "topic": "Markets",
-      "url": "https://polymarket.com/event/will-ethereum-dip-to-1300-december-7-13-2026",
-      "yes": 18,
-      "change24h": -9,
-      "vol24h": 31473,
+      "question": "Bank of England increases interest rates by 25 bps after December 2026 meeting?",
+      "topic": "Macro",
+      "url": "https://polymarket.com/event/bank-of-england-increases-interest-rates-by-25-bps-after-december-2026-meeting",
+      "yes": 84,
+      "change24h": -12,
+      "vol24h": 47838,
       "headlines": [
         {
           "title": "Biotech Stocks Open December Strong — Arrowhead’s Obesity Bet, Lilly’s Cancer Test And Vanda’s FDA Deadline Are Up Next",
@@ -115,62 +115,157 @@
       "question": "Will China's annual inflation in 2026 be between 0.6% and 1.0%?",
       "topic": "NFL",
       "url": "https://polymarket.com/event/will-chinas-annual-inflation-in-2026-be-between-0pt6-and-1pt0",
-      "yes": 51,
-      "change24h": -9,
-      "vol24h": 25817,
+      "yes": 41,
+      "change24h": -7,
+      "vol24h": 12186,
       "headlines": [
         {
-          "title": "Drug licensing exports grow 54-fold in 10 years as China's biotech sector advances on research talent and cost competitiveness",
-          "source": "Economy.ac",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBQak5NSXlGaFBpeV9MX2Itek0zWTE3cFBFWEFwVkJFNVhYbGZWMXFpQlg2eGR6c2FwY0FVM0hSMXBhZHBUdVBmc2pJdGt6cWNLbXFic0dHVXlQdw?oc=5",
+          "title": "China's biotech rise is changing the economics of drug development",
+          "source": "Drug Discovery News",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQVmtfdjVFRXFJNERvVi16R1dGS0w4dGNnbXJvWEFhVW9wUkFXZmlpUEJKQ0dfekhzM3JKaDgxNDR6aHRMVm5XN19kTlhnWmZ5NHEtVmpVLWstbkE1VlE3ZHZ0ZGIyVGcyTjd4aFczS01Db0pUeW9Cb21oVnVtaWNybkNySFpiQ01lQkFIeThiQndHbDdYSXp6TWpucDJ5RmhIODZoSklnbnlrQQ?oc=5",
           "cat": "Biotech"
         }
       ]
     },
     {
-      "question": "Will the Fed increase interest rates by 25 bps after the March 2027 meeting?",
+      "question": "Will the Fed hike-hike-hike in the next three decisions (Dec-Jan-Mar)?",
       "topic": "Macro",
-      "url": "https://polymarket.com/event/will-the-fed-increase-interest-rates-by-25-bps-after-the-march-2027-meeting",
-      "yes": 61,
-      "change24h": 5,
-      "vol24h": 63515,
+      "url": "https://polymarket.com/event/will-the-fed-hikehikehike-in-the-next-three-decisions-decjanmar-2027",
+      "yes": 32,
+      "change24h": 3,
+      "vol24h": 8763,
       "headlines": [
         {
-          "title": "Fed raises rates, sees more hikes coming; Warsh says inflation is too high",
-          "source": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNa0RHcS00ZkNJeWRWMlpTN1kzUnpYT1U1WHJtLWtmdDVKcEpyVXl0dk1xUllKajVtMjNhbmI1ZGlWX1RIVEpYQmppWGpVaThGaXQ1aEtKVTdnWG1ONDR0UGJfYmhick56NmZXdHd0OTBCbDFLZnU0aS1ZUDZ4OG1PMnFKUjZqMTFzR3oxdU1saU5mOFJZS1cwWnhFd2liVUhtQXBZT3EzQQ?oc=5",
+          "title": "Inflation squeezes Kansas City families this holiday season as Fed raises interest rates once again",
+          "source": "KSHB 41 Kansas City",
+          "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPTTF0T0hPdlJJeTZJQndLclpWc0lncDk2WFAxWWt3M19pb29EVVVQZFhQLVlhREtLQVFJY0xrelhUYi1hU1pVT1MtSkd3SGxVN2hjWmZKR3E1bzlLM0REeWRLMTlKWW13MHhObzd4aVRnbG9RbXA1a0R2NGRiS3JCOHN5WEVDYmx6aUVyUy0wRkxUZGVVWUZUdjFxWmtHWEZHeVdLVVN2aW5jNW1oTGtGampVb2MxYVViTnZoWWh5RWhUT1NFWWdwQkhLMV9ibEk2MmJvSEJJTkpDemx0VFlZLVpQZUtTOGRkbGtIOTdkZ2NDZw?oc=5",
           "cat": "Macro"
         },
         {
-          "title": "Inflation report will land a day after Fed hikes rates",
-          "source": "ABC News - Breaking News, Latest News and Videos",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxObE9jaGNma2pBQWoya2pzODhXdWVsN1RZTUpmQmw2SnJPSDItb21BTFVoSVpJeVhuek4yMWt6UGl2WHBzRnVZb0pIcHRtODc0VFlVVDhuTjZNMV9nVTNETXhBOVJNLUdwODVVa0hOV2hHckZnTkJ3T3BabUtGR2dkbW44MWhTR2dqYlZBdGJWVXdKa1Roc0IwR096Z9IBoAFBVV95cUxNS0R3QVR1Zk9VY0xEUjVsLXZUVDcyTGprNDM1dk5icERMb1plWHVXcHVPVHNvTV9XRDRMbjBQSUgtR0xFdnJWejNhM0xueGNTcmFOTzktTDRNeUxEMUktYUxZX1NiRmpXMDYxRjJCNmQtbU5LamduU2tneXNrTlc4NUlrWWJZSUwtc24xOU4zR2huQjJwaXVRTldGQU41Ny02?oc=5",
+          "title": "Opinion | Trump said the Fed is trying to 'kill' the U.S. economy. He's got it all wrong.",
+          "source": "MS NOW",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5fRDZVVG5Bak95b3FoWnAyWlg0MlVvcHpSZ2lJVzBDVzdydU81NkJjSl8yN25KUFNEUE9DcF9JbGRxT2xaazFNNzFrQUJLOXIwT2pZMUdGME9xQWRib29QN3d5WEZVTjYzX0NWWVdB?oc=5",
           "cat": "Macro"
         }
       ]
     },
     {
-      "question": "Next Gen ATP Finals, Group B: Rei Sakamoto vs Pierluigi Basile",
-      "topic": "Tennis",
-      "url": "https://polymarket.com/event/atp-sakamot-basile-2026-12-09",
-      "yes": 69,
-      "change24h": 0,
-      "vol24h": 151773,
+      "question": "Will the New England Patriots win the 2027 NFL league championship?",
+      "topic": "NFL",
+      "url": "https://polymarket.com/event/will-the-new-england-patriots-win-the-2027-nfl-league-championship",
+      "yes": 3,
+      "change24h": 1,
+      "vol24h": 45703,
       "headlines": [
         {
-          "title": "Australian summer of tennis calendar 2027: Full ATP, WTA schedule before Australian Open",
-          "source": "Sporting News AU",
-          "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOZUdJSHlaQ2JQR3Fid1p0VUR0Qm5HdGlhemp6djF3OWdHcGFqOWJJUlFrSFZNQndhaEdRS2ItVXV3QnIxM3ZDcGlBNThfdExGdjJ0YnBMNXBSalUtcml0MnNLZUI5bjZIbXJ3Z2JDdGUzUi1LX245REdxd292WVJObTI2WUdFcUVhSzF1d1MtOGY4UGp1alBKZ2F6NjNZekJkb1VoblNPZjZ3V2ZZVFlIb25KUXA3TUppOEVJa2ZQd3pQajNTaU1LNUFaVUFxQ21GbWJEV2JtekR2WFRReXc?oc=5",
-          "cat": "Tennis"
+          "title": "New England's playoff hopes are slipping away. Patriots vs Vikings takeaways",
+          "source": "USA Today",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPUUNUNTVyaEE1Y21OZGhwMUpOSnh5cEVWMldrNEtTYWNHdnE4QVBMSkFXdEwxajYydENWZVdEbG84RHJoaFh2UkFSU1pFZEh1VzBsbnl5UnJ1VVpFMmhZR2VyM2VST25LSUo0UG5HOXF6bmwxLVN0Z3hlVkZVQkVINDJJVk5sZWpjVjdDRW5yVHlNSDU0ZGtPbGd4aXg2V3RleG01Vk1Zenl3cDlxSXY2OGwwdURmbTA1bVBEcXR5aFhsbWVGa25OVkg4RFdWWjVI?oc=5",
+          "cat": "NFL"
         },
         {
-          "title": "Tennis 2026 results: Grand Slams, plus the ATP and WTA Tours",
-          "source": "Sky Sports",
-          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPQmI5dmJjZUZRclhSTHlialVlTThiSy1BRlpTSmpOVUlvbnNOY3FXT0hiRWJ6NnRYQm1hYjVaZnJFSU9Ob3hFeHNxRHlrOWRuV3FTMEZWWFJXU0wyY3pQT0tzVGRaT3BFX0xTX1BpSnBFaDAyUWxaM2VDOTdJbEt3ZG5ESlM1TlBCSkw4MHk0a3A0RHk0Z2FSQUQ4TTd2Rm1qYWhva2VoZDRLOW1HNVBSS25QdVVpYi1XY1dOZ1pvSV9iNWk2ZEdJdFF3?oc=5",
-          "cat": "Tennis"
+          "title": "Thursday Night Football: Vikings keep Tommy DeVito and Patriots out of end zone, hold on late",
+          "source": "Yahoo Sports",
+          "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQU0tIZU1CckxsYTlRWGUzdGpuSnMxVGNnUXdrZ0VraVJsdmhVMlZrdzN3Y1pSVVg0Qm1vZlNyTm43LXJWalByTmhDampxdUtSQ0QzOUxIMzJWOG1jR0FXbTJnRXY3anpRcjZhWm40MGt6aXBHR1F6YmUyU2gxekxZOTdQYjhVTlBZaXdSVzBqT3JCRF9XTEp0UENkRTBaQkxDbnc0eUJuRG5MMFA1UFZBdGQ3SXk2Wi1LUTRWM3VEYzBNbkdvVmdwZjNycXFYeENZSEFxaTJzOVh3RGxSYjZGX2ZOa05hbzNLZlFXRTc1MA?oc=5",
+          "cat": "NFL"
+        }
+      ]
+    },
+    {
+      "question": "Will the New England Patriots have more than 11.5 wins during the 2026 NFL season?",
+      "topic": "NFL",
+      "url": "https://polymarket.com/event/will-the-new-england-patriots-have-more-than-11pt5-wins-during-the-2026-nfl-season",
+      "yes": 0,
+      "change24h": -1,
+      "vol24h": 22495,
+      "headlines": [
+        {
+          "title": "New England's playoff hopes are slipping away. Patriots vs Vikings takeaways",
+          "source": "USA Today",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPUUNUNTVyaEE1Y21OZGhwMUpOSnh5cEVWMldrNEtTYWNHdnE4QVBMSkFXdEwxajYydENWZVdEbG84RHJoaFh2UkFSU1pFZEh1VzBsbnl5UnJ1VVpFMmhZR2VyM2VST25LSUo0UG5HOXF6bmwxLVN0Z3hlVkZVQkVINDJJVk5sZWpjVjdDRW5yVHlNSDU0ZGtPbGd4aXg2V3RleG01Vk1Zenl3cDlxSXY2OGwwdURmbTA1bVBEcXR5aFhsbWVGa25OVkg4RFdWWjVI?oc=5",
+          "cat": "NFL"
+        },
+        {
+          "title": "Thursday Night Football: Vikings keep Tommy DeVito and Patriots out of end zone, hold on late",
+          "source": "Yahoo Sports",
+          "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQU0tIZU1CckxsYTlRWGUzdGpuSnMxVGNnUXdrZ0VraVJsdmhVMlZrdzN3Y1pSVVg0Qm1vZlNyTm43LXJWalByTmhDampxdUtSQ0QzOUxIMzJWOG1jR0FXbTJnRXY3anpRcjZhWm40MGt6aXBHR1F6YmUyU2gxekxZOTdQYjhVTlBZaXdSVzBqT3JCRF9XTEp0UENkRTBaQkxDbnc0eUJuRG5MMFA1UFZBdGQ3SXk2Wi1LUTRWM3VEYzBNbkdvVmdwZjNycXFYeENZSEFxaTJzOVh3RGxSYjZGX2ZOa05hbzNLZlFXRTc1MA?oc=5",
+          "cat": "NFL"
+        }
+      ]
+    },
+    {
+      "question": "Will Dallas Mavericks win the 2027 NBA Finals?",
+      "topic": "NBA",
+      "url": "https://polymarket.com/event/will-dallas-mavericks-win-the-2027-nba-finals",
+      "yes": 1,
+      "change24h": 0,
+      "vol24h": 54880,
+      "headlines": [
+        {
+          "title": "3 takeaways from the Blazers' lopsided loss to the Mavericks",
+          "source": "OregonLive.com",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOc2FXVGJxWTVpRGdESjFlRlBiRVZLN2ZKQXA4N1FyYXFpbkw4ay0tdnZhRG1vY0FRR19RTXZjVWNuRkN0ZkxtNnlhbEdMWk9JWG5Ed2NSVWI3QlBlT0JFSFk3OHZYMjk1RF9oaXcwT2JobzhjSlZjY1owX3BQU1ZteWNhaFZyN01mZnM1cHVEUXctWDZnTnMxdXNvdEs4NTY5bzRRVzVZWVczaVprOGhkajExX2xEZ3A0dlE?oc=5",
+          "cat": "NBA"
+        }
+      ]
+    },
+    {
+      "question": "Will Portland Trail Blazers win the 2027 NBA Finals?",
+      "topic": "NBA",
+      "url": "https://polymarket.com/event/will-portland-trail-blazers-win-the-2027-nba-finals",
+      "yes": 3,
+      "change24h": 0,
+      "vol24h": 45826,
+      "headlines": [
+        {
+          "title": "3 takeaways from the Blazers' lopsided loss to the Mavericks",
+          "source": "OregonLive.com",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOc2FXVGJxWTVpRGdESjFlRlBiRVZLN2ZKQXA4N1FyYXFpbkw4ay0tdnZhRG1vY0FRR19RTXZjVWNuRkN0ZkxtNnlhbEdMWk9JWG5Ed2NSVWI3QlBlT0JFSFk3OHZYMjk1RF9oaXcwT2JobzhjSlZjY1owX3BQU1ZteWNhaFZyN01mZnM1cHVEUXctWDZnTnMxdXNvdEs4NTY5bzRRVzVZWVczaVprOGhkajExX2xEZ3A0dlE?oc=5",
+          "cat": "NBA"
+        }
+      ]
+    },
+    {
+      "question": "Will Miami Heat win the 2027 NBA Finals?",
+      "topic": "NBA",
+      "url": "https://polymarket.com/event/will-miami-heat-win-the-2027-nba-finals",
+      "yes": 4,
+      "change24h": 0,
+      "vol24h": 22921,
+      "headlines": [
+        {
+          "title": "Cavs hold team meeting after 50-point loss in Miami, Harden says it's time for action",
+          "source": "Newsday",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNak5EbUg0dEJ5SlY0NU5sQXBvODE1SXZoZ1YxRXRHQ0FldHNOOU5XdWFlVXFDTndqRUxVUDVUajduRDVPM0Jpal9sbVJYSWxvMmdEdVlqb1N4OEJfajVhUUkzcTJMUEZFTVZNZHRGeno4MGJWU1JXdHJjUmxpZW9kdmY1RlVSck1fMjB5Vy13?oc=5",
+          "cat": "NBA"
+        },
+        {
+          "title": "Cavs hold team meeting after 50-point loss in Miami, Harden says it’s time for action",
+          "source": "WWLP",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOZVZhOXdfd3dXVWhweVE5djdBVThLWGRYMk40ZXVTQkN2MjVyLTBLZkdySy1GUXhEZzF2TTNPeVBNbXQtcHhYZHQxaldobDZIYTVPQThtQ04zT19Cc24yQ0lsRjZlamlMUzNOVDd0aW1BLV9kbWxPZXR3Y2l5R0Nib2gzZ0FRemVIVXNYeVhEMTNiVzN3RTJUUjZnMUhSSWdZT0FXUEJwUGFYNkFGRmF1dWdKYk5FZ9IBuwFBVV95cUxPaDFxbHpGQlFHSzRnTmJZY1VpVXJ1dXVvRGtGdzkwODZCUDNSRkhiM0dwYTMzWTFEMWZHd3VfY2Z0UlA2U1lna0JXZlU2RWVCSXUyZEZtak84eW85UnZNNGNXVnlNVDl5ak9nLWk5NjlCRTduaFh0bFQ0bGNyZ2JIZGx0aTI4UGItUDAwcndodm9jNG9PXzdJMW1qNXBEREloa0ctNjhUUkVyTGRMR250Z3IxSVAxM195TEl3?oc=5",
+          "cat": "NBA"
         }
       ]
     }
   ],
-  "moversOnly": []
+  "moversOnly": [
+    {
+      "question": "Will the Boston Celtics win the 2026 NBA Cup?",
+      "topic": "NBA",
+      "url": "https://polymarket.com/event/will-the-boston-celtics-win-the-2026-nba-cup",
+      "yes": 45,
+      "change24h": 4,
+      "vol24h": 10642,
+      "headlines": []
+    },
+    {
+      "question": "Will the San Antonio Spurs win the 2026 NBA Cup?",
+      "topic": "NBA",
+      "url": "https://polymarket.com/event/will-the-san-antonio-spurs-win-the-2026-nba-cup",
+      "yes": 55,
+      "change24h": -4,
+      "vol24h": 8698,
+      "headlines": []
+    }
+  ]
 }
