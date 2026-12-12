@@ -1,35 +1,13 @@
 {
-  "updated": "2026-12-11T22:33:40.625Z",
+  "updated": "2026-12-12T12:44:18.125Z",
   "withNews": [
     {
-      "question": "Next Gen ATP Finals, Group A: Darwin Blanch vs Joel Schwaerzler",
-      "topic": "Tennis",
-      "url": "https://polymarket.com/event/atp-blanc-schwaer-2026-12-09",
-      "yes": 100,
-      "change24h": 36,
-      "vol24h": 484479,
-      "headlines": [
-        {
-          "title": "Australian summer of tennis calendar 2027: Full ATP, WTA schedule before Australian Open",
-          "source": "Sporting News AU",
-          "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOZUdJSHlaQ2JQR3Fid1p0VUR0Qm5HdGlhemp6djF3OWdHcGFqOWJJUlFrSFZNQndhaEdRS2ItVXV3QnIxM3ZDcGlBNThfdExGdjJ0YnBMNXBSalUtcml0MnNLZUI5bjZIbXJ3Z2JDdGUzUi1LX245REdxd292WVJObTI2WUdFcUVhSzF1d1MtOGY4UGp1alBKZ2F6NjNZekJkb1VoblNPZjZ3V2ZZVFlIb25KUXA3TUppOEVJa2ZQd3pQajNTaU1LNUFaVUFxQ21GbWJEV2JtekR2WFRReXc?oc=5",
-          "cat": "Tennis"
-        },
-        {
-          "title": "Tennis 2026 results: Grand Slams, plus the ATP and WTA Tours",
-          "source": "Sky Sports",
-          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPQmI5dmJjZUZRclhSTHlialVlTThiSy1BRlpTSmpOVUlvbnNOY3FXT0hiRWJ6NnRYQm1hYjVaZnJFSU9Ob3hFeHNxRHlrOWRuV3FTMEZWWFJXU0wyY3pQT0tzVGRaT3BFX0xTX1BpSnBFaDAyUWxaM2VDOTdJbEt3ZG5ESlM1TlBCSkw4MHk0a3A0RHk0Z2FSQUQ4TTd2Rm1qYWhva2VoZDRLOW1HNVBSS25QdVVpYi1XY1dOZ1pvSV9iNWk2ZEdJdFF3?oc=5",
-          "cat": "Tennis"
-        }
-      ]
-    },
-    {
-      "question": "Will Bitcoin reach $50,000 December 7-13?",
+      "question": "Will Ethereum dip to $1,400 December 7-13?",
       "topic": "Markets",
-      "url": "https://polymarket.com/event/will-bitcoin-reach-50k-december-7-13-2026-from-december-10",
-      "yes": 7,
-      "change24h": -30,
-      "vol24h": 30050,
+      "url": "https://polymarket.com/event/will-ethereum-dip-to-1400-december-7-13-2026",
+      "yes": 22,
+      "change24h": -31,
+      "vol24h": 15104,
       "headlines": [
         {
           "title": "Biotech Stocks Open December Strong — Arrowhead’s Obesity Bet, Lilly’s Cancer Test And Vanda’s FDA Deadline Are Up Next",
@@ -46,12 +24,12 @@
       ]
     },
     {
-      "question": "Will the price of Bitcoin be above $48,000 on December 13?",
+      "question": "Will Bitcoin dip to $44,000 December 7-13?",
       "topic": "Markets",
-      "url": "https://polymarket.com/event/bitcoin-above-48k-on-december-13-2026",
-      "yes": 19,
-      "change24h": -23,
-      "vol24h": 41243,
+      "url": "https://polymarket.com/event/will-bitcoin-dip-to-44k-december-7-13-2026",
+      "yes": 6,
+      "change24h": -26,
+      "vol24h": 64710,
       "headlines": [
         {
           "title": "Biotech Stocks Open December Strong — Arrowhead’s Obesity Bet, Lilly’s Cancer Test And Vanda’s FDA Deadline Are Up Next",
@@ -68,12 +46,12 @@
       ]
     },
     {
-      "question": "Will Bitcoin reach $48,000 December 7-13?",
+      "question": "Will Ethereum reach $1,500 December 7-13?",
       "topic": "Markets",
-      "url": "https://polymarket.com/event/will-bitcoin-reach-48k-december-7-13-2026-from-december-10",
-      "yes": 50,
-      "change24h": -17,
-      "vol24h": 18451,
+      "url": "https://polymarket.com/event/will-ethereum-reach-1500-december-7-13-2026-from-december-10",
+      "yes": 37,
+      "change24h": -18,
+      "vol24h": 80356,
       "headlines": [
         {
           "title": "Biotech Stocks Open December Strong — Arrowhead’s Obesity Bet, Lilly’s Cancer Test And Vanda’s FDA Deadline Are Up Next",
@@ -86,6 +64,28 @@
           "source": "InvestorPlace",
           "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPa0ZhSDlhT0lUWW83WVpkaTkxNmtFeEYxSFgzVTR4NDIxTjI0Tkd6NU16Sm9GajFlV2N5eVZrRDVaZlU2c0tWdHlub0tja245OE9TQWRYV2ZBa3Nqb1NQU0JIX1FnNmM1Z24tbjdNaE1Cby1HYVp2N2tVVkI5bm9EbmhWMWhheXNWS3c?oc=5",
           "cat": "Biotech markets"
+        }
+      ]
+    },
+    {
+      "question": "Will there be no change in Fed interest rates after the January 2027 meeting?",
+      "topic": "Macro",
+      "url": "https://polymarket.com/event/will-there-be-no-change-in-fed-interest-rates-after-the-january-2027-meeting-20260729233815505",
+      "yes": 23,
+      "change24h": -9,
+      "vol24h": 140713,
+      "headlines": [
+        {
+          "title": "The Fed swings and misses again",
+          "source": "Washington Examiner",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOalpqRDNMb0I0WnNSTkltVUdWRTZQVjNWb1JxRUR2anpROHlwMVN2WDBTOE5HaWtQa19nQVlsNDN0T3NRX1NaMUtwa3NBU2Rlc05aMEUwcU4xMEhaV1pFbEN3ZXdHT1JUNjNtaDhsVTFLdHJkTzR0YTRVWkRVVXpLTzd0MEk3M09SanlzSWVpV1ZzZlMxM0E?oc=5",
+          "cat": "Macro"
+        },
+        {
+          "title": "Charting the Global Economy: Fed Signals More Rate Hikes in 2027",
+          "source": "Bloomberg",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQbVdKTzNZME4wZWxGeVBKREh0WnJTN2R2bzdHajNVREZyUjJLb0ZOMVVWSG5WMG5fU3ZxUE5LSEhnV3Y4MTFJQlFIRUs4b2c5Q3E3TnRfS1pfdnBrOEtxcU5CRWJDcjZTSnh5R0lTS0xMVnYydEZTRWp6QWM1S1FvanZXdHpodXR1Mk8xMU5NWkl0aUNrLW5ES2FCa0tTU0lQXzdaWm5lT182dEstZHQwMWJEQ0oxZkJRenM3VElYNXRDREN3?oc=5",
+          "cat": "Macro"
         }
       ]
     },
@@ -94,147 +94,67 @@
       "topic": "Macro",
       "url": "https://polymarket.com/event/will-the-fed-increase-interest-rates-by-25-bps-after-the-january-2027-meeting-20260729233815506",
       "yes": 75,
-      "change24h": 11,
-      "vol24h": 359765,
+      "change24h": 8,
+      "vol24h": 259837,
       "headlines": [
         {
-          "title": "Fed officials express inflation concerns amid rate hike outlook",
-          "source": "ColoradoBiz",
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNX2hVREUyWnpNZzNwS0M5cHJ6Q2J5NGxtZmRCVlV2Z3phYUhqaC1CNjVJdWV6M2JMUUZ2WlRpeTRHeEFfNURBTjNzblprWWZ4RXFtU1hfSW13OXJKZ3g4WkhLM05VZHJsMHNJXzRCZjJiQjIya1lGSlp0X01lam94Sm43aEFvVzdodnZN?oc=5",
+          "title": "The Fed swings and misses again",
+          "source": "Washington Examiner",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOalpqRDNMb0I0WnNSTkltVUdWRTZQVjNWb1JxRUR2anpROHlwMVN2WDBTOE5HaWtQa19nQVlsNDN0T3NRX1NaMUtwa3NBU2Rlc05aMEUwcU4xMEhaV1pFbEN3ZXdHT1JUNjNtaDhsVTFLdHJkTzR0YTRVWkRVVXpLTzd0MEk3M09SanlzSWVpV1ZzZlMxM0E?oc=5",
           "cat": "Macro"
         },
         {
-          "title": "Cook: Fed still needs two or three hikes to curb inflation",
-          "source": "American Banker",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNdzZ2WWUzX1V5QmYxSk1lcFZvUU5GaDI0Rmt0SW8xTTdBNS1xNDRzV2hTQ2JfRGJnYktVMXo3T2loRHgzLVk0V3pCbllsUXBCTWpxQlJHVTlKUlpjZjNBQV95VXQ1Z2lQLVl4eVFNbVI0WWpqYkRUN3JBR3ZwMU1RQnJkVHBMZ212VzRsX0owajJGWHRtZXczMg?oc=5",
+          "title": "Charting the Global Economy: Fed Signals More Rate Hikes in 2027",
+          "source": "Bloomberg",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQbVdKTzNZME4wZWxGeVBKREh0WnJTN2R2bzdHajNVREZyUjJLb0ZOMVVWSG5WMG5fU3ZxUE5LSEhnV3Y4MTFJQlFIRUs4b2c5Q3E3TnRfS1pfdnBrOEtxcU5CRWJDcjZTSnh5R0lTS0xMVnYydEZTRWp6QWM1S1FvanZXdHpodXR1Mk8xMU5NWkl0aUNrLW5ES2FCa0tTU0lQXzdaWm5lT182dEstZHQwMWJEQ0oxZkJRenM3VElYNXRDREN3?oc=5",
           "cat": "Macro"
         }
       ]
     },
     {
-      "question": "Will there be no change in Fed interest rates after the January 2027 meeting?",
+      "question": "Will there be no change in Fed interest rates after the April 2027 meeting?",
       "topic": "Macro",
-      "url": "https://polymarket.com/event/will-there-be-no-change-in-fed-interest-rates-after-the-january-2027-meeting-20260729233815505",
-      "yes": 24,
-      "change24h": -11,
-      "vol24h": 261264,
+      "url": "https://polymarket.com/event/will-there-be-no-change-in-fed-interest-rates-after-the-april-2027-meeting",
+      "yes": 70,
+      "change24h": 4,
+      "vol24h": 20336,
       "headlines": [
         {
-          "title": "Fed officials express inflation concerns amid rate hike outlook",
-          "source": "ColoradoBiz",
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNX2hVREUyWnpNZzNwS0M5cHJ6Q2J5NGxtZmRCVlV2Z3phYUhqaC1CNjVJdWV6M2JMUUZ2WlRpeTRHeEFfNURBTjNzblprWWZ4RXFtU1hfSW13OXJKZ3g4WkhLM05VZHJsMHNJXzRCZjJiQjIya1lGSlp0X01lam94Sm43aEFvVzdodnZN?oc=5",
+          "title": "The Fed swings and misses again",
+          "source": "Washington Examiner",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOalpqRDNMb0I0WnNSTkltVUdWRTZQVjNWb1JxRUR2anpROHlwMVN2WDBTOE5HaWtQa19nQVlsNDN0T3NRX1NaMUtwa3NBU2Rlc05aMEUwcU4xMEhaV1pFbEN3ZXdHT1JUNjNtaDhsVTFLdHJkTzR0YTRVWkRVVXpLTzd0MEk3M09SanlzSWVpV1ZzZlMxM0E?oc=5",
           "cat": "Macro"
         },
         {
-          "title": "Cook: Fed still needs two or three hikes to curb inflation",
-          "source": "American Banker",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNdzZ2WWUzX1V5QmYxSk1lcFZvUU5GaDI0Rmt0SW8xTTdBNS1xNDRzV2hTQ2JfRGJnYktVMXo3T2loRHgzLVk0V3pCbllsUXBCTWpxQlJHVTlKUlpjZjNBQV95VXQ1Z2lQLVl4eVFNbVI0WWpqYkRUN3JBR3ZwMU1RQnJkVHBMZ212VzRsX0owajJGWHRtZXczMg?oc=5",
+          "title": "Charting the Global Economy: Fed Signals More Rate Hikes in 2027",
+          "source": "Bloomberg",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQbVdKTzNZME4wZWxGeVBKREh0WnJTN2R2bzdHajNVREZyUjJLb0ZOMVVWSG5WMG5fU3ZxUE5LSEhnV3Y4MTFJQlFIRUs4b2c5Q3E3TnRfS1pfdnBrOEtxcU5CRWJDcjZTSnh5R0lTS0xMVnYydEZTRWp6QWM1S1FvanZXdHpodXR1Mk8xMU5NWkl0aUNrLW5ES2FCa0tTU0lQXzdaWm5lT182dEstZHQwMWJEQ0oxZkJRenM3VElYNXRDREN3?oc=5",
           "cat": "Macro"
         }
       ]
     },
     {
-      "question": "Bank of England increases interest rates by 25 bps after December 2026 meeting?",
-      "topic": "Macro",
-      "url": "https://polymarket.com/event/bank-of-england-increases-interest-rates-by-25-bps-after-december-2026-meeting",
-      "yes": 86,
-      "change24h": 6,
-      "vol24h": 42012,
-      "headlines": [
-        {
-          "title": "Spain meet Australia in World Cup opener, England face Morocco",
-          "source": "Yahoo Sports",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPNzhRMDBWZFpTSEwxd20ybmw2RGxqekJWcGltdVI0OFVqRnNPdVQ1NWJ6REQycVpVaU5pWkJHcUlRM1VtSVJBaXhZZzY5N2h4RHAtOThQVGtuUHNIajV6R0pteXdwMldXR3dwcERlTDFQM1RTUWdCdFZYQUxrS3Mxd0xXVTNIcDRMSVZINlpIWQ?oc=5",
-          "cat": "World Cup"
-        },
-        {
-          "title": "Biotech Stocks Open December Strong — Arrowhead’s Obesity Bet, Lilly’s Cancer Test And Vanda’s FDA Deadline Are Up Next",
-          "source": "TradingView",
-          "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOQTRBZVhqS2JmUTQwcmktOUgxQXNLeGh5Mk5QYldDVUpfUUYzSkd6YmFtRGYweUNiX0RsYUxQSlJsQnlvWG5rM3gtSnF4bVNXWXFjbVdDaVA2dG43ZXpBUHJsQW1ERDRsUFktTHJNVTJlMzJyMDF3dEs4V3dTUmN3OUprN3ItdWtYWkZkTmc0ZWNtVVdtd2pYdXlXMHNsVGhFaDJ0b3BfRkZQQ0t4Zm9VaWl1N2twMUJ2VEdKb2ZwMlpNWGlTYnJHVjdtT01FZVNaWFVHRE4tM05BSi1VM1d4dXI2REJLMG13OW14SHNnQXotQjRBNDRNNzd6bWo5eC1KRGtmTnRVb3o?oc=5",
-          "cat": "Biotech markets"
-        }
-      ]
-    },
-    {
-      "question": "Will the New England Patriots win the 2027 NFL league championship?",
-      "topic": "NFL",
-      "url": "https://polymarket.com/event/will-the-new-england-patriots-win-the-2027-nfl-league-championship",
-      "yes": 3,
+      "question": "Will Boston Celtics win the 2027 NBA Finals?",
+      "topic": "NBA",
+      "url": "https://polymarket.com/event/will-boston-celtics-win-the-2027-nba-finals",
+      "yes": 9,
       "change24h": 1,
-      "vol24h": 45693,
+      "vol24h": 85908,
       "headlines": [
         {
-          "title": "Best and worst offensive PFF grades for Patriots in loss to Vikings",
-          "source": "Yahoo Sports",
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPQlhvcDJvV1JROHNiVlVzSkF5c3laN285NmRMbHRINU9ELUowRHlTWm80Y2hlblN6SUpFRGN3LVQwQnFpc3RyOXZjbFBJSUcxczJCcERnanZFdDFVUVJiZ0g4OTkwTV9fdTRNU3hjMVlvZHZqc0t6VTlNb1Q2Ml9Ea3R6VGtXTGVJY2UwUg?oc=5",
-          "cat": "NFL"
+          "title": "Why Jayson Tatum doesn’t want Celtics to hang NBA Cup banner",
+          "source": "Boston Herald",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQMm41eVh4VjllZ1BheDB5MUxlTTRhVTdVUVpFbmZ5YXM5N0F4d1NrV0tnTVlxazdQQUhnVmI0M29FeWcxWjFNTHF3RVZYQ3FpNll5ZVUxNGpiUTNaYU0wbmtXVmJKQlpzT1VPbGJLVWM5b1FtMV95N1JTbE1lRUhFRXZtTGdyRDFfU0d3dzZDVUVaeTVXQll1RDR4UXJiX1dFQUE?oc=5",
+          "cat": "NBA"
         },
         {
-          "title": "‘(Tommy) DeVito Is a Flop Artist,’ ‘Pulled a LeBron (James)’ — NFL Fans Come to Refs’ Defense on Play Involving Patriots QB vs. Vikings",
+          "title": "Celtics’ Paul George reveals backstory behind Jayson Tatum ‘hairline’ handshake",
           "source": "Yahoo Sports",
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQV1h4NGNVSmxFaWY5bFFBWHNnN2lRYUk5bDlFZ1hnWnZIX3RLR1BFVFFpaGotOGVzQ2o1Q1YzNTRSVVBMSFpTUHNXcEtaT0lhZVhVa0lYVU02eU4zVE9EWklKUm5oaFdvY1JZX0M2UlplT2NHajMwdWQ1cHFPbjBYU2NMbTJvMlFYQjNBTA?oc=5",
-          "cat": "NFL"
-        }
-      ]
-    },
-    {
-      "question": "Will New Orleans Pelicans win the 2027 NBA Finals?",
-      "topic": "NBA",
-      "url": "https://polymarket.com/event/will-new-orleans-pelicans-win-the-2027-nba-finals",
-      "yes": 0,
-      "change24h": 0,
-      "vol24h": 217915,
-      "headlines": [
-        {
-          "title": "NBA tipping off in Triangle? Report says suitor from area expressed interest in NBA’s Pelicans",
-          "source": "WRAL",
-          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNVnVtd2RlRzRFaUY0eUozaEU4RHZaWnJ2RllPWlhFQVQ0T3RFM3pxd1FCYTc3RGwwLUt0c1RfUDJJLTFOX0o4ZU14b2xRMHJTWDIyWHpIdThNaWNwNkFJYkVHSlhHUmNDWk5qT1ZQdEdURzRsRVVVWTBDOG9VNlMtOHFjY2JVSDBXZWNLaWNHcXF3Z3ZreUdlMlVMOEdfNm5xb0FnNkxqR2lhZFc1UFFPbDhNeFAwdUVDLVZCemdobEg1U3lhaDhrcWlac2Y?oc=5",
-          "cat": "NBA"
-        }
-      ]
-    },
-    {
-      "question": "Will Detroit Pistons win the 2027 NBA Finals?",
-      "topic": "NBA",
-      "url": "https://polymarket.com/event/will-detroit-pistons-win-the-2027-nba-finals",
-      "yes": 4,
-      "change24h": 0,
-      "vol24h": 12374,
-      "headlines": [
-        {
-          "title": "Pistons share updates on Cade Cunningham, Jalen Duren",
-          "source": "NBA.com",
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9udWNvQTN5d1RmR09LdlliMUUxY1dpcW9DRDlmbTFiV1R2WktUYVFMVk1QZGN3c3pCN0VrMkRZdE9CZF9YNzM3MHZITGMxYks0ck1DeV9xT01KWWkxQmZleEc0VE1wWG5pclQ5djVCZmxjczVGSzZ1dUpB?oc=5",
-          "cat": "NBA"
-        }
-      ]
-    },
-    {
-      "question": "Will the San Francisco 49ers win the 2027 NFL league championship?",
-      "topic": "NFL",
-      "url": "https://polymarket.com/event/will-the-san-francisco-49ers-win-the-2027-nfl-league-championship",
-      "yes": 24,
-      "change24h": 0,
-      "vol24h": 11985,
-      "headlines": [
-        {
-          "title": "San Antonio Spurs vs Boston Celtics Dec 11, 2026 Game Summary",
-          "source": "NBA.com",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE51T292VGVldVpDTjdXZWxGSTFaVFV2M1lseTdSTXhYUjQtNnF6YjFQbUlXUWFCV1pSRlc2ZzBxWG90VzRNZFNjbEhKZ3NKU3JVRUlkV3o0R29aUQ?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPSi1nUjVZSFgxQm0xRlJYeDBSdVhaVy1QUUdCRk9Fc2w2XzQzNkZRczhHTklOVUZZVkI4RzhCVmhlZVp2RDFsREtISVJZekE3Q1RQS3pES2NkcDBIbjJhM0tZM2NkdUphbGhJNkRmU2tJRmtlT3BMeThNSWwxb2lTTVd2ZGkzamtkU21ZM3hEdWY5MVUx?oc=5",
           "cat": "NBA"
         }
       ]
     }
   ],
-  "moversOnly": [
-    {
-      "question": "Tesla and SpaceX merger officially announced by February 28, 2027?",
-      "topic": "Markets",
-      "url": "https://polymarket.com/event/tesla-and-spacex-merger-officially-announced-by-february-28-2027",
-      "yes": 11,
-      "change24h": -7,
-      "vol24h": 27038,
-      "headlines": []
-    }
-  ]
+  "moversOnly": []
 }
