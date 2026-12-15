@@ -1,107 +1,85 @@
 {
-  "updated": "2026-12-14T23:43:38.072Z",
+  "updated": "2026-12-15T17:20:10.856Z",
   "withNews": [
     {
-      "question": "Will NVIDIA close below its pre-Jensen return closing low by December 31, 2026?",
+      "question": "Will the price of Bitcoin be above $52,000 on December 21?",
       "topic": "Markets",
-      "url": "https://polymarket.com/event/will-nvidia-close-below-its-pre-jensen-return-closing-low-by-december-31-2026",
-      "yes": 100,
-      "change24h": 45,
-      "vol24h": 6992,
+      "url": "https://polymarket.com/event/bitcoin-above-52k-on-december-21-2026",
+      "yes": 5,
+      "change24h": -45,
+      "vol24h": 10311,
       "headlines": [
         {
-          "title": "Biotech Stocks Open December Strong — Arrowhead’s Obesity Bet, Lilly’s Cancer Test And Vanda’s FDA Deadline Are Up Next",
-          "source": "TradingView",
-          "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOQTRBZVhqS2JmUTQwcmktOUgxQXNLeGh5Mk5QYldDVUpfUUYzSkd6YmFtRGYweUNiX0RsYUxQSlJsQnlvWG5rM3gtSnF4bVNXWXFjbVdDaVA2dG43ZXpBUHJsQW1ERDRsUFktTHJNVTJlMzJyMDF3dEs4V3dTUmN3OUprN3ItdWtYWkZkTmc0ZWNtVVdtd2pYdXlXMHNsVGhFaDJ0b3BfRkZQQ0t4Zm9VaWl1N2twMUJ2VEdKb2ZwMlpNWGlTYnJHVjdtT01FZVNaWFVHRE4tM05BSi1VM1d4dXI2REJLMG13OW14SHNnQXotQjRBNDRNNzd6bWo5eC1KRGtmTnRVb3o?oc=5",
-          "cat": "Biotech markets"
+          "title": "Knicks on the Court: Monday, December 14 vs. Houston Rockets",
+          "source": "NBA.com",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQbHRGUHA0aG9MUE9FNm1kX2N0NHBNbFpmb0x5ZmRvZlE5cmwzckg3b1RueEptQ2Z6azdXQlFiYWY0UGZYRk5xOW1jTndVR2lVVHVNaTNTZ3p2UnBPMkVnY1BMLXZJNXEzNzM5STR2eHJnZVNDWUNJdjNzWkhZZUxVcGM3NGFBSjU2b1RWYVpCZzRuNG4yUFE?oc=5",
+          "cat": "NBA"
         },
         {
-          "title": "4 Biotech Stocks to Watch Ahead of December FDA Decisions",
-          "source": "InvestorPlace",
-          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPa0ZhSDlhT0lUWW83WVpkaTkxNmtFeEYxSFgzVTR4NDIxTjI0Tkd6NU16Sm9GajFlV2N5eVZrRDVaZlU2c0tWdHlub0tja245OE9TQWRYV2ZBa3Nqb1NQU0JIX1FnNmM1Z24tbjdNaE1Cby1HYVp2N2tVVkI5bm9EbmhWMWhheXNWS3c?oc=5",
-          "cat": "Biotech markets"
+          "title": "US Futures Rise After Oracle Beat, Bitcoin Falls: Markets Wrap",
+          "source": "Bloomberg.com",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOOEVNcDZxRU5hQnFRMHBiWUI4Q0poQThjNW45UVV2UWJGX2hNTnNSQXpXMHFyT3Q4bHBVRndWTHJnTDhPNkVSazlXQXJrYmVYeWlpeTVGNTU1WWhEaXB5SUVLMk5HMnh3SjlkMkxaNmttM09KSlVNd1BCNzBPdmVxYVBzRzRUTEhITWRiRGpmVnFjWkRT?oc=5",
+          "cat": "Markets"
         }
       ]
     },
     {
-      "question": "Will the price of Bitcoin be above $48,000 on December 16?",
+      "question": "Will the price of Bitcoin be above $40,000 on December 21?",
       "topic": "Markets",
-      "url": "https://polymarket.com/event/bitcoin-above-48k-on-december-16-2026",
-      "yes": 14,
-      "change24h": -30,
-      "vol24h": 8868,
+      "url": "https://polymarket.com/event/bitcoin-above-40k-on-december-21-2026",
+      "yes": 88,
+      "change24h": 36,
+      "vol24h": 19531,
       "headlines": [
         {
-          "title": "Biotech Stocks Open December Strong — Arrowhead’s Obesity Bet, Lilly’s Cancer Test And Vanda’s FDA Deadline Are Up Next",
-          "source": "TradingView",
-          "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOQTRBZVhqS2JmUTQwcmktOUgxQXNLeGh5Mk5QYldDVUpfUUYzSkd6YmFtRGYweUNiX0RsYUxQSlJsQnlvWG5rM3gtSnF4bVNXWXFjbVdDaVA2dG43ZXpBUHJsQW1ERDRsUFktTHJNVTJlMzJyMDF3dEs4V3dTUmN3OUprN3ItdWtYWkZkTmc0ZWNtVVdtd2pYdXlXMHNsVGhFaDJ0b3BfRkZQQ0t4Zm9VaWl1N2twMUJ2VEdKb2ZwMlpNWGlTYnJHVjdtT01FZVNaWFVHRE4tM05BSi1VM1d4dXI2REJLMG13OW14SHNnQXotQjRBNDRNNzd6bWo5eC1KRGtmTnRVb3o?oc=5",
-          "cat": "Biotech markets"
+          "title": "Knicks on the Court: Monday, December 14 vs. Houston Rockets",
+          "source": "NBA.com",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQbHRGUHA0aG9MUE9FNm1kX2N0NHBNbFpmb0x5ZmRvZlE5cmwzckg3b1RueEptQ2Z6azdXQlFiYWY0UGZYRk5xOW1jTndVR2lVVHVNaTNTZ3p2UnBPMkVnY1BMLXZJNXEzNzM5STR2eHJnZVNDWUNJdjNzWkhZZUxVcGM3NGFBSjU2b1RWYVpCZzRuNG4yUFE?oc=5",
+          "cat": "NBA"
         },
         {
-          "title": "4 Biotech Stocks to Watch Ahead of December FDA Decisions",
-          "source": "InvestorPlace",
-          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPa0ZhSDlhT0lUWW83WVpkaTkxNmtFeEYxSFgzVTR4NDIxTjI0Tkd6NU16Sm9GajFlV2N5eVZrRDVaZlU2c0tWdHlub0tja245OE9TQWRYV2ZBa3Nqb1NQU0JIX1FnNmM1Z24tbjdNaE1Cby1HYVp2N2tVVkI5bm9EbmhWMWhheXNWS3c?oc=5",
-          "cat": "Biotech markets"
+          "title": "US Futures Rise After Oracle Beat, Bitcoin Falls: Markets Wrap",
+          "source": "Bloomberg.com",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOOEVNcDZxRU5hQnFRMHBiWUI4Q0poQThjNW45UVV2UWJGX2hNTnNSQXpXMHFyT3Q4bHBVRndWTHJnTDhPNkVSazlXQXJrYmVYeWlpeTVGNTU1WWhEaXB5SUVLMk5HMnh3SjlkMkxaNmttM09KSlVNd1BCNzBPdmVxYVBzRzRUTEhITWRiRGpmVnFjWkRT?oc=5",
+          "cat": "Markets"
         }
       ]
     },
     {
-      "question": "Will the price of Bitcoin be above $46,000 on December 16?",
+      "question": "Will the price of Bitcoin be above $36,000 on December 21?",
       "topic": "Markets",
-      "url": "https://polymarket.com/event/bitcoin-above-46k-on-december-16-2026",
-      "yes": 46,
-      "change24h": -28,
-      "vol24h": 16820,
+      "url": "https://polymarket.com/event/bitcoin-above-36k-on-december-21-2026",
+      "yes": 96,
+      "change24h": 35,
+      "vol24h": 16044,
       "headlines": [
         {
-          "title": "Biotech Stocks Open December Strong — Arrowhead’s Obesity Bet, Lilly’s Cancer Test And Vanda’s FDA Deadline Are Up Next",
-          "source": "TradingView",
-          "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOQTRBZVhqS2JmUTQwcmktOUgxQXNLeGh5Mk5QYldDVUpfUUYzSkd6YmFtRGYweUNiX0RsYUxQSlJsQnlvWG5rM3gtSnF4bVNXWXFjbVdDaVA2dG43ZXpBUHJsQW1ERDRsUFktTHJNVTJlMzJyMDF3dEs4V3dTUmN3OUprN3ItdWtYWkZkTmc0ZWNtVVdtd2pYdXlXMHNsVGhFaDJ0b3BfRkZQQ0t4Zm9VaWl1N2twMUJ2VEdKb2ZwMlpNWGlTYnJHVjdtT01FZVNaWFVHRE4tM05BSi1VM1d4dXI2REJLMG13OW14SHNnQXotQjRBNDRNNzd6bWo5eC1KRGtmTnRVb3o?oc=5",
-          "cat": "Biotech markets"
+          "title": "Knicks on the Court: Monday, December 14 vs. Houston Rockets",
+          "source": "NBA.com",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQbHRGUHA0aG9MUE9FNm1kX2N0NHBNbFpmb0x5ZmRvZlE5cmwzckg3b1RueEptQ2Z6azdXQlFiYWY0UGZYRk5xOW1jTndVR2lVVHVNaTNTZ3p2UnBPMkVnY1BMLXZJNXEzNzM5STR2eHJnZVNDWUNJdjNzWkhZZUxVcGM3NGFBSjU2b1RWYVpCZzRuNG4yUFE?oc=5",
+          "cat": "NBA"
         },
         {
-          "title": "4 Biotech Stocks to Watch Ahead of December FDA Decisions",
-          "source": "InvestorPlace",
-          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPa0ZhSDlhT0lUWW83WVpkaTkxNmtFeEYxSFgzVTR4NDIxTjI0Tkd6NU16Sm9GajFlV2N5eVZrRDVaZlU2c0tWdHlub0tja245OE9TQWRYV2ZBa3Nqb1NQU0JIX1FnNmM1Z24tbjdNaE1Cby1HYVp2N2tVVkI5bm9EbmhWMWhheXNWS3c?oc=5",
-          "cat": "Biotech markets"
+          "title": "US Futures Rise After Oracle Beat, Bitcoin Falls: Markets Wrap",
+          "source": "Bloomberg.com",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOOEVNcDZxRU5hQnFRMHBiWUI4Q0poQThjNW45UVV2UWJGX2hNTnNSQXpXMHFyT3Q4bHBVRndWTHJnTDhPNkVSazlXQXJrYmVYeWlpeTVGNTU1WWhEaXB5SUVLMk5HMnh3SjlkMkxaNmttM09KSlVNd1BCNzBPdmVxYVBzRzRUTEhITWRiRGpmVnFjWkRT?oc=5",
+          "cat": "Markets"
         }
       ]
     },
     {
-      "question": "Fed rate cut by July 2027 meeting?",
+      "question": "Will no Fed rate cuts happen in 2027?",
       "topic": "Macro",
-      "url": "https://polymarket.com/event/fed-rate-cut-by-july-2027-meeting",
-      "yes": 28,
-      "change24h": -14,
-      "vol24h": 21445,
+      "url": "https://polymarket.com/event/will-no-fed-rate-cuts-happen-in-2027",
+      "yes": 62,
+      "change24h": 6,
+      "vol24h": 27745,
       "headlines": [
         {
-          "title": "U.S. Treasury Yield Spread Narrows to Two-Year Low on Prospect of More Fed Hikes",
-          "source": "WSJ",
-          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNdFpLSko1elFWcGx0Z2FKazVaWl9ad1FuMWhwaE9oclFaQzUtSkdudXhSUXR1eGl5SlkyUHRESzlBcFhaY0VicWViX09oLVlGNWVjQmpNNnA4Vk5qWGFuc2FyZ0lHSjRwQ0FGbGVTWWdYMEx2UzRwTkNVMHVoUHBQUk8yZERZNGhEZHgzV2RTbTVxWDVLSEhkQUhJQ3NHWVY2aDUxaTc0bkJ4eEdwN1p1WXU4emNBWWNLQVR4SjNwOA?oc=5",
+          "title": "Hotter-than-expected wholesale inflation keeps Fed rate hike in play for January",
+          "source": "Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQTjJyUGR3S3RXQ1VmaDByenVwelpMeERBQ1lEMnA5TWlzZGdqWWYybHgwX2xtUHlWa2I2ZWxnc1p5T2ZvVWJWM2xuUE9DYy1Nb0FqcTk2MjdQZlRGdkdyNUJjYWZPTDRwTmxOSHBKV3dLZ1kyT192N2pRQ25UX0dmdnUyeTAwX0FjZFFRckpXZWVTclBwWllhbFVxejgyOV9BRHBKNF8zbWtFUUhORE9Eb01Mb2RmUWNsM0U4ZzZBUWJvZHJGdTlYTHFJT1kzdWJqODROal8zVXNUWkND?oc=5",
           "cat": "Macro"
-        }
-      ]
-    },
-    {
-      "question": "Bank of England increases interest rates by 25 bps after December 2026 meeting?",
-      "topic": "Macro",
-      "url": "https://polymarket.com/event/bank-of-england-increases-interest-rates-by-25-bps-after-december-2026-meeting",
-      "yes": 84,
-      "change24h": -4,
-      "vol24h": 41517,
-      "headlines": [
-        {
-          "title": "Biotech Stocks Open December Strong — Arrowhead’s Obesity Bet, Lilly’s Cancer Test And Vanda’s FDA Deadline Are Up Next",
-          "source": "TradingView",
-          "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOQTRBZVhqS2JmUTQwcmktOUgxQXNLeGh5Mk5QYldDVUpfUUYzSkd6YmFtRGYweUNiX0RsYUxQSlJsQnlvWG5rM3gtSnF4bVNXWXFjbVdDaVA2dG43ZXpBUHJsQW1ERDRsUFktTHJNVTJlMzJyMDF3dEs4V3dTUmN3OUprN3ItdWtYWkZkTmc0ZWNtVVdtd2pYdXlXMHNsVGhFaDJ0b3BfRkZQQ0t4Zm9VaWl1N2twMUJ2VEdKb2ZwMlpNWGlTYnJHVjdtT01FZVNaWFVHRE4tM05BSi1VM1d4dXI2REJLMG13OW14SHNnQXotQjRBNDRNNzd6bWo5eC1KRGtmTnRVb3o?oc=5",
-          "cat": "Biotech markets"
-        },
-        {
-          "title": "4 Biotech Stocks to Watch Ahead of December FDA Decisions",
-          "source": "InvestorPlace",
-          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPa0ZhSDlhT0lUWW83WVpkaTkxNmtFeEYxSFgzVTR4NDIxTjI0Tkd6NU16Sm9GajFlV2N5eVZrRDVaZlU2c0tWdHlub0tja245OE9TQWRYV2ZBa3Nqb1NQU0JIX1FnNmM1Z24tbjdNaE1Cby1HYVp2N2tVVkI5bm9EbmhWMWhheXNWS3c?oc=5",
-          "cat": "Biotech markets"
         }
       ]
     },
@@ -109,40 +87,72 @@
       "question": "No change in Bank of England’s interest rates after December 2026 meeting?",
       "topic": "Macro",
       "url": "https://polymarket.com/event/no-change-in-bank-of-england-interest-rates-after-december-2026-meeting",
-      "yes": 16,
-      "change24h": 3,
-      "vol24h": 42184,
+      "yes": 17,
+      "change24h": -5,
+      "vol24h": 43019,
       "headlines": [
+        {
+          "title": "Knicks on the Court: Monday, December 14 vs. Houston Rockets",
+          "source": "NBA.com",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQbHRGUHA0aG9MUE9FNm1kX2N0NHBNbFpmb0x5ZmRvZlE5cmwzckg3b1RueEptQ2Z6azdXQlFiYWY0UGZYRk5xOW1jTndVR2lVVHVNaTNTZ3p2UnBPMkVnY1BMLXZJNXEzNzM5STR2eHJnZVNDWUNJdjNzWkhZZUxVcGM3NGFBSjU2b1RWYVpCZzRuNG4yUFE?oc=5",
+          "cat": "NBA"
+        },
         {
           "title": "Biotech Stocks Open December Strong — Arrowhead’s Obesity Bet, Lilly’s Cancer Test And Vanda’s FDA Deadline Are Up Next",
           "source": "TradingView",
           "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOQTRBZVhqS2JmUTQwcmktOUgxQXNLeGh5Mk5QYldDVUpfUUYzSkd6YmFtRGYweUNiX0RsYUxQSlJsQnlvWG5rM3gtSnF4bVNXWXFjbVdDaVA2dG43ZXpBUHJsQW1ERDRsUFktTHJNVTJlMzJyMDF3dEs4V3dTUmN3OUprN3ItdWtYWkZkTmc0ZWNtVVdtd2pYdXlXMHNsVGhFaDJ0b3BfRkZQQ0t4Zm9VaWl1N2twMUJ2VEdKb2ZwMlpNWGlTYnJHVjdtT01FZVNaWFVHRE4tM05BSi1VM1d4dXI2REJLMG13OW14SHNnQXotQjRBNDRNNzd6bWo5eC1KRGtmTnRVb3o?oc=5",
           "cat": "Biotech markets"
+        }
+      ]
+    },
+    {
+      "question": "Bank of England increases interest rates by 25 bps after December 2026 meeting?",
+      "topic": "Macro",
+      "url": "https://polymarket.com/event/bank-of-england-increases-interest-rates-by-25-bps-after-december-2026-meeting",
+      "yes": 83,
+      "change24h": 5,
+      "vol24h": 40411,
+      "headlines": [
+        {
+          "title": "Knicks on the Court: Monday, December 14 vs. Houston Rockets",
+          "source": "NBA.com",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQbHRGUHA0aG9MUE9FNm1kX2N0NHBNbFpmb0x5ZmRvZlE5cmwzckg3b1RueEptQ2Z6azdXQlFiYWY0UGZYRk5xOW1jTndVR2lVVHVNaTNTZ3p2UnBPMkVnY1BMLXZJNXEzNzM5STR2eHJnZVNDWUNJdjNzWkhZZUxVcGM3NGFBSjU2b1RWYVpCZzRuNG4yUFE?oc=5",
+          "cat": "NBA"
         },
         {
-          "title": "4 Biotech Stocks to Watch Ahead of December FDA Decisions",
-          "source": "InvestorPlace",
-          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPa0ZhSDlhT0lUWW83WVpkaTkxNmtFeEYxSFgzVTR4NDIxTjI0Tkd6NU16Sm9GajFlV2N5eVZrRDVaZlU2c0tWdHlub0tja245OE9TQWRYV2ZBa3Nqb1NQU0JIX1FnNmM1Z24tbjdNaE1Cby1HYVp2N2tVVkI5bm9EbmhWMWhheXNWS3c?oc=5",
+          "title": "Biotech Stocks Open December Strong — Arrowhead’s Obesity Bet, Lilly’s Cancer Test And Vanda’s FDA Deadline Are Up Next",
+          "source": "TradingView",
+          "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOQTRBZVhqS2JmUTQwcmktOUgxQXNLeGh5Mk5QYldDVUpfUUYzSkd6YmFtRGYweUNiX0RsYUxQSlJsQnlvWG5rM3gtSnF4bVNXWXFjbVdDaVA2dG43ZXpBUHJsQW1ERDRsUFktTHJNVTJlMzJyMDF3dEs4V3dTUmN3OUprN3ItdWtYWkZkTmc0ZWNtVVdtd2pYdXlXMHNsVGhFaDJ0b3BfRkZQQ0t4Zm9VaWl1N2twMUJ2VEdKb2ZwMlpNWGlTYnJHVjdtT01FZVNaWFVHRE4tM05BSi1VM1d4dXI2REJLMG13OW14SHNnQXotQjRBNDRNNzd6bWo5eC1KRGtmTnRVb3o?oc=5",
           "cat": "Biotech markets"
         }
       ]
     },
     {
-      "question": "Will the Kansas City Chiefs win the 2027 NFL league championship?",
-      "topic": "NFL",
-      "url": "https://polymarket.com/event/will-the-kansas-city-chiefs-win-the-2027-nfl-league-championship",
-      "yes": 9,
+      "question": "Will Houston Rockets win the 2027 NBA Finals?",
+      "topic": "NBA",
+      "url": "https://polymarket.com/event/will-houston-rockets-win-the-2027-nba-finals",
+      "yes": 7,
       "change24h": 0,
-      "vol24h": 7067,
+      "vol24h": 65553,
       "headlines": [
         {
-          "title": "Erling Haaland To Barcelona? Man City Star Reportedly Pushing For Spain Transfer",
-          "source": "FOX Sports",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOMmktNzIxUHR6cTEtYlFBOUF3YnZia21LYmg2cTRBREpZaGxPU1pBMzRnZnpsX2huanlLX0hONXNUX25qblRfeUNSVmpNSm5fNzRWY2F1UEVHcVJKRVJXOWtQMU05ZzdaWjd2eS1hZlhuLWlrZmZyVXppM3dtbHVtNGVic2E4R2Z0cERzbEV1WmE5d3ZzNEYwVTQ5VHg1OW43aEEzZG5wcjVvZGpjTXJnZ2RsUdIBswFBVV95cUxQV0xYaFlnVzJsSnVWenpYMUU2RGp2N2ppLXZWSng4bHVNcWoyTGxuTDJtSjVvRjZYLUpqaXdJVUpNTTY1QnlxMlBublNPNVFxUHhVd0VlRUlBT2d3R1BUTG0tY2U1SVdVMmd0RjhCSWtiTW5DMk9FUlVBenczcGtNM0RObXhlSDRhQVBETl96Zjg1VDRJQ3VsckZXc0YzVG1BeVJjbUpVQ1FKV1hWSlZVeFFVWQ?oc=5",
-          "cat": "World Cup"
+          "title": "Knicks on the Court: Monday, December 14 vs. Houston Rockets",
+          "source": "NBA.com",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQbHRGUHA0aG9MUE9FNm1kX2N0NHBNbFpmb0x5ZmRvZlE5cmwzckg3b1RueEptQ2Z6azdXQlFiYWY0UGZYRk5xOW1jTndVR2lVVHVNaTNTZ3p2UnBPMkVnY1BMLXZJNXEzNzM5STR2eHJnZVNDWUNJdjNzWkhZZUxVcGM3NGFBSjU2b1RWYVpCZzRuNG4yUFE?oc=5",
+          "cat": "NBA"
         }
       ]
     }
   ],
-  "moversOnly": []
+  "moversOnly": [
+    {
+      "question": "Blumenau: Federico Aguilar vs Juan Estevez",
+      "topic": "Macro",
+      "url": "https://polymarket.com/event/atp-agui-estevez-2026-12-14",
+      "yes": 59,
+      "change24h": 30,
+      "vol24h": 12911,
+      "headlines": []
+    }
+  ]
 }
