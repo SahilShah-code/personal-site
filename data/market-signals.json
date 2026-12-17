@@ -1,46 +1,24 @@
 {
-  "updated": "2026-12-17T17:42:28.759Z",
+  "updated": "2026-12-17T21:34:50.148Z",
   "withNews": [
     {
       "question": "Will Ethereum dip to $1,300 December 14-20?",
       "topic": "Markets",
       "url": "https://polymarket.com/event/will-ethereum-dip-to-1300-december-14-20-2026",
       "yes": 7,
-      "change24h": -80,
-      "vol24h": 26694,
+      "change24h": -53,
+      "vol24h": 29091,
       "headlines": [
-        {
-          "title": "NFL DFS Showdown Picks for 49ers vs. Chargers on Thursday Night Football (December 17th)",
-          "source": "FantasyLabs",
-          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQSUpydUw1ZUR4cUVTZVEtS3JoYng0MWMzRGkyZTY3S1BjYklhOTQwblZSOGY4T3pLVE9tSXgwYkxFQWFNY1ZsWFZ5aG5kQ3hKT2VMc1FvSHhUTEF5T1Yzb3ZUOUgzdVY1aTZzRTlXOWxpZjEzS0tLcWhFX0UzLVJ4cmU0dU9ic3Z1aUwtMGNrb1RPdlNtU2swcWQtdVJ3WTE3eE1PWllaOGJXRGtabGN0WEhvLWx5UDljMWJ0MzdfdTB2b2tJZG44?oc=5",
-          "cat": "NFL"
-        },
         {
           "title": "Biotech Stocks Open December Strong — Arrowhead’s Obesity Bet, Lilly’s Cancer Test And Vanda’s FDA Deadline Are Up Next",
           "source": "TradingView",
           "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOQTRBZVhqS2JmUTQwcmktOUgxQXNLeGh5Mk5QYldDVUpfUUYzSkd6YmFtRGYweUNiX0RsYUxQSlJsQnlvWG5rM3gtSnF4bVNXWXFjbVdDaVA2dG43ZXpBUHJsQW1ERDRsUFktTHJNVTJlMzJyMDF3dEs4V3dTUmN3OUprN3ItdWtYWkZkTmc0ZWNtVVdtd2pYdXlXMHNsVGhFaDJ0b3BfRkZQQ0t4Zm9VaWl1N2twMUJ2VEdKb2ZwMlpNWGlTYnJHVjdtT01FZVNaWFVHRE4tM05BSi1VM1d4dXI2REJLMG13OW14SHNnQXotQjRBNDRNNzd6bWo5eC1KRGtmTnRVb3o?oc=5",
           "cat": "Biotech markets"
-        }
-      ]
-    },
-    {
-      "question": "Will Bitcoin dip to $42,000 December 14-20?",
-      "topic": "Markets",
-      "url": "https://polymarket.com/event/will-bitcoin-dip-to-42k-december-14-20-2026",
-      "yes": 14,
-      "change24h": -67,
-      "vol24h": 48703,
-      "headlines": [
-        {
-          "title": "NFL DFS Showdown Picks for 49ers vs. Chargers on Thursday Night Football (December 17th)",
-          "source": "FantasyLabs",
-          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQSUpydUw1ZUR4cUVTZVEtS3JoYng0MWMzRGkyZTY3S1BjYklhOTQwblZSOGY4T3pLVE9tSXgwYkxFQWFNY1ZsWFZ5aG5kQ3hKT2VMc1FvSHhUTEF5T1Yzb3ZUOUgzdVY1aTZzRTlXOWxpZjEzS0tLcWhFX0UzLVJ4cmU0dU9ic3Z1aUwtMGNrb1RPdlNtU2swcWQtdVJ3WTE3eE1PWllaOGJXRGtabGN0WEhvLWx5UDljMWJ0MzdfdTB2b2tJZG44?oc=5",
-          "cat": "NFL"
         },
         {
-          "title": "Biotech Stocks Open December Strong — Arrowhead’s Obesity Bet, Lilly’s Cancer Test And Vanda’s FDA Deadline Are Up Next",
-          "source": "TradingView",
-          "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOQTRBZVhqS2JmUTQwcmktOUgxQXNLeGh5Mk5QYldDVUpfUUYzSkd6YmFtRGYweUNiX0RsYUxQSlJsQnlvWG5rM3gtSnF4bVNXWXFjbVdDaVA2dG43ZXpBUHJsQW1ERDRsUFktTHJNVTJlMzJyMDF3dEs4V3dTUmN3OUprN3ItdWtYWkZkTmc0ZWNtVVdtd2pYdXlXMHNsVGhFaDJ0b3BfRkZQQ0t4Zm9VaWl1N2twMUJ2VEdKb2ZwMlpNWGlTYnJHVjdtT01FZVNaWFVHRE4tM05BSi1VM1d4dXI2REJLMG13OW14SHNnQXotQjRBNDRNNzd6bWo5eC1KRGtmTnRVb3o?oc=5",
+          "title": "4 Biotech Stocks to Watch Ahead of December FDA Decisions",
+          "source": "InvestorPlace",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPa0ZhSDlhT0lUWW83WVpkaTkxNmtFeEYxSFgzVTR4NDIxTjI0Tkd6NU16Sm9GajFlV2N5eVZrRDVaZlU2c0tWdHlub0tja245OE9TQWRYV2ZBa3Nqb1NQU0JIX1FnNmM1Z24tbjdNaE1Cby1HYVp2N2tVVkI5bm9EbmhWMWhheXNWS3c?oc=5",
           "cat": "Biotech markets"
         }
       ]
@@ -49,20 +27,42 @@
       "question": "Will Ethereum dip to $1,300 in December?",
       "topic": "Markets",
       "url": "https://polymarket.com/event/will-ethereum-dip-to-1300-in-december-2026-from-december-5",
-      "yes": 31,
-      "change24h": -63,
-      "vol24h": 7674,
+      "yes": 32,
+      "change24h": -49,
+      "vol24h": 12884,
       "headlines": [
-        {
-          "title": "NFL DFS Showdown Picks for 49ers vs. Chargers on Thursday Night Football (December 17th)",
-          "source": "FantasyLabs",
-          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQSUpydUw1ZUR4cUVTZVEtS3JoYng0MWMzRGkyZTY3S1BjYklhOTQwblZSOGY4T3pLVE9tSXgwYkxFQWFNY1ZsWFZ5aG5kQ3hKT2VMc1FvSHhUTEF5T1Yzb3ZUOUgzdVY1aTZzRTlXOWxpZjEzS0tLcWhFX0UzLVJ4cmU0dU9ic3Z1aUwtMGNrb1RPdlNtU2swcWQtdVJ3WTE3eE1PWllaOGJXRGtabGN0WEhvLWx5UDljMWJ0MzdfdTB2b2tJZG44?oc=5",
-          "cat": "NFL"
-        },
         {
           "title": "Biotech Stocks Open December Strong — Arrowhead’s Obesity Bet, Lilly’s Cancer Test And Vanda’s FDA Deadline Are Up Next",
           "source": "TradingView",
           "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOQTRBZVhqS2JmUTQwcmktOUgxQXNLeGh5Mk5QYldDVUpfUUYzSkd6YmFtRGYweUNiX0RsYUxQSlJsQnlvWG5rM3gtSnF4bVNXWXFjbVdDaVA2dG43ZXpBUHJsQW1ERDRsUFktTHJNVTJlMzJyMDF3dEs4V3dTUmN3OUprN3ItdWtYWkZkTmc0ZWNtVVdtd2pYdXlXMHNsVGhFaDJ0b3BfRkZQQ0t4Zm9VaWl1N2twMUJ2VEdKb2ZwMlpNWGlTYnJHVjdtT01FZVNaWFVHRE4tM05BSi1VM1d4dXI2REJLMG13OW14SHNnQXotQjRBNDRNNzd6bWo5eC1KRGtmTnRVb3o?oc=5",
+          "cat": "Biotech markets"
+        },
+        {
+          "title": "4 Biotech Stocks to Watch Ahead of December FDA Decisions",
+          "source": "InvestorPlace",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPa0ZhSDlhT0lUWW83WVpkaTkxNmtFeEYxSFgzVTR4NDIxTjI0Tkd6NU16Sm9GajFlV2N5eVZrRDVaZlU2c0tWdHlub0tja245OE9TQWRYV2ZBa3Nqb1NQU0JIX1FnNmM1Z24tbjdNaE1Cby1HYVp2N2tVVkI5bm9EbmhWMWhheXNWS3c?oc=5",
+          "cat": "Biotech markets"
+        }
+      ]
+    },
+    {
+      "question": "Will Bitcoin dip to $42,000 December 14-20?",
+      "topic": "Markets",
+      "url": "https://polymarket.com/event/will-bitcoin-dip-to-42k-december-14-20-2026",
+      "yes": 16,
+      "change24h": -37,
+      "vol24h": 41862,
+      "headlines": [
+        {
+          "title": "Biotech Stocks Open December Strong — Arrowhead’s Obesity Bet, Lilly’s Cancer Test And Vanda’s FDA Deadline Are Up Next",
+          "source": "TradingView",
+          "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOQTRBZVhqS2JmUTQwcmktOUgxQXNLeGh5Mk5QYldDVUpfUUYzSkd6YmFtRGYweUNiX0RsYUxQSlJsQnlvWG5rM3gtSnF4bVNXWXFjbVdDaVA2dG43ZXpBUHJsQW1ERDRsUFktTHJNVTJlMzJyMDF3dEs4V3dTUmN3OUprN3ItdWtYWkZkTmc0ZWNtVVdtd2pYdXlXMHNsVGhFaDJ0b3BfRkZQQ0t4Zm9VaWl1N2twMUJ2VEdKb2ZwMlpNWGlTYnJHVjdtT01FZVNaWFVHRE4tM05BSi1VM1d4dXI2REJLMG13OW14SHNnQXotQjRBNDRNNzd6bWo5eC1KRGtmTnRVb3o?oc=5",
+          "cat": "Biotech markets"
+        },
+        {
+          "title": "4 Biotech Stocks to Watch Ahead of December FDA Decisions",
+          "source": "InvestorPlace",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPa0ZhSDlhT0lUWW83WVpkaTkxNmtFeEYxSFgzVTR4NDIxTjI0Tkd6NU16Sm9GajFlV2N5eVZrRDVaZlU2c0tWdHlub0tja245OE9TQWRYV2ZBa3Nqb1NQU0JIX1FnNmM1Z24tbjdNaE1Cby1HYVp2N2tVVkI5bm9EbmhWMWhheXNWS3c?oc=5",
           "cat": "Biotech markets"
         }
       ]
@@ -71,20 +71,20 @@
       "question": "Will Alice Huang be federally charged by December 31, 2026?",
       "topic": "Macro",
       "url": "https://polymarket.com/event/alice-huang-federally-charged-by-december-31-2026",
-      "yes": 18,
-      "change24h": 13,
-      "vol24h": 38107,
+      "yes": 19,
+      "change24h": 14,
+      "vol24h": 39439,
       "headlines": [
-        {
-          "title": "NFL DFS Showdown Picks for 49ers vs. Chargers on Thursday Night Football (December 17th)",
-          "source": "FantasyLabs",
-          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQSUpydUw1ZUR4cUVTZVEtS3JoYng0MWMzRGkyZTY3S1BjYklhOTQwblZSOGY4T3pLVE9tSXgwYkxFQWFNY1ZsWFZ5aG5kQ3hKT2VMc1FvSHhUTEF5T1Yzb3ZUOUgzdVY1aTZzRTlXOWxpZjEzS0tLcWhFX0UzLVJ4cmU0dU9ic3Z1aUwtMGNrb1RPdlNtU2swcWQtdVJ3WTE3eE1PWllaOGJXRGtabGN0WEhvLWx5UDljMWJ0MzdfdTB2b2tJZG44?oc=5",
-          "cat": "NFL"
-        },
         {
           "title": "Biotech Stocks Open December Strong — Arrowhead’s Obesity Bet, Lilly’s Cancer Test And Vanda’s FDA Deadline Are Up Next",
           "source": "TradingView",
           "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOQTRBZVhqS2JmUTQwcmktOUgxQXNLeGh5Mk5QYldDVUpfUUYzSkd6YmFtRGYweUNiX0RsYUxQSlJsQnlvWG5rM3gtSnF4bVNXWXFjbVdDaVA2dG43ZXpBUHJsQW1ERDRsUFktTHJNVTJlMzJyMDF3dEs4V3dTUmN3OUprN3ItdWtYWkZkTmc0ZWNtVVdtd2pYdXlXMHNsVGhFaDJ0b3BfRkZQQ0t4Zm9VaWl1N2twMUJ2VEdKb2ZwMlpNWGlTYnJHVjdtT01FZVNaWFVHRE4tM05BSi1VM1d4dXI2REJLMG13OW14SHNnQXotQjRBNDRNNzd6bWo5eC1KRGtmTnRVb3o?oc=5",
+          "cat": "Biotech markets"
+        },
+        {
+          "title": "4 Biotech Stocks to Watch Ahead of December FDA Decisions",
+          "source": "InvestorPlace",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPa0ZhSDlhT0lUWW83WVpkaTkxNmtFeEYxSFgzVTR4NDIxTjI0Tkd6NU16Sm9GajFlV2N5eVZrRDVaZlU2c0tWdHlub0tja245OE9TQWRYV2ZBa3Nqb1NQU0JIX1FnNmM1Z24tbjdNaE1Cby1HYVp2N2tVVkI5bm9EbmhWMWhheXNWS3c?oc=5",
           "cat": "Biotech markets"
         }
       ]
@@ -93,20 +93,14 @@
       "question": "Will the US federal government take a stake in NVIDIA by March 31, 2027?",
       "topic": "Macro",
       "url": "https://polymarket.com/event/will-the-us-federal-government-take-a-stake-in-nvidia-by-march-31-2027",
-      "yes": 18,
-      "change24h": -12,
-      "vol24h": 12331,
+      "yes": 16,
+      "change24h": -9,
+      "vol24h": 12506,
       "headlines": [
         {
-          "title": "Stock Market Today: Nasdaq, S&P 500 Soar as Nvidia Paces AI Rally; Dow Jumps Nearly 900 Points",
+          "title": "Stock Market Today: Nasdaq Jumps 4%, S&P 500 Rises 3%, Dow Climbs More Than 1,000 Points as Nvidia Paces AI Rally",
           "source": "Investopedia",
           "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPMEN5cXB2SFRVeGtjMTdjeWJSVnUzek80cVN4UkFwWU9CVkNTS1NxNGtmVlQtRDdJLTR6T1dZNVpSUHZWVDBSS2xjNWRrYnd6eS1YVG05LVFGTnFVbDdZUUlMS0NvdE56TnJwMUI4X3JadWZqY3JSelhiWHVBWWJRdlMzWXVnYWlydUs4SmF3a0VKSHdkQTFqV3Nn?oc=5",
-          "cat": "Markets"
-        },
-        {
-          "title": "S&P 500 leaps toward one of its best days of the year as Nvidia and other AI stocks rally again",
-          "source": "Idaho State Journal",
-          "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPdS0wOUNyd3lZNFBBOGl3U0ZJTEw1YzVIT0czX3NvbUxyWmZzelB1WmdMeFE1MlpNdGFrNVp3WVdzaVNRcUVmRTRyb3l1TlpVVlVjblAzQ0lnMEYxNHRWUXp0YWg2QVBNNTk5a3RibWZkQjJ3UEpxR1k4S0tjUjFjeGZLV2loelhQc2tET0ZFcnBGNjN6N28xMzhTZUZzVWF6M2h3RGFXR1llMWxfMm9tQlloVUlmN2hWZ2JGeVdIRklOS0k2ajJIekVXMm1LYzUzb3YwR3RWNlZNaG1GYWhKaFU2VTF3QQ?oc=5",
           "cat": "Markets"
         }
       ]
@@ -116,45 +110,41 @@
       "topic": "Macro",
       "url": "https://polymarket.com/event/will-the-fed-increase-interest-rates-by-25-bps-after-the-january-2027-meeting-20260729233815506",
       "yes": 83,
-      "change24h": 5,
-      "vol24h": 686557,
+      "change24h": 4,
+      "vol24h": 671773,
       "headlines": [
         {
-          "title": "Fed 'loosened tremendously' the same week it raised rates, and inflation is 'baked in the cake' – Steve Hanke",
-          "source": "Kitco",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQQm5fTnZ5bFZoY3FBQ2JqSkVWcUZQdGhsQVdjbG1XYVVMa0luOVNaUVRabE8wcmxkN19zRXN4RFdndlVZcjljbFNQVlRMMnpweVEzMWtBeVRQZ1JDMzliSHFkekcxQllwcHJSSlBuYXlvbUkwZTNQU3lPOXFEUmtOQTBDODd4MGdNWUxKUl8yYkN0OW42ZVdycl9kY0p2c19KZE8yRno4X21QSzNUMG5zeVBuUEk3VTJW?oc=5",
+          "title": "USWNT Ready to ‘Set the Tone’ for World Cup Year in January Camp",
+          "source": "US Soccer",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNbEcybDRpU0x2Tm5DZ2xrb3BPTFdUU0VQaGJVR0h0d3JkcjZFa0FJNzlXd0xVVWZDS2NuTHJjTVE5ZzJ2ckpoUkZGcGx2TWE0MFZYYTd0VktReVJlaWJHUUZqdlQwaFFPdUM4MTdOemhZc1d1MUFMQWlpYzBXRklzNDU2VVFkeUVhbmNFT2RYVE5Oc3hLZnFlTExKNlRuQVNWUy05N0tBcWY?oc=5",
+          "cat": "World Cup"
+        },
+        {
+          "title": "Trump is 'disappointed' in Fed Chairman Warsh 'so far'",
+          "source": "Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOd1FrQ3RvYi01LXFyTlloRHRfTXNvUHI1cHU1YmdhYTRwS2k1YnFhMkVsaGpUSTVZd2ZfVzRfdW1EaVpjQU9XZ1ZUT0R0MGI2ajVBRXRpUjB3aUU0N0Jtc1Y2ck9fYTVNbnl0WWlMY2hSeWowZWRVcWZMWjdlRjMzQ2c5R0RzY2ExcS1MR2lXeFN4QkhBV3E3blJkc2x1Y0REUU5OSGF0Q3R5dUF6TEhaazFxbnQ?oc=5",
           "cat": "Macro"
         }
       ]
     },
     {
-      "question": "Will Denver Nuggets win the 2027 NBA Finals?",
+      "question": "Will Toronto Raptors win the 2027 NBA Finals?",
       "topic": "NBA",
-      "url": "https://polymarket.com/event/will-denver-nuggets-win-the-2027-nba-finals",
-      "yes": 2,
+      "url": "https://polymarket.com/event/will-toronto-raptors-win-the-2027-nba-finals",
+      "yes": 3,
       "change24h": 0,
-      "vol24h": 44227,
+      "vol24h": 33333,
       "headlines": [
         {
-          "title": "NBA fines Nikola Jokić, Ja Morant $25,000 after ejections in Nuggets' win over Trail Blazers",
-          "source": "Yahoo Sports",
-          "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNOC1HSnp4SVJfR1phdmNTdkRDQkR6S2NNSm9aMW1YenFlN3E5TGtwTTZrMk43UmhycWVVY1E2UGRsRl9FcUpwU21ETlhiVjJoRnplZmtPZW9IWXN0bzN4UHVRTjFNN0Z2alRMa0hneDZNS2t5TlZJclZhdE5rNHZialozaUhXdDJBRUNmeVBfT0dlQVZuZmdqUjEyQzlfM2FfWlFvaUp5UDRrT1VzbHJTRmJNNEdOdlhadE1BT2ZEd2hFMG9yYzhBaHJTbkRBVW1ZM0Fhb1RicWxldExDVW5TbDZ6SEhfSTVhZHc?oc=5",
+          "title": "Raptors' Kawhi Leonard has knee surgery, not expected back until after All-Star break",
+          "source": "Newsday",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFB6WTNCeHJEVjlBSm04a01ia0VYdHk2aGxheTRsUHBtNmRtYXQzdE1OeHBUY2lRRDZlZVFuOFBaNGQydXlLNkdGM0lld2NXYi1NUXpuRENvNVBKeFJoaVhXbTBPSnBoSWl0Nm5NbUNzRFhkMEJmbW9ZSFB3?oc=5",
           "cat": "NBA"
-        }
-      ]
-    },
-    {
-      "question": "Will Utah Jazz win the 2027 NBA Finals?",
-      "topic": "NBA",
-      "url": "https://polymarket.com/event/will-utah-jazz-win-the-2027-nba-finals",
-      "yes": 0,
-      "change24h": 0,
-      "vol24h": 26488,
-      "headlines": [
+        },
         {
-          "title": "\"I said, 'Utah Jazz,' and she started crying\" – Dwight Howard on how he pranked his mother before joining the Hawks",
+          "title": "Spurs' Dylan Harper disappointed by turnovers in Toronto",
           "source": "Yahoo Sports",
-          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPMHZIYTNxWWFFMGxvMlotZzdKbHhZRzhKYl9EcXVQeXJUb2VKNEZ2ZWtDcjYzNnZRQmpvVVhmSW9LbWItcTBSa05lQUtZYVR6M0VodlVRN00yZDhoeUdjTFJNTnlaWk5TZVprNU12S1NXOXJWaXBoWVRwNUJZenF2cVIyQ0t0QQ?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPamI1NldIQ3JXUnJwWTNCSi1rbDV6cFNod3ZKUVVnalktaWNUYWZCOXZPdU5yaThlMTZ2T0d0MjZGejRJaWExbi1BUkNraHVWMVJvMlFqT3FzWDQ0TkFBaDh0MDFNVUQxa0RKN0ZKLU1IZHB1MXdGaHJvVzJqMGdRaUVBMEZlNEEwZEV3OXhoOUFhdk5LN1JMRDZB?oc=5",
           "cat": "NBA"
         }
       ]
@@ -176,40 +166,53 @@
       ]
     },
     {
-      "question": "Will the Cincinnati Bengals win the 2027 NFL league championship?",
+      "question": "Will the Washington Commanders win the 2027 NFL league championship?",
       "topic": "NFL",
-      "url": "https://polymarket.com/event/will-the-cincinnati-bengals-win-the-2027-nfl-league-championship",
-      "yes": 5,
+      "url": "https://polymarket.com/event/will-the-washington-commanders-win-the-2027-nfl-league-championship",
+      "yes": 0,
       "change24h": 0,
-      "vol24h": 9260,
+      "vol24h": 18106,
       "headlines": [
         {
-          "title": "Pro Football Hall of Famer Has High Praise for Bengals QB Joe Burrow",
-          "source": "Sports Illustrated",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPNV9GOGtQb3l6ZXZQMi1nQTdpOHRXU0k1WnJpRVRQVHFmU2t4V2VualB4MVNoUTczRXZzNkNGSVRfUHZVR3ZncUZzaFNMN0stV29sRlVfLVBiQW45QmN5ZkZDNk1HU1Y2VDhNODFOSEllZG05cnRqaVhYUGctMlZMQm9CMFhza1hSV05CZExKc2RCeVBHbFRMaE1INUNfTWpBaU1TdXJJcEhiY01ZbFh1WG1jWWRDWm1U?oc=5",
+          "title": "Washington Commanders thrilled with rookie LB Sonny Styles after 13 NFL games",
+          "source": "ESPN",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOa2psYm5MRzdNM2F4a0xBZlZyOUtUZ3dPWFF2S0FBT0VMMkx2ZUZvY1luOGRlT3Rmc1RfSUlKTjYwZ3hBRi1HaXBUYmRJcS0xU2xCVHNxd2U1dWRWR0RrUVZvVTRjMnhHMFA3aUxKbDdkbE9scWxIYlNLVEZFSmpSNkRyS0ZOY2hLQ1A1QU1lVmh1UnUtZWUtX3BXWF9RY2M?oc=5",
           "cat": "NFL"
+        }
+      ]
+    },
+    {
+      "question": "Will the Seattle Seahawks win the 2027 NFL league championship?",
+      "topic": "NFL",
+      "url": "https://polymarket.com/event/will-the-seattle-seahawks-win-the-2027-nfl-league-championship",
+      "yes": 6,
+      "change24h": 0,
+      "vol24h": 13553,
+      "headlines": [
+        {
+          "title": "Riq Woolen’s first season with Eagles should feel familiar to Seahawks fans",
+          "source": "The Seattle Times",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQcjFJRXZ3ZEY4ZmJMY0t6RFd1X0VCR2dkSmxDd2VjZzQxYU9CcTczRkpWNGJGYTJ4S2JxV2JHYktQUmI0dG41UjA1ZlA3TlRDZTBSSExoanJMSTNFUzVkYlVmdmxVVk1RazMzVWM3ZWlESEs1eDBaT3FzSGx2MU9pSlhjbWdfeWViRDJQWm5DNWlsbDEtWVBia2JvZHM0QzlGdVpqWFNlT3VrWTI4MjdEQ0FzRWhnQQ?oc=5",
+          "cat": "NFL"
+        }
+      ]
+    },
+    {
+      "question": "Will Dallas Mavericks win the 2027 NBA Finals?",
+      "topic": "NBA",
+      "url": "https://polymarket.com/event/will-dallas-mavericks-win-the-2027-nba-finals",
+      "yes": 1,
+      "change24h": 0,
+      "vol24h": 11937,
+      "headlines": [
+        {
+          "title": "Novig promo code NYPOST: Deposit $10, get $50 in trade credits for Mavericks vs. 76ers",
+          "source": "New York Post",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQcXBWUlA2LTZkb3VUQ1UtQVRtLVN3Y2NrT2NNTmNjMUpZbWRzSEkxZTVPbHJhVVB5WlJGT19MM25taG94Tmx2blY4Rno4Y2dqYlROcmxvUGpFSFAweXh4VGp3bzJOY2duTWdPQXB2LXZ2QkJKTFpVenBLTnFibkJYNVk3cEZxMWVkaHhScVZWa0d0NGYzOC1PZFNBSGI4aXhkczhwMHhTTGxtMXBKVXNfVmlmR1pDSHQtb2c0Tw?oc=5",
+          "cat": "NBA"
         }
       ]
     }
   ],
-  "moversOnly": [
-    {
-      "question": "Will Luigi Mangione be sentenced to 70 or more years in federal prison?",
-      "topic": "Macro",
-      "url": "https://polymarket.com/event/will-luigi-mangione-be-sentenced-to-70-or-more-years-in-federal-prison",
-      "yes": 2,
-      "change24h": -4,
-      "vol24h": 9199,
-      "headlines": []
-    },
-    {
-      "question": "Will the Bank of Canada make no change to the target for the overnight rate at the March interest rate announcement?",
-      "topic": "Macro",
-      "url": "https://polymarket.com/event/will-the-bank-of-canada-make-no-change-to-the-target-for-the-overnight-rate-at-the-march-2027-interest-rate-announcement",
-      "yes": 74,
-      "change24h": 4,
-      "vol24h": 7965,
-      "headlines": []
-    }
-  ]
+  "moversOnly": []
 }
