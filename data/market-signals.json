@@ -1,13 +1,13 @@
 {
-  "updated": "2026-12-16T20:30:08.890Z",
+  "updated": "2026-12-17T03:43:52.350Z",
   "withNews": [
     {
-      "question": "Will Bitcoin reach $46,000 December 14-20?",
+      "question": "Will Bitcoin dip to $42,000 December 14-20?",
       "topic": "Markets",
-      "url": "https://polymarket.com/event/will-bitcoin-reach-46k-december-14-20-2026",
-      "yes": 51,
-      "change24h": -37,
-      "vol24h": 11585,
+      "url": "https://polymarket.com/event/will-bitcoin-dip-to-42k-december-14-20-2026",
+      "yes": 31,
+      "change24h": -13,
+      "vol24h": 22492,
       "headlines": [
         {
           "title": "Biotech Stocks Open December Strong — Arrowhead’s Obesity Bet, Lilly’s Cancer Test And Vanda’s FDA Deadline Are Up Next",
@@ -24,12 +24,12 @@
       ]
     },
     {
-      "question": "Will the price of Ethereum be above $1,400 on December 18?",
+      "question": "Will Bitcoin dip to $40,000 December 14-20?",
       "topic": "Markets",
-      "url": "https://polymarket.com/event/ethereum-above-1400-on-december-18-2026",
-      "yes": 24,
-      "change24h": -32,
-      "vol24h": 14727,
+      "url": "https://polymarket.com/event/will-bitcoin-dip-to-40k-december-14-20-2026",
+      "yes": 14,
+      "change24h": -10,
+      "vol24h": 54927,
       "headlines": [
         {
           "title": "Biotech Stocks Open December Strong — Arrowhead’s Obesity Bet, Lilly’s Cancer Test And Vanda’s FDA Deadline Are Up Next",
@@ -46,24 +46,46 @@
       ]
     },
     {
-      "question": "Will Ethereum dip to $1,300 December 14-20?",
+      "question": "Will the price of Bitcoin be above $44,000 on December 18?",
       "topic": "Markets",
-      "url": "https://polymarket.com/event/will-ethereum-dip-to-1300-december-14-20-2026",
+      "url": "https://polymarket.com/event/bitcoin-above-44k-on-december-18-2026",
+      "yes": 73,
+      "change24h": 9,
+      "vol24h": 25247,
+      "headlines": [
+        {
+          "title": "Biotech Stocks Open December Strong — Arrowhead’s Obesity Bet, Lilly’s Cancer Test And Vanda’s FDA Deadline Are Up Next",
+          "source": "TradingView",
+          "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOQTRBZVhqS2JmUTQwcmktOUgxQXNLeGh5Mk5QYldDVUpfUUYzSkd6YmFtRGYweUNiX0RsYUxQSlJsQnlvWG5rM3gtSnF4bVNXWXFjbVdDaVA2dG43ZXpBUHJsQW1ERDRsUFktTHJNVTJlMzJyMDF3dEs4V3dTUmN3OUprN3ItdWtYWkZkTmc0ZWNtVVdtd2pYdXlXMHNsVGhFaDJ0b3BfRkZQQ0t4Zm9VaWl1N2twMUJ2VEdKb2ZwMlpNWGlTYnJHVjdtT01FZVNaWFVHRE4tM05BSi1VM1d4dXI2REJLMG13OW14SHNnQXotQjRBNDRNNzd6bWo5eC1KRGtmTnRVb3o?oc=5",
+          "cat": "Biotech markets"
+        },
+        {
+          "title": "4 Biotech Stocks to Watch Ahead of December FDA Decisions",
+          "source": "InvestorPlace",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPa0ZhSDlhT0lUWW83WVpkaTkxNmtFeEYxSFgzVTR4NDIxTjI0Tkd6NU16Sm9GajFlV2N5eVZrRDVaZlU2c0tWdHlub0tja245OE9TQWRYV2ZBa3Nqb1NQU0JIX1FnNmM1Z24tbjdNaE1Cby1HYVp2N2tVVkI5bm9EbmhWMWhheXNWS3c?oc=5",
+          "cat": "Biotech markets"
+        }
+      ]
+    },
+    {
+      "question": "Will no Fed rate cuts happen in 2027?",
+      "topic": "Macro",
+      "url": "https://polymarket.com/event/will-no-fed-rate-cuts-happen-in-2027",
       "yes": 61,
-      "change24h": 28,
-      "vol24h": 13347,
+      "change24h": -5,
+      "vol24h": 24676,
       "headlines": [
         {
-          "title": "Biotech Stocks Open December Strong — Arrowhead’s Obesity Bet, Lilly’s Cancer Test And Vanda’s FDA Deadline Are Up Next",
-          "source": "TradingView",
-          "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOQTRBZVhqS2JmUTQwcmktOUgxQXNLeGh5Mk5QYldDVUpfUUYzSkd6YmFtRGYweUNiX0RsYUxQSlJsQnlvWG5rM3gtSnF4bVNXWXFjbVdDaVA2dG43ZXpBUHJsQW1ERDRsUFktTHJNVTJlMzJyMDF3dEs4V3dTUmN3OUprN3ItdWtYWkZkTmc0ZWNtVVdtd2pYdXlXMHNsVGhFaDJ0b3BfRkZQQ0t4Zm9VaWl1N2twMUJ2VEdKb2ZwMlpNWGlTYnJHVjdtT01FZVNaWFVHRE4tM05BSi1VM1d4dXI2REJLMG13OW14SHNnQXotQjRBNDRNNzd6bWo5eC1KRGtmTnRVb3o?oc=5",
-          "cat": "Biotech markets"
+          "title": "Bessent Says Fed Looking Backwards, Signals It’s Hitting Stocks",
+          "source": "Bloomberg.com",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQV1hLWWVfVk5lV3dwczBHdmIwd2t5aGtWTUxWLWNJX1lkVUFwNG1wNmtkRzcxQk05OU9UN056eFprTzVJbkZLTXNXTzdFd3p2dXVTZ0tIN2dDMmZYSXlPdDdZUk1lY2J3LV9FTjRDbUh3OGRaWEJlWWdqX0JhcE5FNmJnemdwcXVzUGNfXy0tc2lYQXh4T1R3R2w2d2Y4eV9YSHhrcTljN1JZUTZGMV9SVVJRYw?oc=5",
+          "cat": "Macro"
         },
         {
-          "title": "4 Biotech Stocks to Watch Ahead of December FDA Decisions",
-          "source": "InvestorPlace",
-          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPa0ZhSDlhT0lUWW83WVpkaTkxNmtFeEYxSFgzVTR4NDIxTjI0Tkd6NU16Sm9GajFlV2N5eVZrRDVaZlU2c0tWdHlub0tja245OE9TQWRYV2ZBa3Nqb1NQU0JIX1FnNmM1Z24tbjdNaE1Cby1HYVp2N2tVVkI5bm9EbmhWMWhheXNWS3c?oc=5",
-          "cat": "Biotech markets"
+          "title": "Fed rate hikes may not lower inflation quickly, could harm economy: MarketWatch",
+          "source": "Crypto Briefing",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQNEwwZHNiNG1ubFpTa0V1WlU1SFdoY3ozN1hJbUhGTkRBRUhMRWh5UW5wU2l2Ni1wLUVORDlIb21LeTNwbDNyWkNuYzViZnVSaUs0SzNBWGdKcjdMSHR0NGZhRDlQcWlDeTludG5XWEVEYU14UlZENWl4VnJqanFsSVR4empoWDMxUUU2TGxxWGcwOEVOWmNHNWVXZTBRRFBuY1JRUDVRTHg?oc=5",
+          "cat": "Macro"
         }
       ]
     },
@@ -72,19 +94,19 @@
       "topic": "Macro",
       "url": "https://polymarket.com/event/will-there-be-no-change-in-fed-interest-rates-after-the-january-2027-meeting-20260729233815505",
       "yes": 21,
-      "change24h": 2,
-      "vol24h": 272527,
+      "change24h": 1,
+      "vol24h": 261391,
       "headlines": [
+        {
+          "title": "Bessent Says Fed Looking Backwards, Signals It’s Hitting Stocks",
+          "source": "Bloomberg.com",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQV1hLWWVfVk5lV3dwczBHdmIwd2t5aGtWTUxWLWNJX1lkVUFwNG1wNmtkRzcxQk05OU9UN056eFprTzVJbkZLTXNXTzdFd3p2dXVTZ0tIN2dDMmZYSXlPdDdZUk1lY2J3LV9FTjRDbUh3OGRaWEJlWWdqX0JhcE5FNmJnemdwcXVzUGNfXy0tc2lYQXh4T1R3R2w2d2Y4eV9YSHhrcTljN1JZUTZGMV9SVVJRYw?oc=5",
+          "cat": "Macro"
+        },
         {
           "title": "Fed rate hikes may not lower inflation quickly, could harm economy: MarketWatch",
           "source": "Crypto Briefing",
           "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQNEwwZHNiNG1ubFpTa0V1WlU1SFdoY3ozN1hJbUhGTkRBRUhMRWh5UW5wU2l2Ni1wLUVORDlIb21LeTNwbDNyWkNuYzViZnVSaUs0SzNBWGdKcjdMSHR0NGZhRDlQcWlDeTludG5XWEVEYU14UlZENWl4VnJqanFsSVR4empoWDMxUUU2TGxxWGcwOEVOWmNHNWVXZTBRRFBuY1JRUDVRTHg?oc=5",
-          "cat": "Macro"
-        },
-        {
-          "title": "Fed rate hikes may not quickly bring down inflation — and could damage the economy instead",
-          "source": "MarketWatch",
-          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOMFhPOUQ5YkNYbEtvaEs1emhpM1BhdmFyNGhocHpJZ2VlaTBqc0RBR2duVWh0NURYR0ZhdldLYndERW5yM0s1MGFSaEFMLUJwbXI2YWFqY2JUMkF0a2JvbVVQaXFMNVFmNWxTSGl2aHB1d3gxTC02ckl0RU9qalhqMTBHd0VaakJncVVhbU90TjRDN0ozUmlzX08wYWwzUUZ0Y3JFV2hrczgzQV9qeDdXcWMwN3huR2dGcDdHcjlERGdNRFNucWw0YWExYw?oc=5",
           "cat": "Macro"
         }
       ]
@@ -94,41 +116,35 @@
       "topic": "Macro",
       "url": "https://polymarket.com/event/will-the-fed-increase-interest-rates-by-25-bps-after-the-january-2027-meeting-20260729233815506",
       "yes": 79,
-      "change24h": -1,
-      "vol24h": 267661,
+      "change24h": 1,
+      "vol24h": 219624,
       "headlines": [
+        {
+          "title": "Bessent Says Fed Looking Backwards, Signals It’s Hitting Stocks",
+          "source": "Bloomberg.com",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQV1hLWWVfVk5lV3dwczBHdmIwd2t5aGtWTUxWLWNJX1lkVUFwNG1wNmtkRzcxQk05OU9UN056eFprTzVJbkZLTXNXTzdFd3p2dXVTZ0tIN2dDMmZYSXlPdDdZUk1lY2J3LV9FTjRDbUh3OGRaWEJlWWdqX0JhcE5FNmJnemdwcXVzUGNfXy0tc2lYQXh4T1R3R2w2d2Y4eV9YSHhrcTljN1JZUTZGMV9SVVJRYw?oc=5",
+          "cat": "Macro"
+        },
         {
           "title": "Fed rate hikes may not lower inflation quickly, could harm economy: MarketWatch",
           "source": "Crypto Briefing",
           "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQNEwwZHNiNG1ubFpTa0V1WlU1SFdoY3ozN1hJbUhGTkRBRUhMRWh5UW5wU2l2Ni1wLUVORDlIb21LeTNwbDNyWkNuYzViZnVSaUs0SzNBWGdKcjdMSHR0NGZhRDlQcWlDeTludG5XWEVEYU14UlZENWl4VnJqanFsSVR4empoWDMxUUU2TGxxWGcwOEVOWmNHNWVXZTBRRFBuY1JRUDVRTHg?oc=5",
-          "cat": "Macro"
-        },
-        {
-          "title": "Fed rate hikes may not quickly bring down inflation — and could damage the economy instead",
-          "source": "MarketWatch",
-          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOMFhPOUQ5YkNYbEtvaEs1emhpM1BhdmFyNGhocHpJZ2VlaTBqc0RBR2duVWh0NURYR0ZhdldLYndERW5yM0s1MGFSaEFMLUJwbXI2YWFqY2JUMkF0a2JvbVVQaXFMNVFmNWxTSGl2aHB1d3gxTC02ckl0RU9qalhqMTBHd0VaakJncVVhbU90TjRDN0ozUmlzX08wYWwzUUZ0Y3JFV2hrczgzQV9qeDdXcWMwN3huR2dGcDdHcjlERGdNRFNucWw0YWExYw?oc=5",
           "cat": "Macro"
         }
       ]
     },
     {
-      "question": "Will no Fed rate cuts happen in 2027?",
-      "topic": "Macro",
-      "url": "https://polymarket.com/event/will-no-fed-rate-cuts-happen-in-2027",
-      "yes": 63,
-      "change24h": 1,
-      "vol24h": 28814,
+      "question": "Will the Cleveland Browns win the 2027 NFL league championship?",
+      "topic": "NFL",
+      "url": "https://polymarket.com/event/will-the-cleveland-browns-win-the-2027-nfl-league-championship",
+      "yes": 1,
+      "change24h": 0,
+      "vol24h": 21929,
       "headlines": [
         {
-          "title": "Fed rate hikes may not lower inflation quickly, could harm economy: MarketWatch",
-          "source": "Crypto Briefing",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQNEwwZHNiNG1ubFpTa0V1WlU1SFdoY3ozN1hJbUhGTkRBRUhMRWh5UW5wU2l2Ni1wLUVORDlIb21LeTNwbDNyWkNuYzViZnVSaUs0SzNBWGdKcjdMSHR0NGZhRDlQcWlDeTludG5XWEVEYU14UlZENWl4VnJqanFsSVR4empoWDMxUUU2TGxxWGcwOEVOWmNHNWVXZTBRRFBuY1JRUDVRTHg?oc=5",
-          "cat": "Macro"
-        },
-        {
-          "title": "Fed rate hikes may not quickly bring down inflation — and could damage the economy instead",
-          "source": "MarketWatch",
-          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOMFhPOUQ5YkNYbEtvaEs1emhpM1BhdmFyNGhocHpJZ2VlaTBqc0RBR2duVWh0NURYR0ZhdldLYndERW5yM0s1MGFSaEFMLUJwbXI2YWFqY2JUMkF0a2JvbVVQaXFMNVFmNWxTSGl2aHB1d3gxTC02ckl0RU9qalhqMTBHd0VaakJncVVhbU90TjRDN0ozUmlzX08wYWwzUUZ0Y3JFV2hrczgzQV9qeDdXcWMwN3huR2dGcDdHcjlERGdNRFNucWw0YWExYw?oc=5",
+          "title": "Cleveland fed's hammack signals more rate hikes as inflation remains stubborn",
+          "source": "News 5 Cleveland WEWS",
+          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQWUZmTTFWUG1hN2NaMUdLcHhubXFfdjBhQWU2MVpBNHVBTldyMUFCNWF1bFVWN1N3eVB1eUVpX2oydWF5SnJTV3FJdDMzNWU3dWI5b1QtYm1DVXV4NzV0QnB2d1I4M2hBSm01Mnp4MTkwRS0tNmdjLUhVa2J2b2xod3dodDBIQm5vZmMwcVpfblVLSnFKZ2FkTXRjRTNPTWpnU1VrVW5BeVlWUWtzSUpfbXVqVkJYWmszUUpXRG1pUjh5TmtrMXhRV3l3VkdmcVE4WUdaZDBR?oc=5",
           "cat": "Macro"
         }
       ]
@@ -142,39 +158,35 @@
       "vol24h": 21444,
       "headlines": [
         {
-          "title": "Bucks' Ryan Rollins and Mavericks' P.J. Washington fined $25,000 for altercation",
-          "source": "NBA.com",
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBHR3NjNDRNbzNmaWNMQkU0WGozTDdCaE5NV1NIQW9ZVXctS3pDcHdaMGtBQVVwUjNNRUwzRGtqTTlySC1XUlV2blFjME16bmZPVlNndlg0MTJTcTRyRkJhTkJQY3BvRGFiMXNoSUpsZkZia1BaLTVCVw?oc=5",
+          "title": "Turnovers spoil Nets’ 18-point comeback in 124-118 loss to Mavericks",
+          "source": "New York Daily News",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPd2ZyX2gzNHdJdEpoRmd3ZWRvZWdyVlJyU2UyZVhPTFU4Q01QT21MUURISHRLNHJOazBYR3JKNHRpaUczNHpPLXY1OVlNMGItN2l4TzVMcG1UV2wxVEVncmppelNJbVJPUUQ3aU1WNzhfLTBjbl9KN1NqRnFLU2gtY0NvU2FKUQ?oc=5",
+          "cat": "NBA"
+        },
+        {
+          "title": "Flagg has 35 points and 13 rebounds as the Mavericks beat the Nets 124-118",
+          "source": "Newsday",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBpSEhuZzJGQjEwXzdRcjNqczFQM3lMeWVRTW9nNlg0Z0tjWDRzem1yQ0FoUVotTGpaWEtBMFo5UGs2MTBxbi1XUU1NUDAtanlWbHRtaWNKanNPdUNMNjNaMU9sRGVtS2RTSi1sYThxbm5nLXlnVjBjZg?oc=5",
           "cat": "NBA"
         }
       ]
     },
     {
-      "question": "Will the Washington Commanders win the 2027 NFL league championship?",
-      "topic": "NFL",
-      "url": "https://polymarket.com/event/will-the-washington-commanders-win-the-2027-nfl-league-championship",
-      "yes": 0,
+      "question": "Will Boston Celtics win the 2027 NBA Finals?",
+      "topic": "NBA",
+      "url": "https://polymarket.com/event/will-boston-celtics-win-the-2027-nba-finals",
+      "yes": 10,
       "change24h": 0,
-      "vol24h": 11465,
+      "vol24h": 11331,
       "headlines": [
         {
-          "title": "Bucks' Ryan Rollins and Mavericks' P.J. Washington fined $25,000 for altercation",
-          "source": "NBA.com",
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBHR3NjNDRNbzNmaWNMQkU0WGozTDdCaE5NV1NIQW9ZVXctS3pDcHdaMGtBQVVwUjNNRUwzRGtqTTlySC1XUlV2blFjME16bmZPVlNndlg0MTJTcTRyRkJhTkJQY3BvRGFiMXNoSUpsZkZia1BaLTVCVw?oc=5",
+          "title": "Jayson Tatum pours in 36, lifts Celtics to 14th straight win over Wizards",
+          "source": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQYTg1ckxjT0xMYjlHSmpUNm9BTlZmSDlmeFVSM2RTZ2RtclQzT1BzYkZlZWZXYVRVLUYxYjNjR3Q5LXZ5U3VROGpKX2ZQNS1GbzFQWk5mYU9Dc2xtb05oSnE5MmlsMzNNXzFCTlBlUnVqVGhtVkNnZ3ItQkxfS1BJOVhKWXZhajZma1p1SllYNjVmdWhaMzQyM25UWGtROHA5Y25tbGdzbEMxcThCSnExZkI4YlRBX09aUmQyOGcwNzJ0MWc?oc=5",
           "cat": "NBA"
         }
       ]
     }
   ],
-  "moversOnly": [
-    {
-      "question": "Bitcoin quantum-resistant upgrade activated by March 31, 2027?",
-      "topic": "Markets",
-      "url": "https://polymarket.com/event/bitcoin-quantum-resistant-upgrade-activated-by-march-31-2027",
-      "yes": 7,
-      "change24h": -5,
-      "vol24h": 12979,
-      "headlines": []
-    }
-  ]
+  "moversOnly": []
 }
