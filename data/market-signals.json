@@ -1,13 +1,13 @@
 {
-  "updated": "2026-12-17T03:43:52.350Z",
+  "updated": "2026-12-17T11:59:41.138Z",
   "withNews": [
     {
       "question": "Will Bitcoin dip to $42,000 December 14-20?",
       "topic": "Markets",
       "url": "https://polymarket.com/event/will-bitcoin-dip-to-42k-december-14-20-2026",
-      "yes": 31,
-      "change24h": -13,
-      "vol24h": 22492,
+      "yes": 22,
+      "change24h": -37,
+      "vol24h": 42135,
       "headlines": [
         {
           "title": "Biotech Stocks Open December Strong — Arrowhead’s Obesity Bet, Lilly’s Cancer Test And Vanda’s FDA Deadline Are Up Next",
@@ -24,12 +24,12 @@
       ]
     },
     {
-      "question": "Will Bitcoin dip to $40,000 December 14-20?",
+      "question": "Will Bitcoin reach $46,000 December 14-20?",
       "topic": "Markets",
-      "url": "https://polymarket.com/event/will-bitcoin-dip-to-40k-december-14-20-2026",
-      "yes": 14,
-      "change24h": -10,
-      "vol24h": 54927,
+      "url": "https://polymarket.com/event/will-bitcoin-reach-46k-december-14-20-2026",
+      "yes": 92,
+      "change24h": 34,
+      "vol24h": 14559,
       "headlines": [
         {
           "title": "Biotech Stocks Open December Strong — Arrowhead’s Obesity Bet, Lilly’s Cancer Test And Vanda’s FDA Deadline Are Up Next",
@@ -46,12 +46,12 @@
       ]
     },
     {
-      "question": "Will the price of Bitcoin be above $44,000 on December 18?",
+      "question": "Will Ethereum dip to $1,300 December 14-20?",
       "topic": "Markets",
-      "url": "https://polymarket.com/event/bitcoin-above-44k-on-december-18-2026",
-      "yes": 73,
-      "change24h": 9,
-      "vol24h": 25247,
+      "url": "https://polymarket.com/event/will-ethereum-dip-to-1300-december-14-20-2026",
+      "yes": 16,
+      "change24h": -32,
+      "vol24h": 17356,
       "headlines": [
         {
           "title": "Biotech Stocks Open December Strong — Arrowhead’s Obesity Bet, Lilly’s Cancer Test And Vanda’s FDA Deadline Are Up Next",
@@ -68,23 +68,23 @@
       ]
     },
     {
-      "question": "Will no Fed rate cuts happen in 2027?",
+      "question": "Will the Fed hike-hike-hike in the next three decisions (Dec-Jan-Mar)?",
       "topic": "Macro",
-      "url": "https://polymarket.com/event/will-no-fed-rate-cuts-happen-in-2027",
-      "yes": 61,
-      "change24h": -5,
-      "vol24h": 24676,
+      "url": "https://polymarket.com/event/will-the-fed-hikehikehike-in-the-next-three-decisions-decjanmar-2027",
+      "yes": 39,
+      "change24h": 3,
+      "vol24h": 9307,
       "headlines": [
         {
-          "title": "Bessent Says Fed Looking Backwards, Signals It’s Hitting Stocks",
-          "source": "Bloomberg.com",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQV1hLWWVfVk5lV3dwczBHdmIwd2t5aGtWTUxWLWNJX1lkVUFwNG1wNmtkRzcxQk05OU9UN056eFprTzVJbkZLTXNXTzdFd3p2dXVTZ0tIN2dDMmZYSXlPdDdZUk1lY2J3LV9FTjRDbUh3OGRaWEJlWWdqX0JhcE5FNmJnemdwcXVzUGNfXy0tc2lYQXh4T1R3R2w2d2Y4eV9YSHhrcTljN1JZUTZGMV9SVVJRYw?oc=5",
-          "cat": "Macro"
+          "title": "Game Recap: Lakers 121, Timberwolves 118 (Dec. 16)",
+          "source": "NBA.com",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPTW5yY1hNUFhLcUZ6Wm5pcVNOLXRXeWxZMXFOZ2VScGd1bVBvVFRaYVRSbWxCb3I2ZUE2bmpzYzJRb3NheG96VVEwVXBuTGM1bVhQRFJDMDA1U0JOTDJqNzFya2h6c3hOMkVabHc4NmprZmhDZi1SZWZmczhvekdYd1E5QQ?oc=5",
+          "cat": "NBA"
         },
         {
-          "title": "Fed rate hikes may not lower inflation quickly, could harm economy: MarketWatch",
-          "source": "Crypto Briefing",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQNEwwZHNiNG1ubFpTa0V1WlU1SFdoY3ozN1hJbUhGTkRBRUhMRWh5UW5wU2l2Ni1wLUVORDlIb21LeTNwbDNyWkNuYzViZnVSaUs0SzNBWGdKcjdMSHR0NGZhRDlQcWlDeTludG5XWEVEYU14UlZENWl4VnJqanFsSVR4empoWDMxUUU2TGxxWGcwOEVOWmNHNWVXZTBRRFBuY1JRUDVRTHg?oc=5",
+          "title": "Michelle Bowman awaits data before deciding on Fed rate policy",
+          "source": "IDNFinancials",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxORVAyNDRHSzdIQWllS1plV2dyRmdyU2xLRVNUdVZ1ZzBHTXhQYkhrV1U3RzUxcGpLSjM3MWJmQlFfSEVSQ0xDWHkxdzJmNHhpcl9wSVZPUVVScUVDUkdSbThTWVVOQUg0MHd5dmJBSlNyZUQ5Vm5KdTRhOVpCekMwVUM5OWRRS1QtTG1ULVZNaXVKUzVUakE5ajZfTEVJYklGMU5zUDdn?oc=5",
           "cat": "Macro"
         }
       ]
@@ -93,20 +93,20 @@
       "question": "Will there be no change in Fed interest rates after the January 2027 meeting?",
       "topic": "Macro",
       "url": "https://polymarket.com/event/will-there-be-no-change-in-fed-interest-rates-after-the-january-2027-meeting-20260729233815505",
-      "yes": 21,
-      "change24h": 1,
-      "vol24h": 261391,
+      "yes": 20,
+      "change24h": -2,
+      "vol24h": 284354,
       "headlines": [
         {
-          "title": "Bessent Says Fed Looking Backwards, Signals It’s Hitting Stocks",
-          "source": "Bloomberg.com",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQV1hLWWVfVk5lV3dwczBHdmIwd2t5aGtWTUxWLWNJX1lkVUFwNG1wNmtkRzcxQk05OU9UN056eFprTzVJbkZLTXNXTzdFd3p2dXVTZ0tIN2dDMmZYSXlPdDdZUk1lY2J3LV9FTjRDbUh3OGRaWEJlWWdqX0JhcE5FNmJnemdwcXVzUGNfXy0tc2lYQXh4T1R3R2w2d2Y4eV9YSHhrcTljN1JZUTZGMV9SVVJRYw?oc=5",
+          "title": "Michelle Bowman awaits data before deciding on Fed rate policy",
+          "source": "IDNFinancials",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxORVAyNDRHSzdIQWllS1plV2dyRmdyU2xLRVNUdVZ1ZzBHTXhQYkhrV1U3RzUxcGpLSjM3MWJmQlFfSEVSQ0xDWHkxdzJmNHhpcl9wSVZPUVVScUVDUkdSbThTWVVOQUg0MHd5dmJBSlNyZUQ5Vm5KdTRhOVpCekMwVUM5OWRRS1QtTG1ULVZNaXVKUzVUakE5ajZfTEVJYklGMU5zUDdn?oc=5",
           "cat": "Macro"
         },
         {
-          "title": "Fed rate hikes may not lower inflation quickly, could harm economy: MarketWatch",
-          "source": "Crypto Briefing",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQNEwwZHNiNG1ubFpTa0V1WlU1SFdoY3ozN1hJbUhGTkRBRUhMRWh5UW5wU2l2Ni1wLUVORDlIb21LeTNwbDNyWkNuYzViZnVSaUs0SzNBWGdKcjdMSHR0NGZhRDlQcWlDeTludG5XWEVEYU14UlZENWl4VnJqanFsSVR4empoWDMxUUU2TGxxWGcwOEVOWmNHNWVXZTBRRFBuY1JRUDVRTHg?oc=5",
+          "title": "Europe’s major central banks poised to follow the Fed with year-end rate hikes",
+          "source": "CNBC",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQMmtJdXNEenRiR3dEdWR1UEdOWUVWdWloQ0NWbEMxcnExT0piMTBCYXhkT2VJSjIzUW9qbHIzeDgyZ1hwaHBVVm5qTncxVV9fR2hxWWNqMU5vbDU0cmFDUGs3SlBJSnFLUGpja3RYM2lCbUxidVhSV2loY0VjeVZrNHM2RGJMemtKbHVhb25jUzg0MFAwaUplU3pR?oc=5",
           "cat": "Macro"
         }
       ]
@@ -116,19 +116,19 @@
       "topic": "Macro",
       "url": "https://polymarket.com/event/will-the-fed-increase-interest-rates-by-25-bps-after-the-january-2027-meeting-20260729233815506",
       "yes": 79,
-      "change24h": 1,
-      "vol24h": 219624,
+      "change24h": 2,
+      "vol24h": 168651,
       "headlines": [
         {
-          "title": "Bessent Says Fed Looking Backwards, Signals It’s Hitting Stocks",
-          "source": "Bloomberg.com",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQV1hLWWVfVk5lV3dwczBHdmIwd2t5aGtWTUxWLWNJX1lkVUFwNG1wNmtkRzcxQk05OU9UN056eFprTzVJbkZLTXNXTzdFd3p2dXVTZ0tIN2dDMmZYSXlPdDdZUk1lY2J3LV9FTjRDbUh3OGRaWEJlWWdqX0JhcE5FNmJnemdwcXVzUGNfXy0tc2lYQXh4T1R3R2w2d2Y4eV9YSHhrcTljN1JZUTZGMV9SVVJRYw?oc=5",
+          "title": "Michelle Bowman awaits data before deciding on Fed rate policy",
+          "source": "IDNFinancials",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxORVAyNDRHSzdIQWllS1plV2dyRmdyU2xLRVNUdVZ1ZzBHTXhQYkhrV1U3RzUxcGpLSjM3MWJmQlFfSEVSQ0xDWHkxdzJmNHhpcl9wSVZPUVVScUVDUkdSbThTWVVOQUg0MHd5dmJBSlNyZUQ5Vm5KdTRhOVpCekMwVUM5OWRRS1QtTG1ULVZNaXVKUzVUakE5ajZfTEVJYklGMU5zUDdn?oc=5",
           "cat": "Macro"
         },
         {
-          "title": "Fed rate hikes may not lower inflation quickly, could harm economy: MarketWatch",
-          "source": "Crypto Briefing",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQNEwwZHNiNG1ubFpTa0V1WlU1SFdoY3ozN1hJbUhGTkRBRUhMRWh5UW5wU2l2Ni1wLUVORDlIb21LeTNwbDNyWkNuYzViZnVSaUs0SzNBWGdKcjdMSHR0NGZhRDlQcWlDeTludG5XWEVEYU14UlZENWl4VnJqanFsSVR4empoWDMxUUU2TGxxWGcwOEVOWmNHNWVXZTBRRFBuY1JRUDVRTHg?oc=5",
+          "title": "Europe’s major central banks poised to follow the Fed with year-end rate hikes",
+          "source": "CNBC",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQMmtJdXNEenRiR3dEdWR1UEdOWUVWdWloQ0NWbEMxcnExT0piMTBCYXhkT2VJSjIzUW9qbHIzeDgyZ1hwaHBVVm5qTncxVV9fR2hxWWNqMU5vbDU0cmFDUGs3SlBJSnFLUGpja3RYM2lCbUxidVhSV2loY0VjeVZrNHM2RGJMemtKbHVhb25jUzg0MFAwaUplU3pR?oc=5",
           "cat": "Macro"
         }
       ]
@@ -142,7 +142,7 @@
       "vol24h": 21929,
       "headlines": [
         {
-          "title": "Cleveland fed's hammack signals more rate hikes as inflation remains stubborn",
+          "title": "Cleveland Federal Reserve Bank's Hammack signals more rate hikes as inflation remains stubborn",
           "source": "News 5 Cleveland WEWS",
           "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQWUZmTTFWUG1hN2NaMUdLcHhubXFfdjBhQWU2MVpBNHVBTldyMUFCNWF1bFVWN1N3eVB1eUVpX2oydWF5SnJTV3FJdDMzNWU3dWI5b1QtYm1DVXV4NzV0QnB2d1I4M2hBSm01Mnp4MTkwRS0tNmdjLUhVa2J2b2xod3dodDBIQm5vZmMwcVpfblVLSnFKZ2FkTXRjRTNPTWpnU1VrVW5BeVlWUWtzSUpfbXVqVkJYWmszUUpXRG1pUjh5TmtrMXhRV3l3VkdmcVE4WUdaZDBR?oc=5",
           "cat": "Macro"
@@ -150,43 +150,58 @@
       ]
     },
     {
-      "question": "Will Dallas Mavericks win the 2027 NBA Finals?",
+      "question": "Will Denver Nuggets win the 2027 NBA Finals?",
       "topic": "NBA",
-      "url": "https://polymarket.com/event/will-dallas-mavericks-win-the-2027-nba-finals",
-      "yes": 1,
+      "url": "https://polymarket.com/event/will-denver-nuggets-win-the-2027-nba-finals",
+      "yes": 2,
       "change24h": 0,
-      "vol24h": 21444,
+      "vol24h": 12260,
       "headlines": [
         {
-          "title": "Turnovers spoil Nets’ 18-point comeback in 124-118 loss to Mavericks",
-          "source": "New York Daily News",
-          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPd2ZyX2gzNHdJdEpoRmd3ZWRvZWdyVlJyU2UyZVhPTFU4Q01QT21MUURISHRLNHJOazBYR3JKNHRpaUczNHpPLXY1OVlNMGItN2l4TzVMcG1UV2wxVEVncmppelNJbVJPUUQ3aU1WNzhfLTBjbl9KN1NqRnFLU2gtY0NvU2FKUQ?oc=5",
-          "cat": "NBA"
-        },
-        {
-          "title": "Flagg has 35 points and 13 rebounds as the Mavericks beat the Nets 124-118",
-          "source": "Newsday",
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBpSEhuZzJGQjEwXzdRcjNqczFQM3lMeWVRTW9nNlg0Z0tjWDRzem1yQ0FoUVotTGpaWEtBMFo5UGs2MTBxbi1XUU1NUDAtanlWbHRtaWNKanNPdUNMNjNaMU9sRGVtS2RTSi1sYThxbm5nLXlnVjBjZg?oc=5",
-          "cat": "NBA"
-        }
-      ]
-    },
-    {
-      "question": "Will Boston Celtics win the 2027 NBA Finals?",
-      "topic": "NBA",
-      "url": "https://polymarket.com/event/will-boston-celtics-win-the-2027-nba-finals",
-      "yes": 10,
-      "change24h": 0,
-      "vol24h": 11331,
-      "headlines": [
-        {
-          "title": "Jayson Tatum pours in 36, lifts Celtics to 14th straight win over Wizards",
-          "source": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQYTg1ckxjT0xMYjlHSmpUNm9BTlZmSDlmeFVSM2RTZ2RtclQzT1BzYkZlZWZXYVRVLUYxYjNjR3Q5LXZ5U3VROGpKX2ZQNS1GbzFQWk5mYU9Dc2xtb05oSnE5MmlsMzNNXzFCTlBlUnVqVGhtVkNnZ3ItQkxfS1BJOVhKWXZhajZma1p1SllYNjVmdWhaMzQyM25UWGtROHA5Y25tbGdzbEMxcThCSnExZkI4YlRBX09aUmQyOGcwNzJ0MWc?oc=5",
+          "title": "Nuggets trade Aaron Gordon, a key part in capturing 2023 NBA title, to Clippers in multiplayer deal",
+          "source": "CT Insider",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxON1R4X2E5aGdRck16cExCcmpyTW9zRFNSQkFRdGtIZjVFRHROUFBkdTVnZXVtcXJCRWlZYk0xOHFWWjZOdHRTY2xNUUoxYUs1T0Z3bnZrdTlabTctaWRHbkF4N21DU25qQVBvcUJESEtXRWJ2dVFlTzRTMzNNejhpcUMtNExZcUJPM2xxanRwSEFiS0tBT1hlX0lNOG5xN3EtaHhn?oc=5",
           "cat": "NBA"
         }
       ]
     }
   ],
-  "moversOnly": []
+  "moversOnly": [
+    {
+      "question": "ICC Cricket World Cup Qualifiers Playoff: Italy vs Kuwait",
+      "topic": "World Cup",
+      "url": "https://polymarket.com/event/crint-ita-kwt-2026-12-16",
+      "yes": 0,
+      "change24h": -63,
+      "vol24h": 107835,
+      "headlines": []
+    },
+    {
+      "question": "Will the US federal government take a stake in NVIDIA by March 31, 2027?",
+      "topic": "Macro",
+      "url": "https://polymarket.com/event/will-the-us-federal-government-take-a-stake-in-nvidia-by-march-31-2027",
+      "yes": 22,
+      "change24h": -7,
+      "vol24h": 9820,
+      "headlines": []
+    },
+    {
+      "question": "Will the US federal government take a stake in NVIDIA Corporation?",
+      "topic": "Macro",
+      "url": "https://polymarket.com/event/will-the-us-federal-government-take-a-stake-in-nvidia-corporation",
+      "yes": 12,
+      "change24h": 6,
+      "vol24h": 7966,
+      "headlines": []
+    },
+    {
+      "question": "Tesla and SpaceX merger officially announced by February 28, 2027?",
+      "topic": "Markets",
+      "url": "https://polymarket.com/event/tesla-and-spacex-merger-officially-announced-by-february-28-2027",
+      "yes": 4,
+      "change24h": -5,
+      "vol24h": 8657,
+      "headlines": []
+    }
+  ]
 }
