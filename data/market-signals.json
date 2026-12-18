@@ -1,13 +1,57 @@
 {
-  "updated": "2026-12-18T02:57:35.703Z",
+  "updated": "2026-12-18T11:42:11.378Z",
   "withNews": [
     {
-      "question": "Will the price of Ethereum be above $1,400 on December 19?",
+      "question": "Will Bitcoin reach $48,000 December 14-20?",
       "topic": "Markets",
-      "url": "https://polymarket.com/event/ethereum-above-1400-on-december-19-2026",
-      "yes": 67,
-      "change24h": 17,
-      "vol24h": 7382,
+      "url": "https://polymarket.com/event/will-bitcoin-reach-48k-december-14-20-2026",
+      "yes": 9,
+      "change24h": -30,
+      "vol24h": 60511,
+      "headlines": [
+        {
+          "title": "Biotech Stocks Open December Strong — Arrowhead’s Obesity Bet, Lilly’s Cancer Test And Vanda’s FDA Deadline Are Up Next",
+          "source": "TradingView",
+          "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOQTRBZVhqS2JmUTQwcmktOUgxQXNLeGh5Mk5QYldDVUpfUUYzSkd6YmFtRGYweUNiX0RsYUxQSlJsQnlvWG5rM3gtSnF4bVNXWXFjbVdDaVA2dG43ZXpBUHJsQW1ERDRsUFktTHJNVTJlMzJyMDF3dEs4V3dTUmN3OUprN3ItdWtYWkZkTmc0ZWNtVVdtd2pYdXlXMHNsVGhFaDJ0b3BfRkZQQ0t4Zm9VaWl1N2twMUJ2VEdKb2ZwMlpNWGlTYnJHVjdtT01FZVNaWFVHRE4tM05BSi1VM1d4dXI2REJLMG13OW14SHNnQXotQjRBNDRNNzd6bWo5eC1KRGtmTnRVb3o?oc=5",
+          "cat": "Biotech markets"
+        },
+        {
+          "title": "4 Biotech Stocks to Watch Ahead of December FDA Decisions",
+          "source": "InvestorPlace",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPa0ZhSDlhT0lUWW83WVpkaTkxNmtFeEYxSFgzVTR4NDIxTjI0Tkd6NU16Sm9GajFlV2N5eVZrRDVaZlU2c0tWdHlub0tja245OE9TQWRYV2ZBa3Nqb1NQU0JIX1FnNmM1Z24tbjdNaE1Cby1HYVp2N2tVVkI5bm9EbmhWMWhheXNWS3c?oc=5",
+          "cat": "Biotech markets"
+        }
+      ]
+    },
+    {
+      "question": "Will the price of Bitcoin be above $46,000 on December 20?",
+      "topic": "Markets",
+      "url": "https://polymarket.com/event/bitcoin-above-46k-on-december-20-2026",
+      "yes": 21,
+      "change24h": -30,
+      "vol24h": 24563,
+      "headlines": [
+        {
+          "title": "Biotech Stocks Open December Strong — Arrowhead’s Obesity Bet, Lilly’s Cancer Test And Vanda’s FDA Deadline Are Up Next",
+          "source": "TradingView",
+          "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOQTRBZVhqS2JmUTQwcmktOUgxQXNLeGh5Mk5QYldDVUpfUUYzSkd6YmFtRGYweUNiX0RsYUxQSlJsQnlvWG5rM3gtSnF4bVNXWXFjbVdDaVA2dG43ZXpBUHJsQW1ERDRsUFktTHJNVTJlMzJyMDF3dEs4V3dTUmN3OUprN3ItdWtYWkZkTmc0ZWNtVVdtd2pYdXlXMHNsVGhFaDJ0b3BfRkZQQ0t4Zm9VaWl1N2twMUJ2VEdKb2ZwMlpNWGlTYnJHVjdtT01FZVNaWFVHRE4tM05BSi1VM1d4dXI2REJLMG13OW14SHNnQXotQjRBNDRNNzd6bWo5eC1KRGtmTnRVb3o?oc=5",
+          "cat": "Biotech markets"
+        },
+        {
+          "title": "4 Biotech Stocks to Watch Ahead of December FDA Decisions",
+          "source": "InvestorPlace",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPa0ZhSDlhT0lUWW83WVpkaTkxNmtFeEYxSFgzVTR4NDIxTjI0Tkd6NU16Sm9GajFlV2N5eVZrRDVaZlU2c0tWdHlub0tja245OE9TQWRYV2ZBa3Nqb1NQU0JIX1FnNmM1Z24tbjdNaE1Cby1HYVp2N2tVVkI5bm9EbmhWMWhheXNWS3c?oc=5",
+          "cat": "Biotech markets"
+        }
+      ]
+    },
+    {
+      "question": "Will the price of Bitcoin be above $46,000 on December 21?",
+      "topic": "Markets",
+      "url": "https://polymarket.com/event/bitcoin-above-46k-on-december-21-2026",
+      "yes": 28,
+      "change24h": -22,
+      "vol24h": 15891,
       "headlines": [
         {
           "title": "Biotech Stocks Open December Strong — Arrowhead’s Obesity Bet, Lilly’s Cancer Test And Vanda’s FDA Deadline Are Up Next",
@@ -27,9 +71,9 @@
       "question": "Will Alice Huang be federally charged by December 31, 2026?",
       "topic": "Macro",
       "url": "https://polymarket.com/event/alice-huang-federally-charged-by-december-31-2026",
-      "yes": 18,
+      "yes": 13,
       "change24h": 14,
-      "vol24h": 41846,
+      "vol24h": 44041,
       "headlines": [
         {
           "title": "Biotech Stocks Open December Strong — Arrowhead’s Obesity Bet, Lilly’s Cancer Test And Vanda’s FDA Deadline Are Up Next",
@@ -46,46 +90,24 @@
       ]
     },
     {
-      "question": "Will Ethereum dip to $1,300 December 14-20?",
-      "topic": "Markets",
-      "url": "https://polymarket.com/event/will-ethereum-dip-to-1300-december-14-20-2026",
-      "yes": 20,
-      "change24h": -13,
-      "vol24h": 33741,
+      "question": "Will the Fed Pause-Hike-Pause in the next three decisions (Oct-Dec-Jan)?",
+      "topic": "Macro",
+      "url": "https://polymarket.com/event/will-the-fed-pausehikepause-in-the-next-three-decisions-octdecjan",
+      "yes": 17,
+      "change24h": -4,
+      "vol24h": 9538,
       "headlines": [
         {
-          "title": "Biotech Stocks Open December Strong — Arrowhead’s Obesity Bet, Lilly’s Cancer Test And Vanda’s FDA Deadline Are Up Next",
-          "source": "TradingView",
-          "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOQTRBZVhqS2JmUTQwcmktOUgxQXNLeGh5Mk5QYldDVUpfUUYzSkd6YmFtRGYweUNiX0RsYUxQSlJsQnlvWG5rM3gtSnF4bVNXWXFjbVdDaVA2dG43ZXpBUHJsQW1ERDRsUFktTHJNVTJlMzJyMDF3dEs4V3dTUmN3OUprN3ItdWtYWkZkTmc0ZWNtVVdtd2pYdXlXMHNsVGhFaDJ0b3BfRkZQQ0t4Zm9VaWl1N2twMUJ2VEdKb2ZwMlpNWGlTYnJHVjdtT01FZVNaWFVHRE4tM05BSi1VM1d4dXI2REJLMG13OW14SHNnQXotQjRBNDRNNzd6bWo5eC1KRGtmTnRVb3o?oc=5",
-          "cat": "Biotech markets"
+          "title": "Trump is 'disappointed' in Fed Chairman Warsh 'so far'",
+          "source": "Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOd1FrQ3RvYi01LXFyTlloRHRfTXNvUHI1cHU1YmdhYTRwS2k1YnFhMkVsaGpUSTVZd2ZfVzRfdW1EaVpjQU9XZ1ZUT0R0MGI2ajVBRXRpUjB3aUU0N0Jtc1Y2ck9fYTVNbnl0WWlMY2hSeWowZWRVcWZMWjdlRjMzQ2c5R0RzY2ExcS1MR2lXeFN4QkhBV3E3blJkc2x1Y0REUU5OSGF0Q3R5dUF6TEhaazFxbnQ?oc=5",
+          "cat": "Macro"
         },
         {
-          "title": "4 Biotech Stocks to Watch Ahead of December FDA Decisions",
-          "source": "InvestorPlace",
-          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPa0ZhSDlhT0lUWW83WVpkaTkxNmtFeEYxSFgzVTR4NDIxTjI0Tkd6NU16Sm9GajFlV2N5eVZrRDVaZlU2c0tWdHlub0tja245OE9TQWRYV2ZBa3Nqb1NQU0JIX1FnNmM1Z24tbjdNaE1Cby1HYVp2N2tVVkI5bm9EbmhWMWhheXNWS3c?oc=5",
-          "cat": "Biotech markets"
-        }
-      ]
-    },
-    {
-      "question": "Will Ethereum dip to $1,300 in December?",
-      "topic": "Markets",
-      "url": "https://polymarket.com/event/will-ethereum-dip-to-1300-in-december-2026-from-december-5",
-      "yes": 54,
-      "change24h": -12,
-      "vol24h": 11700,
-      "headlines": [
-        {
-          "title": "Biotech Stocks Open December Strong — Arrowhead’s Obesity Bet, Lilly’s Cancer Test And Vanda’s FDA Deadline Are Up Next",
-          "source": "TradingView",
-          "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOQTRBZVhqS2JmUTQwcmktOUgxQXNLeGh5Mk5QYldDVUpfUUYzSkd6YmFtRGYweUNiX0RsYUxQSlJsQnlvWG5rM3gtSnF4bVNXWXFjbVdDaVA2dG43ZXpBUHJsQW1ERDRsUFktTHJNVTJlMzJyMDF3dEs4V3dTUmN3OUprN3ItdWtYWkZkTmc0ZWNtVVdtd2pYdXlXMHNsVGhFaDJ0b3BfRkZQQ0t4Zm9VaWl1N2twMUJ2VEdKb2ZwMlpNWGlTYnJHVjdtT01FZVNaWFVHRE4tM05BSi1VM1d4dXI2REJLMG13OW14SHNnQXotQjRBNDRNNzd6bWo5eC1KRGtmTnRVb3o?oc=5",
-          "cat": "Biotech markets"
-        },
-        {
-          "title": "4 Biotech Stocks to Watch Ahead of December FDA Decisions",
-          "source": "InvestorPlace",
-          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPa0ZhSDlhT0lUWW83WVpkaTkxNmtFeEYxSFgzVTR4NDIxTjI0Tkd6NU16Sm9GajFlV2N5eVZrRDVaZlU2c0tWdHlub0tja245OE9TQWRYV2ZBa3Nqb1NQU0JIX1FnNmM1Z24tbjdNaE1Cby1HYVp2N2tVVkI5bm9EbmhWMWhheXNWS3c?oc=5",
-          "cat": "Biotech markets"
+          "title": "Fed officials united on inflation fight, but keeping rate view cards close",
+          "source": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQemV5WG1uN21pcm03bXpqUkxVeUw0N2hCLUtGaFEwSmtVWFFld253YmFhaXBuRy1haVF4VVl2V05Qd2lQN1VXUXpta0E2MmhfdGtJci1LaG9KdTFRVW5ETVplOFpfS2E1cUZObWdQdEdtOWR5UGV6am1qWVZrV3FPakQyeGNiaVQybVpJWlc1V0ctWkljbWwxSA?oc=5",
+          "cat": "Macro"
         }
       ]
     },
@@ -93,9 +115,9 @@
       "question": "Will the Fed increase interest rates by 25 bps after the January 2027 meeting?",
       "topic": "Macro",
       "url": "https://polymarket.com/event/will-the-fed-increase-interest-rates-by-25-bps-after-the-january-2027-meeting-20260729233815506",
-      "yes": 83,
-      "change24h": 4,
-      "vol24h": 676924,
+      "yes": 82,
+      "change24h": 3,
+      "vol24h": 758365,
       "headlines": [
         {
           "title": "Trump is 'disappointed' in Fed Chairman Warsh 'so far'",
@@ -108,44 +130,6 @@
           "source": "Reuters",
           "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQemV5WG1uN21pcm03bXpqUkxVeUw0N2hCLUtGaFEwSmtVWFFld253YmFhaXBuRy1haVF4VVl2V05Qd2lQN1VXUXpta0E2MmhfdGtJci1LaG9KdTFRVW5ETVplOFpfS2E1cUZObWdQdEdtOWR5UGV6am1qWVZrV3FPakQyeGNiaVQybVpJWlc1V0ctWkljbWwxSA?oc=5",
           "cat": "Macro"
-        }
-      ]
-    },
-    {
-      "question": "Will there be no change in Fed interest rates after the January 2027 meeting?",
-      "topic": "Macro",
-      "url": "https://polymarket.com/event/will-there-be-no-change-in-fed-interest-rates-after-the-january-2027-meeting-20260729233815505",
-      "yes": 17,
-      "change24h": -4,
-      "vol24h": 206843,
-      "headlines": [
-        {
-          "title": "Trump is 'disappointed' in Fed Chairman Warsh 'so far'",
-          "source": "Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOd1FrQ3RvYi01LXFyTlloRHRfTXNvUHI1cHU1YmdhYTRwS2k1YnFhMkVsaGpUSTVZd2ZfVzRfdW1EaVpjQU9XZ1ZUT0R0MGI2ajVBRXRpUjB3aUU0N0Jtc1Y2ck9fYTVNbnl0WWlMY2hSeWowZWRVcWZMWjdlRjMzQ2c5R0RzY2ExcS1MR2lXeFN4QkhBV3E3blJkc2x1Y0REUU5OSGF0Q3R5dUF6TEhaazFxbnQ?oc=5",
-          "cat": "Macro"
-        },
-        {
-          "title": "Fed officials united on inflation fight, but keeping rate view cards close",
-          "source": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQemV5WG1uN21pcm03bXpqUkxVeUw0N2hCLUtGaFEwSmtVWFFld253YmFhaXBuRy1haVF4VVl2V05Qd2lQN1VXUXpta0E2MmhfdGtJci1LaG9KdTFRVW5ETVplOFpfS2E1cUZObWdQdEdtOWR5UGV6am1qWVZrV3FPakQyeGNiaVQybVpJWlc1V0ctWkljbWwxSA?oc=5",
-          "cat": "Macro"
-        }
-      ]
-    },
-    {
-      "question": "Will the San Francisco 49ers win the 2027 NFL league championship?",
-      "topic": "NFL",
-      "url": "https://polymarket.com/event/will-the-san-francisco-49ers-win-the-2027-nfl-league-championship",
-      "yes": 30,
-      "change24h": 2,
-      "vol24h": 36019,
-      "headlines": [
-        {
-          "title": "49ers vs. Chargers score, live updates: LA misses FG just before halftime, trail San Francisco 21-7 - The Athletic",
-          "source": "The New York Times",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQeGlhc3JMdnFQblJ2MElfOE9EYjBaQUNsdVI3VXhFS3NVRm5CR2Z5Q2FmMGpIUWRiNzk0am1DdDQ2TDhROU9QU184eEotNlZyZmFsc3UtVHp2MGNxQjA0M2Q5X1BqSU9EbnozQzIwazY4MEloaFJaeDEzSDlLSnNXT29oSlRFOXZ0eTRleHd1dVJWbnNaakN5TDNVVjJiaHc4NDFUQmtjMmhNWVE5S2c?oc=5",
-          "cat": "NFL"
         }
       ]
     },
@@ -155,44 +139,28 @@
       "url": "https://polymarket.com/event/will-denver-nuggets-win-the-2027-nba-finals",
       "yes": 2,
       "change24h": 0,
-      "vol24h": 45534,
+      "vol24h": 33785,
       "headlines": [
         {
-          "title": "Nuggets HC Chokes Up While Bidding Emotional Goodbye to Aaron Gordon After Blockbuster Trade",
+          "title": "Nuggets’ Nikola Jokic Shares Hilarious Memory of Aaron Gordon",
           "source": "Yahoo Sports",
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPeEdSN3I3MndCQ0tRZU9EOC1kd1VfeFVnYUdVVnQyM2Uyakxpa1JRRnpqRlh2SkpTdk9ZRnJHUnRUak9lbVBDME15WXBMZnNrQVV2N2NxNVBXTzlwekk1S3gwZEY4SEdzZWp2SjdzOXlIRjNPb2owZG5zbThuMi02b1ptRmJLeV9JUGZmUw?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPdTMxTVVBRjdIRWJqZnNoeXZTZjFVbXBGZkppNGNXZkFBZy1QcVBrZzlNeW1WWjVRTFBONHI2RWpGeDdPWHdQNEJXb1gyVWs5b0EtVS1jSm11T0drSy1sZUtGQWVQQXBFOXp4aUNqVW85OERfMUpmd3NGZ3Y5Z2hJMnlGTDlISXRSRUZmd0daSDdJZFVO?oc=5",
           "cat": "NBA"
         }
       ]
     },
     {
-      "question": "Will Dallas Mavericks win the 2027 NBA Finals?",
-      "topic": "NBA",
-      "url": "https://polymarket.com/event/will-dallas-mavericks-win-the-2027-nba-finals",
-      "yes": 1,
-      "change24h": 0,
-      "vol24h": 11937,
-      "headlines": [
-        {
-          "title": "Cooper Flagg posts first career triple-double at age 19, but Mavericks fall to Sixers in Jaylen Brown's return",
-          "source": "Yahoo Sports",
-          "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQbWhLMGtJbGxyOHVSZUdOTEhOMnNRbTNINUloMVRCSlVyWjlNRTZiOVJMRTRQOEZrb3JFN1M4Z3k5MUd2YjExd3hIS3ZwQlRuUDRWQnBnZGw0RjRUSFlGOG9DWmFGOXluUi10VWJOYUw3TGt6TzlOZGVNVTRJVWdIUU1hd09YTlYwOTA0b2xmNm1DZ05RbmVlMW52UnJhQkU2TUw1eTFPZDRoZVNzeUpuNk9qLVNlcmhMSzZnd0U3QmdqYVYyeU1OSFRoX2I1QU5zanAzV0N6SnhES09XV1ZPSzV3Z2JlXzVzUXFIQXBTODRVMHluV2EySDVlWDlFbV9VOUE2WA?oc=5",
-          "cat": "NBA"
-        }
-      ]
-    },
-    {
-      "question": "Will Brock Purdy have 30+ passing touchdowns in the 2026-27 NFL regular season?",
+      "question": "Will the Buffalo Bills win the 2027 NFL league championship?",
       "topic": "NFL",
-      "url": "https://polymarket.com/event/brock-purdy-30-passing-touchdowns-2026-27",
-      "yes": 99,
+      "url": "https://polymarket.com/event/will-the-buffalo-bills-win-the-2027-nfl-league-championship",
+      "yes": 17,
       "change24h": 0,
-      "vol24h": 7891,
+      "vol24h": 10815,
       "headlines": [
         {
-          "title": "49ers vs. Chargers live updates, inactives, where to watch: MVP frontrunner Brock Purdy faces Justin Herbert, fresh off bounce-back game",
-          "source": "Yahoo Sports",
-          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOUno4eEEyT2phNU5WeFFsOHBCbWRfUHFiRzR3RkJBU015aGJIYlhhVkt6cWw3VG44WWtXSDlJLVhKZ3ZpOUEweXhFc01RbGhNWlAwWWJ0M1VJMGdvaFBPTVpWa3FkN2dXeFdDblk4NFRVb3FKVUVQTWQxTHZiaGVYd2JjbG9FZVNiQTB1TkEtVTlHVGdSdUJfMGZ0YmNzb3JrWEcxeTRyTTlkY29UVTZ4VDBiLUpwWGFCVDZ3aU5pcTdSYk56b0g1T1NzQQ?oc=5",
+          "title": "Bills knew about Joe Brady’s excellent clock management skills; theory met practice vs. Packers",
+          "source": "The New York Times",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNejJlbUdXR2FXZ25mMGFMMEpNLWlOcFBSVDRnNmxNX0UwS0xLZEJMZy1TdXhpQXNqZWpqS2NOSkN6NUpUZ2dpblRMQUMxZ3g1NF9ZNm01UVprRkhLMlNCWW5jYUV0aE1WWTVwR2RDTUNCN1I1V2hkamlrLWU2eFY5WFpMcXlvZ0N2dkk1WWNpaDl2azhLS0lMR3o2SFJUZw?oc=5",
           "cat": "NFL"
         }
       ]
@@ -200,21 +168,48 @@
   ],
   "moversOnly": [
     {
-      "question": "Will the Bank of Canada make no change to the target for the overnight rate at the March interest rate announcement?",
-      "topic": "Macro",
-      "url": "https://polymarket.com/event/will-the-bank-of-canada-make-no-change-to-the-target-for-the-overnight-rate-at-the-march-2027-interest-rate-announcement",
-      "yes": 78,
-      "change24h": 8,
-      "vol24h": 8223,
+      "question": "ICC Cricket World Cup Qualifiers Playoff: Nepal vs Namibia",
+      "topic": "World Cup",
+      "url": "https://polymarket.com/event/crint-npl-nam-2026-12-17",
+      "yes": 100,
+      "change24h": 53,
+      "vol24h": 115562,
       "headlines": []
     },
     {
-      "question": "Will Luigi Mangione be sentenced to between 25 and 40 years in federal prison?",
+      "question": "Will the US federal government take a stake in NVIDIA Corporation?",
       "topic": "Macro",
-      "url": "https://polymarket.com/event/will-luigi-mangione-be-sentenced-to-between-25-and-40-years-in-federal-prison",
-      "yes": 57,
-      "change24h": -4,
-      "vol24h": 37139,
+      "url": "https://polymarket.com/event/will-the-us-federal-government-take-a-stake-in-nvidia-corporation",
+      "yes": 7,
+      "change24h": -5,
+      "vol24h": 9464,
+      "headlines": []
+    },
+    {
+      "question": "Will Nvidia’s market capitalization be less than $4.00T at the end of 2026?",
+      "topic": "Markets",
+      "url": "https://polymarket.com/event/will-nvidias-market-capitalization-be-less-than-3pt50t-at-the-end-of-2026-1785882876109",
+      "yes": 91,
+      "change24h": -5,
+      "vol24h": 8594,
+      "headlines": []
+    },
+    {
+      "question": "Will Nvidia’s market capitalization be between $4.00T and $4.50T at the end of 2026?",
+      "topic": "Markets",
+      "url": "https://polymarket.com/event/will-nvidias-market-capitalization-be-between-3pt50t-and-4pt00t-at-the-end-of-2026-1785882876110",
+      "yes": 7,
+      "change24h": 4,
+      "vol24h": 13559,
+      "headlines": []
+    },
+    {
+      "question": "Will the Bank of Canada make no change to the target for the overnight rate at the March interest rate announcement?",
+      "topic": "Macro",
+      "url": "https://polymarket.com/event/will-the-bank-of-canada-make-no-change-to-the-target-for-the-overnight-rate-at-the-march-2027-interest-rate-announcement",
+      "yes": 75,
+      "change24h": 4,
+      "vol24h": 8261,
       "headlines": []
     }
   ]
