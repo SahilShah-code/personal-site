@@ -1,51 +1,69 @@
 {
-  "updated": "2026-12-19T16:09:59.056Z",
+  "updated": "2026-12-19T20:39:29.134Z",
   "withNews": [
-    {
-      "question": "Will Bitcoin reach $48,000 December 14-20?",
-      "topic": "Markets",
-      "url": "https://polymarket.com/event/will-bitcoin-reach-48k-december-14-20-2026",
-      "yes": 63,
-      "change24h": 45,
-      "vol24h": 99042,
-      "headlines": [
-        {
-          "title": "Biotech Stocks Open December Strong — Arrowhead’s Obesity Bet, Lilly’s Cancer Test And Vanda’s FDA Deadline Are Up Next",
-          "source": "TradingView",
-          "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOQTRBZVhqS2JmUTQwcmktOUgxQXNLeGh5Mk5QYldDVUpfUUYzSkd6YmFtRGYweUNiX0RsYUxQSlJsQnlvWG5rM3gtSnF4bVNXWXFjbVdDaVA2dG43ZXpBUHJsQW1ERDRsUFktTHJNVTJlMzJyMDF3dEs4V3dTUmN3OUprN3ItdWtYWkZkTmc0ZWNtVVdtd2pYdXlXMHNsVGhFaDJ0b3BfRkZQQ0t4Zm9VaWl1N2twMUJ2VEdKb2ZwMlpNWGlTYnJHVjdtT01FZVNaWFVHRE4tM05BSi1VM1d4dXI2REJLMG13OW14SHNnQXotQjRBNDRNNzd6bWo5eC1KRGtmTnRVb3o?oc=5",
-          "cat": "Biotech markets"
-        }
-      ]
-    },
-    {
-      "question": "Will Ethereum reach $1,600 December 14-20?",
-      "topic": "Markets",
-      "url": "https://polymarket.com/event/will-ethereum-reach-1600-december-14-20-2026",
-      "yes": 55,
-      "change24h": 41,
-      "vol24h": 44004,
-      "headlines": [
-        {
-          "title": "Biotech Stocks Open December Strong — Arrowhead’s Obesity Bet, Lilly’s Cancer Test And Vanda’s FDA Deadline Are Up Next",
-          "source": "TradingView",
-          "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOQTRBZVhqS2JmUTQwcmktOUgxQXNLeGh5Mk5QYldDVUpfUUYzSkd6YmFtRGYweUNiX0RsYUxQSlJsQnlvWG5rM3gtSnF4bVNXWXFjbVdDaVA2dG43ZXpBUHJsQW1ERDRsUFktTHJNVTJlMzJyMDF3dEs4V3dTUmN3OUprN3ItdWtYWkZkTmc0ZWNtVVdtd2pYdXlXMHNsVGhFaDJ0b3BfRkZQQ0t4Zm9VaWl1N2twMUJ2VEdKb2ZwMlpNWGlTYnJHVjdtT01FZVNaWFVHRE4tM05BSi1VM1d4dXI2REJLMG13OW14SHNnQXotQjRBNDRNNzd6bWo5eC1KRGtmTnRVb3o?oc=5",
-          "cat": "Biotech markets"
-        }
-      ]
-    },
     {
       "question": "Will Ethereum reach $1,600 in December?",
       "topic": "Markets",
       "url": "https://polymarket.com/event/will-ethereum-reach-1600-in-december-2026",
-      "yes": 85,
-      "change24h": 27,
-      "vol24h": 17132,
+      "yes": 79,
+      "change24h": 21,
+      "vol24h": 18110,
       "headlines": [
         {
-          "title": "Biotech Stocks Open December Strong — Arrowhead’s Obesity Bet, Lilly’s Cancer Test And Vanda’s FDA Deadline Are Up Next",
-          "source": "TradingView",
-          "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOQTRBZVhqS2JmUTQwcmktOUgxQXNLeGh5Mk5QYldDVUpfUUYzSkd6YmFtRGYweUNiX0RsYUxQSlJsQnlvWG5rM3gtSnF4bVNXWXFjbVdDaVA2dG43ZXpBUHJsQW1ERDRsUFktTHJNVTJlMzJyMDF3dEs4V3dTUmN3OUprN3ItdWtYWkZkTmc0ZWNtVVdtd2pYdXlXMHNsVGhFaDJ0b3BfRkZQQ0t4Zm9VaWl1N2twMUJ2VEdKb2ZwMlpNWGlTYnJHVjdtT01FZVNaWFVHRE4tM05BSi1VM1d4dXI2REJLMG13OW14SHNnQXotQjRBNDRNNzd6bWo5eC1KRGtmTnRVb3o?oc=5",
-          "cat": "Biotech markets"
+          "title": "The Fed Just Raised Rates During a December Sell-Off. History Says What Could Happen in 2027.",
+          "source": "The Motley Fool",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOZkFhWkVBUGVUM25hNWNaVE1JZWp4YW05Z2RhbWxJem1FdWlzNmpUZDRnckFSd2lmVEpwcEg1VDhqLVRTUWVPM0dYNjZoWnVzUkwwd1pzVHZPSTJ6MXdYT1JNQWE3Z1JyRjlLMWNIOXd0WGJkbzBCQnF2MjZFWDBJcUFPTndYT3FxelVyU1FRUzR3S2pxVllDQ2NLRGFPSWtNZE1SQ1NCU1Y5bGF2NGdnN3pTZWItcXNpNkJhWXRMU2VaNXByZ3BOcnhCTjk1NFk?oc=5",
+          "cat": "Macro"
+        },
+        {
+          "title": "The Fed Just Raised Rates During a December Sell-Off. History Says What Could Happen in 2027.",
+          "source": "Nasdaq",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOUllhQ0VKWHhtMERHUjhLRjdadzZ3NFF3cGc5WVJrNWxrTDZyVXRiSTFFS3Y4T25Qbmo3NGNCUG4zUXhIN0JQUnhUMzYxV1A0N25jakE4MmpMR2Rxa1M2Vk1WQ3h1R1FIMS1fejZCUkZkTGpRazBUdEpicXR6WHBxUVNtTHZiMm5IRi1XaXhmNnlYRlFHaXpYQkF1TVd3SEVOR3d0dDZoLVdtS3c0TUg0?oc=5",
+          "cat": "Markets"
+        }
+      ]
+    },
+    {
+      "question": "Will the price of Bitcoin be above $48,000 on December 21?",
+      "topic": "Markets",
+      "url": "https://polymarket.com/event/bitcoin-above-48k-on-december-21-2026",
+      "yes": 32,
+      "change24h": 21,
+      "vol24h": 9991,
+      "headlines": [
+        {
+          "title": "The Fed Just Raised Rates During a December Sell-Off. History Says What Could Happen in 2027.",
+          "source": "The Motley Fool",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOZkFhWkVBUGVUM25hNWNaVE1JZWp4YW05Z2RhbWxJem1FdWlzNmpUZDRnckFSd2lmVEpwcEg1VDhqLVRTUWVPM0dYNjZoWnVzUkwwd1pzVHZPSTJ6MXdYT1JNQWE3Z1JyRjlLMWNIOXd0WGJkbzBCQnF2MjZFWDBJcUFPTndYT3FxelVyU1FRUzR3S2pxVllDQ2NLRGFPSWtNZE1SQ1NCU1Y5bGF2NGdnN3pTZWItcXNpNkJhWXRMU2VaNXByZ3BOcnhCTjk1NFk?oc=5",
+          "cat": "Macro"
+        },
+        {
+          "title": "The Fed Just Raised Rates During a December Sell-Off. History Says What Could Happen in 2027.",
+          "source": "Nasdaq",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOUllhQ0VKWHhtMERHUjhLRjdadzZ3NFF3cGc5WVJrNWxrTDZyVXRiSTFFS3Y4T25Qbmo3NGNCUG4zUXhIN0JQUnhUMzYxV1A0N25jakE4MmpMR2Rxa1M2Vk1WQ3h1R1FIMS1fejZCUkZkTGpRazBUdEpicXR6WHBxUVNtTHZiMm5IRi1XaXhmNnlYRlFHaXpYQkF1TVd3SEVOR3d0dDZoLVdtS3c0TUg0?oc=5",
+          "cat": "Markets"
+        }
+      ]
+    },
+    {
+      "question": "Will Bitcoin reach $47,500 in December?",
+      "topic": "Markets",
+      "url": "https://polymarket.com/event/will-bitcoin-reach-47pt5k-in-december-2026-from-december-14",
+      "yes": 92,
+      "change24h": 19,
+      "vol24h": 160011,
+      "headlines": [
+        {
+          "title": "The Fed Just Raised Rates During a December Sell-Off. History Says What Could Happen in 2027.",
+          "source": "The Motley Fool",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOZkFhWkVBUGVUM25hNWNaVE1JZWp4YW05Z2RhbWxJem1FdWlzNmpUZDRnckFSd2lmVEpwcEg1VDhqLVRTUWVPM0dYNjZoWnVzUkwwd1pzVHZPSTJ6MXdYT1JNQWE3Z1JyRjlLMWNIOXd0WGJkbzBCQnF2MjZFWDBJcUFPTndYT3FxelVyU1FRUzR3S2pxVllDQ2NLRGFPSWtNZE1SQ1NCU1Y5bGF2NGdnN3pTZWItcXNpNkJhWXRMU2VaNXByZ3BOcnhCTjk1NFk?oc=5",
+          "cat": "Macro"
+        },
+        {
+          "title": "The Fed Just Raised Rates During a December Sell-Off. History Says What Could Happen in 2027.",
+          "source": "Nasdaq",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOUllhQ0VKWHhtMERHUjhLRjdadzZ3NFF3cGc5WVJrNWxrTDZyVXRiSTFFS3Y4T25Qbmo3NGNCUG4zUXhIN0JQUnhUMzYxV1A0N25jakE4MmpMR2Rxa1M2Vk1WQ3h1R1FIMS1fejZCUkZkTGpRazBUdEpicXR6WHBxUVNtTHZiMm5IRi1XaXhmNnlYRlFHaXpYQkF1TVd3SEVOR3d0dDZoLVdtS3c0TUg0?oc=5",
+          "cat": "Markets"
         }
       ]
     },
@@ -55,40 +73,18 @@
       "url": "https://polymarket.com/event/will-the-fed-increase-interest-rates-by-25-bps-after-the-january-2027-meeting-20260729233815506",
       "yes": 83,
       "change24h": 0,
-      "vol24h": 387385,
+      "vol24h": 423538,
       "headlines": [
+        {
+          "title": "The Fed Just Raised Rates During a December Sell-Off. History Says What Could Happen in 2027.",
+          "source": "The Motley Fool",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOZkFhWkVBUGVUM25hNWNaVE1JZWp4YW05Z2RhbWxJem1FdWlzNmpUZDRnckFSd2lmVEpwcEg1VDhqLVRTUWVPM0dYNjZoWnVzUkwwd1pzVHZPSTJ6MXdYT1JNQWE3Z1JyRjlLMWNIOXd0WGJkbzBCQnF2MjZFWDBJcUFPTndYT3FxelVyU1FRUzR3S2pxVllDQ2NLRGFPSWtNZE1SQ1NCU1Y5bGF2NGdnN3pTZWItcXNpNkJhWXRMU2VaNXByZ3BOcnhCTjk1NFk?oc=5",
+          "cat": "Macro"
+        },
         {
           "title": "Hot PPI, higher Fed rates? Why a $5 change in a store’s margin matters",
           "source": "CEO Economy",
           "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9ZRVdBN3k4Unp1Y1JFcFZhd0ltbHhCZWRYS0VBaFBBOGxnN0Z1RURSRFozbzR5Y0xpWDJxY0pmTjE3VmtwaWFxMGlTOXdRZTdxQVhPd2pqRVRWenNhYkdIRmpFV0x4aHUtYmE0U2hFUFBTUEQteERTOUhB?oc=5",
-          "cat": "Macro"
-        },
-        {
-          "title": "Fed President John Williams Signals Higher Rates as AI Spending Fuels Inflation",
-          "source": "FF News",
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5EdTNBSEZjOUU5VkEtN0sxV3V6eFJrQUhtWFkxaF9vZmkwS1F6SERGYWJwaGVUX3loU20tbF80TVNOTk9BcC1xRW9CcEtBbDMySV9IYjE4dFg3aU1vUmlMaU1EREttYk1UaGRWT2tTQnJNd182R3VKSVln?oc=5",
-          "cat": "Macro"
-        }
-      ]
-    },
-    {
-      "question": "Will there be no change in Fed interest rates after the January 2027 meeting?",
-      "topic": "Macro",
-      "url": "https://polymarket.com/event/will-there-be-no-change-in-fed-interest-rates-after-the-january-2027-meeting-20260729233815505",
-      "yes": 16,
-      "change24h": 0,
-      "vol24h": 123275,
-      "headlines": [
-        {
-          "title": "Hot PPI, higher Fed rates? Why a $5 change in a store’s margin matters",
-          "source": "CEO Economy",
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9ZRVdBN3k4Unp1Y1JFcFZhd0ltbHhCZWRYS0VBaFBBOGxnN0Z1RURSRFozbzR5Y0xpWDJxY0pmTjE3VmtwaWFxMGlTOXdRZTdxQVhPd2pqRVRWenNhYkdIRmpFV0x4aHUtYmE0U2hFUFBTUEQteERTOUhB?oc=5",
-          "cat": "Macro"
-        },
-        {
-          "title": "Fed President John Williams Signals Higher Rates as AI Spending Fuels Inflation",
-          "source": "FF News",
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5EdTNBSEZjOUU5VkEtN0sxV3V6eFJrQUhtWFkxaF9vZmkwS1F6SERGYWJwaGVUX3loU20tbF80TVNOTk9BcC1xRW9CcEtBbDMySV9IYjE4dFg3aU1vUmlMaU1EREttYk1UaGRWT2tTQnJNd182R3VKSVln?oc=5",
           "cat": "Macro"
         }
       ]
@@ -99,22 +95,86 @@
       "url": "https://polymarket.com/event/will-the-fed-decrease-interest-rates-by-25-bps-after-the-january-2027-meeting-20260729233815504",
       "yes": 0,
       "change24h": 0,
-      "vol24h": 98365,
+      "vol24h": 154782,
       "headlines": [
+        {
+          "title": "The Fed Just Raised Rates During a December Sell-Off. History Says What Could Happen in 2027.",
+          "source": "The Motley Fool",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOZkFhWkVBUGVUM25hNWNaVE1JZWp4YW05Z2RhbWxJem1FdWlzNmpUZDRnckFSd2lmVEpwcEg1VDhqLVRTUWVPM0dYNjZoWnVzUkwwd1pzVHZPSTJ6MXdYT1JNQWE3Z1JyRjlLMWNIOXd0WGJkbzBCQnF2MjZFWDBJcUFPTndYT3FxelVyU1FRUzR3S2pxVllDQ2NLRGFPSWtNZE1SQ1NCU1Y5bGF2NGdnN3pTZWItcXNpNkJhWXRMU2VaNXByZ3BOcnhCTjk1NFk?oc=5",
+          "cat": "Macro"
+        },
         {
           "title": "Hot PPI, higher Fed rates? Why a $5 change in a store’s margin matters",
           "source": "CEO Economy",
           "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9ZRVdBN3k4Unp1Y1JFcFZhd0ltbHhCZWRYS0VBaFBBOGxnN0Z1RURSRFozbzR5Y0xpWDJxY0pmTjE3VmtwaWFxMGlTOXdRZTdxQVhPd2pqRVRWenNhYkdIRmpFV0x4aHUtYmE0U2hFUFBTUEQteERTOUhB?oc=5",
           "cat": "Macro"
+        }
+      ]
+    },
+    {
+      "question": "Will there be no change in Fed interest rates after the January 2027 meeting?",
+      "topic": "Macro",
+      "url": "https://polymarket.com/event/will-there-be-no-change-in-fed-interest-rates-after-the-january-2027-meeting-20260729233815505",
+      "yes": 16,
+      "change24h": 0,
+      "vol24h": 102112,
+      "headlines": [
+        {
+          "title": "The Fed Just Raised Rates During a December Sell-Off. History Says What Could Happen in 2027.",
+          "source": "The Motley Fool",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOZkFhWkVBUGVUM25hNWNaVE1JZWp4YW05Z2RhbWxJem1FdWlzNmpUZDRnckFSd2lmVEpwcEg1VDhqLVRTUWVPM0dYNjZoWnVzUkwwd1pzVHZPSTJ6MXdYT1JNQWE3Z1JyRjlLMWNIOXd0WGJkbzBCQnF2MjZFWDBJcUFPTndYT3FxelVyU1FRUzR3S2pxVllDQ2NLRGFPSWtNZE1SQ1NCU1Y5bGF2NGdnN3pTZWItcXNpNkJhWXRMU2VaNXByZ3BOcnhCTjk1NFk?oc=5",
+          "cat": "Macro"
         },
         {
-          "title": "Fed President John Williams Signals Higher Rates as AI Spending Fuels Inflation",
-          "source": "FF News",
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5EdTNBSEZjOUU5VkEtN0sxV3V6eFJrQUhtWFkxaF9vZmkwS1F6SERGYWJwaGVUX3loU20tbF80TVNOTk9BcC1xRW9CcEtBbDMySV9IYjE4dFg3aU1vUmlMaU1EREttYk1UaGRWT2tTQnJNd182R3VKSVln?oc=5",
+          "title": "Hot PPI, higher Fed rates? Why a $5 change in a store’s margin matters",
+          "source": "CEO Economy",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9ZRVdBN3k4Unp1Y1JFcFZhd0ltbHhCZWRYS0VBaFBBOGxnN0Z1RURSRFozbzR5Y0xpWDJxY0pmTjE3VmtwaWFxMGlTOXdRZTdxQVhPd2pqRVRWenNhYkdIRmpFV0x4aHUtYmE0U2hFUFBTUEQteERTOUhB?oc=5",
           "cat": "Macro"
+        }
+      ]
+    },
+    {
+      "question": "Will Denver Nuggets win the 2027 NBA Finals?",
+      "topic": "NBA",
+      "url": "https://polymarket.com/event/will-denver-nuggets-win-the-2027-nba-finals",
+      "yes": 2,
+      "change24h": 0,
+      "vol24h": 82409,
+      "headlines": [
+        {
+          "title": "Rui Hachimura, Derrick Jones Jr., Kris Dunn to make Nuggets debut Sat.",
+          "source": "ESPN",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNTDU3eDg5Tk1DQjNjaEFQRmtON1VCOVZQYS1UTjNJT05TRzFEdDVTZGFFZExLVVY5WEdEWVhGRWNEaEh4aUpLTDcwLUx4Vk9Wc1FnclhGVWJWZmhRQ19KbTNZejZBaXZadThVNVNwTTgtVjZiZXEwU0hWdVl3OXlISlFSS19ZZmJYcHNQUUFPd1dtMGFoZnhwUlNB?oc=5",
+          "cat": "NBA"
+        }
+      ]
+    },
+    {
+      "question": "Will Oklahoma City Thunder win the 2027 NBA Finals?",
+      "topic": "NBA",
+      "url": "https://polymarket.com/event/will-oklahoma-city-thunder-win-the-2027-nba-finals",
+      "yes": 9,
+      "change24h": 0,
+      "vol24h": 25393,
+      "headlines": [
+        {
+          "title": "Thunder Medical Update",
+          "source": "NBA.com",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5qWl9fS3dsT2xDYzBCX25XUlQ0Qnd1ejQtWXlYdTFWS1A4NFVNQ3pDdDI5dWd6S1VGa0NmWWY3ZTFMSEJ3RElBS3NGQ3JLV0tJUnRDclA5RjFSYThJUUVaYU1Qb1o?oc=5",
+          "cat": "NBA"
         }
       ]
     }
   ],
-  "moversOnly": []
+  "moversOnly": [
+    {
+      "question": "Will Nvidia acquire or acquihire an AI lab before 2028?",
+      "topic": "Markets",
+      "url": "https://polymarket.com/event/will-nvidia-acquire-or-acquihire-an-ai-lab-before-2028",
+      "yes": 76,
+      "change24h": 4,
+      "vol24h": 8151,
+      "headlines": []
+    }
+  ]
 }
