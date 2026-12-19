@@ -1,68 +1,50 @@
 {
-  "updated": "2026-12-19T02:53:45.456Z",
+  "updated": "2026-12-19T11:09:25.626Z",
   "withNews": [
     {
-      "question": "Will the price of Ethereum be above $1,500 on December 20?",
+      "question": "Will Ethereum reach $1,600 December 14-20?",
       "topic": "Markets",
-      "url": "https://polymarket.com/event/ethereum-above-1500-on-december-20-2026",
-      "yes": 85,
-      "change24h": 73,
-      "vol24h": 33464,
+      "url": "https://polymarket.com/event/will-ethereum-reach-1600-december-14-20-2026",
+      "yes": 59,
+      "change24h": 54,
+      "vol24h": 33386,
       "headlines": [
         {
           "title": "Biotech Stocks Open December Strong — Arrowhead’s Obesity Bet, Lilly’s Cancer Test And Vanda’s FDA Deadline Are Up Next",
           "source": "TradingView",
           "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOQTRBZVhqS2JmUTQwcmktOUgxQXNLeGh5Mk5QYldDVUpfUUYzSkd6YmFtRGYweUNiX0RsYUxQSlJsQnlvWG5rM3gtSnF4bVNXWXFjbVdDaVA2dG43ZXpBUHJsQW1ERDRsUFktTHJNVTJlMzJyMDF3dEs4V3dTUmN3OUprN3ItdWtYWkZkTmc0ZWNtVVdtd2pYdXlXMHNsVGhFaDJ0b3BfRkZQQ0t4Zm9VaWl1N2twMUJ2VEdKb2ZwMlpNWGlTYnJHVjdtT01FZVNaWFVHRE4tM05BSi1VM1d4dXI2REJLMG13OW14SHNnQXotQjRBNDRNNzd6bWo5eC1KRGtmTnRVb3o?oc=5",
-          "cat": "Biotech markets"
-        },
-        {
-          "title": "4 Biotech Stocks to Watch Ahead of December FDA Decisions",
-          "source": "InvestorPlace",
-          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPa0ZhSDlhT0lUWW83WVpkaTkxNmtFeEYxSFgzVTR4NDIxTjI0Tkd6NU16Sm9GajFlV2N5eVZrRDVaZlU2c0tWdHlub0tja245OE9TQWRYV2ZBa3Nqb1NQU0JIX1FnNmM1Z24tbjdNaE1Cby1HYVp2N2tVVkI5bm9EbmhWMWhheXNWS3c?oc=5",
           "cat": "Biotech markets"
         }
       ]
     },
     {
-      "question": "Will the price of Bitcoin be above $46,000 on December 20?",
+      "question": "Will Ethereum dip to $1,400 December 14-20?",
       "topic": "Markets",
-      "url": "https://polymarket.com/event/bitcoin-above-46k-on-december-20-2026",
-      "yes": 76,
-      "change24h": 50,
-      "vol24h": 52645,
+      "url": "https://polymarket.com/event/will-ethereum-dip-to-1400-december-14-20-2026-from-december-17",
+      "yes": 3,
+      "change24h": -53,
+      "vol24h": 11196,
       "headlines": [
         {
           "title": "Biotech Stocks Open December Strong — Arrowhead’s Obesity Bet, Lilly’s Cancer Test And Vanda’s FDA Deadline Are Up Next",
           "source": "TradingView",
           "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOQTRBZVhqS2JmUTQwcmktOUgxQXNLeGh5Mk5QYldDVUpfUUYzSkd6YmFtRGYweUNiX0RsYUxQSlJsQnlvWG5rM3gtSnF4bVNXWXFjbVdDaVA2dG43ZXpBUHJsQW1ERDRsUFktTHJNVTJlMzJyMDF3dEs4V3dTUmN3OUprN3ItdWtYWkZkTmc0ZWNtVVdtd2pYdXlXMHNsVGhFaDJ0b3BfRkZQQ0t4Zm9VaWl1N2twMUJ2VEdKb2ZwMlpNWGlTYnJHVjdtT01FZVNaWFVHRE4tM05BSi1VM1d4dXI2REJLMG13OW14SHNnQXotQjRBNDRNNzd6bWo5eC1KRGtmTnRVb3o?oc=5",
-          "cat": "Biotech markets"
-        },
-        {
-          "title": "4 Biotech Stocks to Watch Ahead of December FDA Decisions",
-          "source": "InvestorPlace",
-          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPa0ZhSDlhT0lUWW83WVpkaTkxNmtFeEYxSFgzVTR4NDIxTjI0Tkd6NU16Sm9GajFlV2N5eVZrRDVaZlU2c0tWdHlub0tja245OE9TQWRYV2ZBa3Nqb1NQU0JIX1FnNmM1Z24tbjdNaE1Cby1HYVp2N2tVVkI5bm9EbmhWMWhheXNWS3c?oc=5",
           "cat": "Biotech markets"
         }
       ]
     },
     {
-      "question": "Will Ethereum reach $1,600 in December?",
+      "question": "Will Bitcoin reach $48,000 December 14-20?",
       "topic": "Markets",
-      "url": "https://polymarket.com/event/will-ethereum-reach-1600-in-december-2026",
-      "yes": 83,
-      "change24h": 50,
-      "vol24h": 11393,
+      "url": "https://polymarket.com/event/will-bitcoin-reach-48k-december-14-20-2026",
+      "yes": 61,
+      "change24h": 52,
+      "vol24h": 113891,
       "headlines": [
         {
           "title": "Biotech Stocks Open December Strong — Arrowhead’s Obesity Bet, Lilly’s Cancer Test And Vanda’s FDA Deadline Are Up Next",
           "source": "TradingView",
           "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOQTRBZVhqS2JmUTQwcmktOUgxQXNLeGh5Mk5QYldDVUpfUUYzSkd6YmFtRGYweUNiX0RsYUxQSlJsQnlvWG5rM3gtSnF4bVNXWXFjbVdDaVA2dG43ZXpBUHJsQW1ERDRsUFktTHJNVTJlMzJyMDF3dEs4V3dTUmN3OUprN3ItdWtYWkZkTmc0ZWNtVVdtd2pYdXlXMHNsVGhFaDJ0b3BfRkZQQ0t4Zm9VaWl1N2twMUJ2VEdKb2ZwMlpNWGlTYnJHVjdtT01FZVNaWFVHRE4tM05BSi1VM1d4dXI2REJLMG13OW14SHNnQXotQjRBNDRNNzd6bWo5eC1KRGtmTnRVb3o?oc=5",
-          "cat": "Biotech markets"
-        },
-        {
-          "title": "4 Biotech Stocks to Watch Ahead of December FDA Decisions",
-          "source": "InvestorPlace",
-          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPa0ZhSDlhT0lUWW83WVpkaTkxNmtFeEYxSFgzVTR4NDIxTjI0Tkd6NU16Sm9GajFlV2N5eVZrRDVaZlU2c0tWdHlub0tja245OE9TQWRYV2ZBa3Nqb1NQU0JIX1FnNmM1Z24tbjdNaE1Cby1HYVp2N2tVVkI5bm9EbmhWMWhheXNWS3c?oc=5",
           "cat": "Biotech markets"
         }
       ]
@@ -71,20 +53,14 @@
       "question": "Will Alice Huang be federally charged by December 31, 2026?",
       "topic": "Macro",
       "url": "https://polymarket.com/event/alice-huang-federally-charged-by-december-31-2026",
-      "yes": 9,
-      "change24h": -8,
-      "vol24h": 9854,
+      "yes": 10,
+      "change24h": -4,
+      "vol24h": 8940,
       "headlines": [
         {
           "title": "Biotech Stocks Open December Strong — Arrowhead’s Obesity Bet, Lilly’s Cancer Test And Vanda’s FDA Deadline Are Up Next",
           "source": "TradingView",
           "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOQTRBZVhqS2JmUTQwcmktOUgxQXNLeGh5Mk5QYldDVUpfUUYzSkd6YmFtRGYweUNiX0RsYUxQSlJsQnlvWG5rM3gtSnF4bVNXWXFjbVdDaVA2dG43ZXpBUHJsQW1ERDRsUFktTHJNVTJlMzJyMDF3dEs4V3dTUmN3OUprN3ItdWtYWkZkTmc0ZWNtVVdtd2pYdXlXMHNsVGhFaDJ0b3BfRkZQQ0t4Zm9VaWl1N2twMUJ2VEdKb2ZwMlpNWGlTYnJHVjdtT01FZVNaWFVHRE4tM05BSi1VM1d4dXI2REJLMG13OW14SHNnQXotQjRBNDRNNzd6bWo5eC1KRGtmTnRVb3o?oc=5",
-          "cat": "Biotech markets"
-        },
-        {
-          "title": "4 Biotech Stocks to Watch Ahead of December FDA Decisions",
-          "source": "InvestorPlace",
-          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPa0ZhSDlhT0lUWW83WVpkaTkxNmtFeEYxSFgzVTR4NDIxTjI0Tkd6NU16Sm9GajFlV2N5eVZrRDVaZlU2c0tWdHlub0tja245OE9TQWRYV2ZBa3Nqb1NQU0JIX1FnNmM1Z24tbjdNaE1Cby1HYVp2N2tVVkI5bm9EbmhWMWhheXNWS3c?oc=5",
           "cat": "Biotech markets"
         }
       ]
@@ -94,8 +70,8 @@
       "topic": "Macro",
       "url": "https://polymarket.com/event/will-there-be-no-change-in-fed-interest-rates-after-the-january-2027-meeting-20260729233815505",
       "yes": 16,
-      "change24h": -1,
-      "vol24h": 170814,
+      "change24h": -2,
+      "vol24h": 152571,
       "headlines": [
         {
           "title": "Hot PPI, higher Fed rates? Why a $5 change in a store’s margin matters",
@@ -116,8 +92,8 @@
       "topic": "Macro",
       "url": "https://polymarket.com/event/will-the-fed-increase-interest-rates-by-25-bps-after-the-january-2027-meeting-20260729233815506",
       "yes": 83,
-      "change24h": 0,
-      "vol24h": 514748,
+      "change24h": 1,
+      "vol24h": 430934,
       "headlines": [
         {
           "title": "Hot PPI, higher Fed rates? Why a $5 change in a store’s margin matters",
@@ -134,39 +110,33 @@
       ]
     },
     {
-      "question": "Will the Los Angeles Rams win the 2027 NFL league championship?",
+      "question": "Will the Denver Broncos win the 2027 NFL league championship?",
       "topic": "NFL",
-      "url": "https://polymarket.com/event/will-the-los-angeles-rams-win-the-2027-nfl-league-championship",
-      "yes": 1,
+      "url": "https://polymarket.com/event/will-the-denver-broncos-win-the-2027-nfl-league-championship",
+      "yes": 5,
       "change24h": 0,
-      "vol24h": 27788,
+      "vol24h": 16581,
       "headlines": [
         {
-          "title": "NFL Fans Read Between the Lines As Sean McVay Addresses Coaching Future With the Rams",
-          "source": "Pro Football Network",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPay1QVUN0SHJsM185X2g0eERXTEhldVdFZ3dBWW55bDRQMDE1VEdYVjEyN1hUYTZ6ejVybjQ5NU5idndaMWJnUWJhMjc1MGRfNWVNUGl6NTdkeTlGczFYNml1dXdoRDY0OTJVeDdxbzNOUndGbmhWTDVzaXQzN242dUxtUngxSnhOZGlndUZwaDROcXJWX2NR?oc=5",
+          "title": "‘I’m Called a Hater For That, Right?’ — Elle Duncan Sees Right Through Bo Nix, Stops Short of Sugarcoating Her Criticism of Broncos QB",
+          "source": "Yahoo Sports",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQeGJHZ056dWtYWHFFSVNHLVdiQUhTZTJZNkpHc0FZN21jWm1mcmxyUElvSjJ6NzF1REI0T05uYlhhdC1QZjU5c1d5WEZEWW8zOXJtSW9RbkVrTC1fSVUwQ2NyY0pmOTZ6Smg4Q1RJSkVHWHNJdWRVZ1pPcGI0OGpKRE5DcW0yUQ?oc=5",
           "cat": "NFL"
         }
       ]
     },
     {
-      "question": "Will Oklahoma City Thunder win the 2027 NBA Finals?",
+      "question": "Will Boston Celtics win the 2027 NBA Finals?",
       "topic": "NBA",
-      "url": "https://polymarket.com/event/will-oklahoma-city-thunder-win-the-2027-nba-finals",
-      "yes": 9,
+      "url": "https://polymarket.com/event/will-boston-celtics-win-the-2027-nba-finals",
+      "yes": 12,
       "change24h": 0,
-      "vol24h": 25324,
+      "vol24h": 10967,
       "headlines": [
         {
-          "title": "Hornets hit 23 3-pointers to beat Thunder 121-109 for 4th straight win",
-          "source": "WRAL",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQVlFLSXJldE5vTTVNQlozZk9ZZVFfVk9pOWx1Y2tYVE5kcDBPeUJJZG1NN3FieldpbXRkZDRkN2h5MkRYRHBIcnZIamlNV3pzQlNkd0VKTVkxUU1SSXVuLUY4YkMzTVUwVl9SN1l3dzd6TFR2dDRQcUR4MWtWU1dwX0xaWWVPcXoyMllWZlRfVlYxeEVmeVY2YnhFWEVXUWhhMDY0TEw2RXc0UQ?oc=5",
-          "cat": "NBA"
-        },
-        {
-          "title": "Hornets hit 23 3-pointers to beat Thunder 121-109 for 4th straight win",
-          "source": "Newsday",
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE0xd1BNb0FjejJVbklWdjdOSEN5blhyTmhkZmJ0WW1TdlpwV0Z5QW9Pc3JnSnowb0l1Q2h4TG1fTDJtM0dYT1NRaHdhaFBHVWptZG1WSWktc09obXRyY0lxQUtnTWJIRlhzaENQZFNYMnhvcGxwTGtMRUZB?oc=5",
+          "title": "Celtics’ Jayson Tatum congratulates Brad Stevens on extension",
+          "source": "Yahoo Sports",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPbEN4dmRLVmZrYkNfMjZ6RXFlNjBESkV6NW45Zk5oT25DZ1d0ekR0ZnR5QlVfMGllWENLV0FvS3Z5Z051MHdVeTZ5TmlQa0Z5QnEzQWFYNTN5UTA2UEtFOHlyLWxVZk5oYnZ3anBiRW1IeEFfM0VCODVEMWppSzRIc1JEby1ZTjBsRzRfYVdCaW1XNGprYm9r?oc=5",
           "cat": "NBA"
         }
       ]
