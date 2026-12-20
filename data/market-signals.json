@@ -1,47 +1,47 @@
 {
-  "updated": "2026-12-19T20:39:29.134Z",
+  "updated": "2026-12-20T02:38:35.830Z",
   "withNews": [
     {
-      "question": "Will Ethereum reach $1,600 in December?",
+      "question": "Will NVIDIA close above its Jensen-return close by December 31, 2026?",
       "topic": "Markets",
-      "url": "https://polymarket.com/event/will-ethereum-reach-1600-in-december-2026",
-      "yes": 79,
-      "change24h": 21,
-      "vol24h": 18110,
+      "url": "https://polymarket.com/event/will-nvidia-close-above-its-jensen-return-close-by-december-31",
+      "yes": 16,
+      "change24h": -12,
+      "vol24h": 10146,
       "headlines": [
+        {
+          "title": "These Giants are in uncharted territory with meaningful December football",
+          "source": "Yahoo Sports",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQUlpEWjN0akludFo0YnlOUko1dTVXS2pmU2M0NHpjOVpUNHJKTUM3OEsydHZNSFQzOHd4WEF2cWJjZnhrZkdvVzIxUUk1VlNjVDZpc3lHOEZ5SGRVMmRsd3JkTWxaWFc4Rzk0V1h6a1Y4VkZ4dG9DcjFQR3dkUXJRakkzT2R3TENJOXhINXgwd3Y4di00ZS1ORUIxQ0xJWmhY?oc=5",
+          "cat": "NFL"
+        },
         {
           "title": "The Fed Just Raised Rates During a December Sell-Off. History Says What Could Happen in 2027.",
           "source": "The Motley Fool",
           "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOZkFhWkVBUGVUM25hNWNaVE1JZWp4YW05Z2RhbWxJem1FdWlzNmpUZDRnckFSd2lmVEpwcEg1VDhqLVRTUWVPM0dYNjZoWnVzUkwwd1pzVHZPSTJ6MXdYT1JNQWE3Z1JyRjlLMWNIOXd0WGJkbzBCQnF2MjZFWDBJcUFPTndYT3FxelVyU1FRUzR3S2pxVllDQ2NLRGFPSWtNZE1SQ1NCU1Y5bGF2NGdnN3pTZWItcXNpNkJhWXRMU2VaNXByZ3BOcnhCTjk1NFk?oc=5",
           "cat": "Macro"
-        },
-        {
-          "title": "The Fed Just Raised Rates During a December Sell-Off. History Says What Could Happen in 2027.",
-          "source": "Nasdaq",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOUllhQ0VKWHhtMERHUjhLRjdadzZ3NFF3cGc5WVJrNWxrTDZyVXRiSTFFS3Y4T25Qbmo3NGNCUG4zUXhIN0JQUnhUMzYxV1A0N25jakE4MmpMR2Rxa1M2Vk1WQ3h1R1FIMS1fejZCUkZkTGpRazBUdEpicXR6WHBxUVNtTHZiMm5IRi1XaXhmNnlYRlFHaXpYQkF1TVd3SEVOR3d0dDZoLVdtS3c0TUg0?oc=5",
-          "cat": "Markets"
         }
       ]
     },
     {
-      "question": "Will the price of Bitcoin be above $48,000 on December 21?",
+      "question": "Will Bitcoin reach $50,000 in December?",
       "topic": "Markets",
-      "url": "https://polymarket.com/event/bitcoin-above-48k-on-december-21-2026",
-      "yes": 32,
-      "change24h": 21,
-      "vol24h": 9991,
+      "url": "https://polymarket.com/event/will-bitcoin-reach-50k-in-december-2026-from-december-10",
+      "yes": 52,
+      "change24h": -4,
+      "vol24h": 26298,
       "headlines": [
+        {
+          "title": "These Giants are in uncharted territory with meaningful December football",
+          "source": "Yahoo Sports",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQUlpEWjN0akludFo0YnlOUko1dTVXS2pmU2M0NHpjOVpUNHJKTUM3OEsydHZNSFQzOHd4WEF2cWJjZnhrZkdvVzIxUUk1VlNjVDZpc3lHOEZ5SGRVMmRsd3JkTWxaWFc4Rzk0V1h6a1Y4VkZ4dG9DcjFQR3dkUXJRakkzT2R3TENJOXhINXgwd3Y4di00ZS1ORUIxQ0xJWmhY?oc=5",
+          "cat": "NFL"
+        },
         {
           "title": "The Fed Just Raised Rates During a December Sell-Off. History Says What Could Happen in 2027.",
           "source": "The Motley Fool",
           "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOZkFhWkVBUGVUM25hNWNaVE1JZWp4YW05Z2RhbWxJem1FdWlzNmpUZDRnckFSd2lmVEpwcEg1VDhqLVRTUWVPM0dYNjZoWnVzUkwwd1pzVHZPSTJ6MXdYT1JNQWE3Z1JyRjlLMWNIOXd0WGJkbzBCQnF2MjZFWDBJcUFPTndYT3FxelVyU1FRUzR3S2pxVllDQ2NLRGFPSWtNZE1SQ1NCU1Y5bGF2NGdnN3pTZWItcXNpNkJhWXRMU2VaNXByZ3BOcnhCTjk1NFk?oc=5",
           "cat": "Macro"
-        },
-        {
-          "title": "The Fed Just Raised Rates During a December Sell-Off. History Says What Could Happen in 2027.",
-          "source": "Nasdaq",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOUllhQ0VKWHhtMERHUjhLRjdadzZ3NFF3cGc5WVJrNWxrTDZyVXRiSTFFS3Y4T25Qbmo3NGNCUG4zUXhIN0JQUnhUMzYxV1A0N25jakE4MmpMR2Rxa1M2Vk1WQ3h1R1FIMS1fejZCUkZkTGpRazBUdEpicXR6WHBxUVNtTHZiMm5IRi1XaXhmNnlYRlFHaXpYQkF1TVd3SEVOR3d0dDZoLVdtS3c0TUg0?oc=5",
-          "cat": "Markets"
         }
       ]
     },
@@ -49,43 +49,59 @@
       "question": "Will Bitcoin reach $47,500 in December?",
       "topic": "Markets",
       "url": "https://polymarket.com/event/will-bitcoin-reach-47pt5k-in-december-2026-from-december-14",
-      "yes": 92,
-      "change24h": 19,
-      "vol24h": 160011,
+      "yes": 87,
+      "change24h": -3,
+      "vol24h": 160433,
       "headlines": [
+        {
+          "title": "These Giants are in uncharted territory with meaningful December football",
+          "source": "Yahoo Sports",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQUlpEWjN0akludFo0YnlOUko1dTVXS2pmU2M0NHpjOVpUNHJKTUM3OEsydHZNSFQzOHd4WEF2cWJjZnhrZkdvVzIxUUk1VlNjVDZpc3lHOEZ5SGRVMmRsd3JkTWxaWFc4Rzk0V1h6a1Y4VkZ4dG9DcjFQR3dkUXJRakkzT2R3TENJOXhINXgwd3Y4di00ZS1ORUIxQ0xJWmhY?oc=5",
+          "cat": "NFL"
+        },
         {
           "title": "The Fed Just Raised Rates During a December Sell-Off. History Says What Could Happen in 2027.",
           "source": "The Motley Fool",
           "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOZkFhWkVBUGVUM25hNWNaVE1JZWp4YW05Z2RhbWxJem1FdWlzNmpUZDRnckFSd2lmVEpwcEg1VDhqLVRTUWVPM0dYNjZoWnVzUkwwd1pzVHZPSTJ6MXdYT1JNQWE3Z1JyRjlLMWNIOXd0WGJkbzBCQnF2MjZFWDBJcUFPTndYT3FxelVyU1FRUzR3S2pxVllDQ2NLRGFPSWtNZE1SQ1NCU1Y5bGF2NGdnN3pTZWItcXNpNkJhWXRMU2VaNXByZ3BOcnhCTjk1NFk?oc=5",
           "cat": "Macro"
-        },
-        {
-          "title": "The Fed Just Raised Rates During a December Sell-Off. History Says What Could Happen in 2027.",
-          "source": "Nasdaq",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOUllhQ0VKWHhtMERHUjhLRjdadzZ3NFF3cGc5WVJrNWxrTDZyVXRiSTFFS3Y4T25Qbmo3NGNCUG4zUXhIN0JQUnhUMzYxV1A0N25jakE4MmpMR2Rxa1M2Vk1WQ3h1R1FIMS1fejZCUkZkTGpRazBUdEpicXR6WHBxUVNtTHZiMm5IRi1XaXhmNnlYRlFHaXpYQkF1TVd3SEVOR3d0dDZoLVdtS3c0TUg0?oc=5",
-          "cat": "Markets"
         }
       ]
     },
     {
-      "question": "Will the Fed increase interest rates by 25 bps after the January 2027 meeting?",
-      "topic": "Macro",
-      "url": "https://polymarket.com/event/will-the-fed-increase-interest-rates-by-25-bps-after-the-january-2027-meeting-20260729233815506",
-      "yes": 83,
-      "change24h": 0,
-      "vol24h": 423538,
+      "question": "Will the Chicago Bears win the 2027 NFL league championship?",
+      "topic": "NFL",
+      "url": "https://polymarket.com/event/will-the-chicago-bears-win-the-2027-nfl-league-championship",
+      "yes": 11,
+      "change24h": 2,
+      "vol24h": 7652,
       "headlines": [
         {
-          "title": "The Fed Just Raised Rates During a December Sell-Off. History Says What Could Happen in 2027.",
-          "source": "The Motley Fool",
-          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOZkFhWkVBUGVUM25hNWNaVE1JZWp4YW05Z2RhbWxJem1FdWlzNmpUZDRnckFSd2lmVEpwcEg1VDhqLVRTUWVPM0dYNjZoWnVzUkwwd1pzVHZPSTJ6MXdYT1JNQWE3Z1JyRjlLMWNIOXd0WGJkbzBCQnF2MjZFWDBJcUFPTndYT3FxelVyU1FRUzR3S2pxVllDQ2NLRGFPSWtNZE1SQ1NCU1Y5bGF2NGdnN3pTZWItcXNpNkJhWXRMU2VaNXByZ3BOcnhCTjk1NFk?oc=5",
-          "cat": "Macro"
+          "title": "Bears 14, Bills 9: Bills' drive stalls inside red zone, settle for FG",
+          "source": "Democrat and Chronicle",
+          "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPbDFwN21sU21GS1dLVEtYRnY4dkJvOXg3UGVIdURNOF9RckUweHByOXhZVExmTU1vSUFuRU5ud1V1QmNDTXdJY0RLU1o4d3VZUG15UFRSV2FmRmxNc3RDS3dFNmE4THRNb1ZkTFJJS2U1TTlDM1Y5MzdMZUJBc1V0S0FvVGZNNVc1STQ4SEJFSll2NFJyNlBiYlRQNW15OG5tckJBX3FCcE91LU02N2hvRzNJaUF5c1BFdVd6TVByaTB5bm5EU1NVQjBxUkVFR1JBNUltUkp2QkpDSTZCS0V2Nkt3cXlUSU16?oc=5",
+          "cat": "NFL"
         },
         {
-          "title": "Hot PPI, higher Fed rates? Why a $5 change in a store’s margin matters",
-          "source": "CEO Economy",
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9ZRVdBN3k4Unp1Y1JFcFZhd0ltbHhCZWRYS0VBaFBBOGxnN0Z1RURSRFozbzR5Y0xpWDJxY0pmTjE3VmtwaWFxMGlTOXdRZTdxQVhPd2pqRVRWenNhYkdIRmpFV0x4aHUtYmE0U2hFUFBTUEQteERTOUhB?oc=5",
-          "cat": "Macro"
+          "title": "Bears vs. Bills Live Updates, Score: Caleb Williams Doubles Chicago's Lead",
+          "source": "FOX Sports",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5pemo5RWE0bkNoTjgzSDZhcHU0cFZQb3ZzZ0lvbk5tcDhIVWZFSFJzNl83U2YtUENOVEktUUp2dDhZVndaV3Rzd3JzTE5MdEt4NzBfalI0QjUxQkVsMWhTRHlmampHVHpmYjZxWGduS2ZkYlZsY0tWYURfQTRUZw?oc=5",
+          "cat": "NFL"
+        }
+      ]
+    },
+    {
+      "question": "Will the Seattle Seahawks win the 2027 NFL league championship?",
+      "topic": "NFL",
+      "url": "https://polymarket.com/event/will-the-seattle-seahawks-win-the-2027-nfl-league-championship",
+      "yes": 5,
+      "change24h": -1,
+      "vol24h": 7740,
+      "headlines": [
+        {
+          "title": "‘Greatest on the Field and in the Booth,’ ‘Having Way Too Much Fun’ — NFL Fans React to Tom Brady’s Animated Call of DeVonta Smith’s TD vs. Seahawks",
+          "source": "Yahoo Sports",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPclhZU0x1Qk16QV9RVVVyVlZIa3lybDJ1bl9pLUNDQkl6LWZHbkR2SlFQOHk4VFFsOHg4N0tNMzJ1MWlPN24zYUdPSkttd0VZR1JqTE5rNTlQMFZyeC00Z2VGWFBLcEs4T1pyRlo5RnlZTXpVWUw3Q3ZQYWo3dDlBUXZubW1NeHJzeUZHRw?oc=5",
+          "cat": "NFL"
         }
       ]
     },
@@ -95,73 +111,63 @@
       "url": "https://polymarket.com/event/will-the-fed-decrease-interest-rates-by-25-bps-after-the-january-2027-meeting-20260729233815504",
       "yes": 0,
       "change24h": 0,
-      "vol24h": 154782,
+      "vol24h": 146299,
       "headlines": [
+        {
+          "title": "Fed to Look Beyond Moderation in Preferred Inflation Gauge",
+          "source": "Bloomberg",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPcEhmNDlQY1pEd2xBelRNYkxqSmFuTE91ZU9fVFFlcTNYd3FrNlkxaXNSd0Z4MFpPU3B2ZWlWb1RCcUtFUDBWbklKOVYxNHluVGVQMlR1REowVkxVNEkwZXU5aUNFU0Z6MFF4SExMdERYWUpTNHpUUHd1cG1IbTVodmMyLWxvMVU5emlxSm1CMDFSY1JoajZvTGFJQWJTTHhQWld1c0pJNlZsZ0NXS1E?oc=5",
+          "cat": "Macro"
+        },
         {
           "title": "The Fed Just Raised Rates During a December Sell-Off. History Says What Could Happen in 2027.",
           "source": "The Motley Fool",
           "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOZkFhWkVBUGVUM25hNWNaVE1JZWp4YW05Z2RhbWxJem1FdWlzNmpUZDRnckFSd2lmVEpwcEg1VDhqLVRTUWVPM0dYNjZoWnVzUkwwd1pzVHZPSTJ6MXdYT1JNQWE3Z1JyRjlLMWNIOXd0WGJkbzBCQnF2MjZFWDBJcUFPTndYT3FxelVyU1FRUzR3S2pxVllDQ2NLRGFPSWtNZE1SQ1NCU1Y5bGF2NGdnN3pTZWItcXNpNkJhWXRMU2VaNXByZ3BOcnhCTjk1NFk?oc=5",
           "cat": "Macro"
-        },
-        {
-          "title": "Hot PPI, higher Fed rates? Why a $5 change in a store’s margin matters",
-          "source": "CEO Economy",
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9ZRVdBN3k4Unp1Y1JFcFZhd0ltbHhCZWRYS0VBaFBBOGxnN0Z1RURSRFozbzR5Y0xpWDJxY0pmTjE3VmtwaWFxMGlTOXdRZTdxQVhPd2pqRVRWenNhYkdIRmpFV0x4aHUtYmE0U2hFUFBTUEQteERTOUhB?oc=5",
-          "cat": "Macro"
         }
       ]
     },
     {
-      "question": "Will there be no change in Fed interest rates after the January 2027 meeting?",
+      "question": "Will the Fed increase interest rates by 25 bps after the January 2027 meeting?",
       "topic": "Macro",
-      "url": "https://polymarket.com/event/will-there-be-no-change-in-fed-interest-rates-after-the-january-2027-meeting-20260729233815505",
-      "yes": 16,
+      "url": "https://polymarket.com/event/will-the-fed-increase-interest-rates-by-25-bps-after-the-january-2027-meeting-20260729233815506",
+      "yes": 83,
       "change24h": 0,
-      "vol24h": 102112,
+      "vol24h": 113848,
       "headlines": [
+        {
+          "title": "Fed to Look Beyond Moderation in Preferred Inflation Gauge",
+          "source": "Bloomberg",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPcEhmNDlQY1pEd2xBelRNYkxqSmFuTE91ZU9fVFFlcTNYd3FrNlkxaXNSd0Z4MFpPU3B2ZWlWb1RCcUtFUDBWbklKOVYxNHluVGVQMlR1REowVkxVNEkwZXU5aUNFU0Z6MFF4SExMdERYWUpTNHpUUHd1cG1IbTVodmMyLWxvMVU5emlxSm1CMDFSY1JoajZvTGFJQWJTTHhQWld1c0pJNlZsZ0NXS1E?oc=5",
+          "cat": "Macro"
+        },
         {
           "title": "The Fed Just Raised Rates During a December Sell-Off. History Says What Could Happen in 2027.",
           "source": "The Motley Fool",
           "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOZkFhWkVBUGVUM25hNWNaVE1JZWp4YW05Z2RhbWxJem1FdWlzNmpUZDRnckFSd2lmVEpwcEg1VDhqLVRTUWVPM0dYNjZoWnVzUkwwd1pzVHZPSTJ6MXdYT1JNQWE3Z1JyRjlLMWNIOXd0WGJkbzBCQnF2MjZFWDBJcUFPTndYT3FxelVyU1FRUzR3S2pxVllDQ2NLRGFPSWtNZE1SQ1NCU1Y5bGF2NGdnN3pTZWItcXNpNkJhWXRMU2VaNXByZ3BOcnhCTjk1NFk?oc=5",
           "cat": "Macro"
+        }
+      ]
+    },
+    {
+      "question": "Will the Fed decrease interest rates by 50+ bps after the January 2027 meeting?",
+      "topic": "Macro",
+      "url": "https://polymarket.com/event/will-the-fed-decrease-interest-rates-by-50-bps-after-the-january-2027-meeting-20260729233815503",
+      "yes": 1,
+      "change24h": 0,
+      "vol24h": 61123,
+      "headlines": [
+        {
+          "title": "Fed to Look Beyond Moderation in Preferred Inflation Gauge",
+          "source": "Bloomberg",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPcEhmNDlQY1pEd2xBelRNYkxqSmFuTE91ZU9fVFFlcTNYd3FrNlkxaXNSd0Z4MFpPU3B2ZWlWb1RCcUtFUDBWbklKOVYxNHluVGVQMlR1REowVkxVNEkwZXU5aUNFU0Z6MFF4SExMdERYWUpTNHpUUHd1cG1IbTVodmMyLWxvMVU5emlxSm1CMDFSY1JoajZvTGFJQWJTTHhQWld1c0pJNlZsZ0NXS1E?oc=5",
+          "cat": "Macro"
         },
         {
-          "title": "Hot PPI, higher Fed rates? Why a $5 change in a store’s margin matters",
-          "source": "CEO Economy",
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9ZRVdBN3k4Unp1Y1JFcFZhd0ltbHhCZWRYS0VBaFBBOGxnN0Z1RURSRFozbzR5Y0xpWDJxY0pmTjE3VmtwaWFxMGlTOXdRZTdxQVhPd2pqRVRWenNhYkdIRmpFV0x4aHUtYmE0U2hFUFBTUEQteERTOUhB?oc=5",
+          "title": "The Fed Just Raised Rates During a December Sell-Off. History Says What Could Happen in 2027.",
+          "source": "The Motley Fool",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOZkFhWkVBUGVUM25hNWNaVE1JZWp4YW05Z2RhbWxJem1FdWlzNmpUZDRnckFSd2lmVEpwcEg1VDhqLVRTUWVPM0dYNjZoWnVzUkwwd1pzVHZPSTJ6MXdYT1JNQWE3Z1JyRjlLMWNIOXd0WGJkbzBCQnF2MjZFWDBJcUFPTndYT3FxelVyU1FRUzR3S2pxVllDQ2NLRGFPSWtNZE1SQ1NCU1Y5bGF2NGdnN3pTZWItcXNpNkJhWXRMU2VaNXByZ3BOcnhCTjk1NFk?oc=5",
           "cat": "Macro"
-        }
-      ]
-    },
-    {
-      "question": "Will Denver Nuggets win the 2027 NBA Finals?",
-      "topic": "NBA",
-      "url": "https://polymarket.com/event/will-denver-nuggets-win-the-2027-nba-finals",
-      "yes": 2,
-      "change24h": 0,
-      "vol24h": 82409,
-      "headlines": [
-        {
-          "title": "Rui Hachimura, Derrick Jones Jr., Kris Dunn to make Nuggets debut Sat.",
-          "source": "ESPN",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNTDU3eDg5Tk1DQjNjaEFQRmtON1VCOVZQYS1UTjNJT05TRzFEdDVTZGFFZExLVVY5WEdEWVhGRWNEaEh4aUpLTDcwLUx4Vk9Wc1FnclhGVWJWZmhRQ19KbTNZejZBaXZadThVNVNwTTgtVjZiZXEwU0hWdVl3OXlISlFSS19ZZmJYcHNQUUFPd1dtMGFoZnhwUlNB?oc=5",
-          "cat": "NBA"
-        }
-      ]
-    },
-    {
-      "question": "Will Oklahoma City Thunder win the 2027 NBA Finals?",
-      "topic": "NBA",
-      "url": "https://polymarket.com/event/will-oklahoma-city-thunder-win-the-2027-nba-finals",
-      "yes": 9,
-      "change24h": 0,
-      "vol24h": 25393,
-      "headlines": [
-        {
-          "title": "Thunder Medical Update",
-          "source": "NBA.com",
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5qWl9fS3dsT2xDYzBCX25XUlQ0Qnd1ejQtWXlYdTFWS1A4NFVNQ3pDdDI5dWd6S1VGa0NmWWY3ZTFMSEJ3RElBS3NGQ3JLV0tJUnRDclA5RjFSYThJUUVaYU1Qb1o?oc=5",
-          "cat": "NBA"
         }
       ]
     }
@@ -172,8 +178,17 @@
       "topic": "Markets",
       "url": "https://polymarket.com/event/will-nvidia-acquire-or-acquihire-an-ai-lab-before-2028",
       "yes": 76,
-      "change24h": 4,
+      "change24h": 5,
       "vol24h": 8151,
+      "headlines": []
+    },
+    {
+      "question": "Will Japan Q4 GDP growth (annualized) be between 0.0% and 0.8%?",
+      "topic": "Macro",
+      "url": "https://polymarket.com/event/will-japan-q4-gdp-growth-annualized-be-between-0pt0-and-0pt8",
+      "yes": 32,
+      "change24h": 4,
+      "vol24h": 7277,
       "headlines": []
     }
   ]
