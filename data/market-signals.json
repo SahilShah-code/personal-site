@@ -1,61 +1,13 @@
 {
-  "updated": "2026-12-20T16:26:32.631Z",
+  "updated": "2026-12-20T20:50:38.935Z",
   "withNews": [
-    {
-      "question": "Will NVIDIA close above its Jensen-return close by December 31, 2026?",
-      "topic": "Markets",
-      "url": "https://polymarket.com/event/will-nvidia-close-above-its-jensen-return-close-by-december-31",
-      "yes": 7,
-      "change24h": -14,
-      "vol24h": 8741,
-      "headlines": [
-        {
-          "title": "This December Rally Has One Major Problem (NASDAQ:SOXX)",
-          "source": "Seeking Alpha",
-          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNZkFMRTB2bUxVNDRUUTdCZ0d6YTdTZjVuVDlubkVWTzd6R0VOWmU4eXppLUZFekhtX0ExUHRFTGdoekRDLUNFaU9WRndkYUZTWVZ1NTI4Y0E2MEdBOEQ0elJ4OFJKVkN2a19ReHpyUzd3SWFUa3gtV2FPR2ZUR19NWVdpOXJWWnFFcmc?oc=5",
-          "cat": "Markets"
-        }
-      ]
-    },
-    {
-      "question": "Will Ethereum reach $1,600 in December?",
-      "topic": "Markets",
-      "url": "https://polymarket.com/event/will-ethereum-reach-1600-in-december-2026",
-      "yes": 75,
-      "change24h": -11,
-      "vol24h": 9571,
-      "headlines": [
-        {
-          "title": "This December Rally Has One Major Problem (NASDAQ:SOXX)",
-          "source": "Seeking Alpha",
-          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNZkFMRTB2bUxVNDRUUTdCZ0d6YTdTZjVuVDlubkVWTzd6R0VOWmU4eXppLUZFekhtX0ExUHRFTGdoekRDLUNFaU9WRndkYUZTWVZ1NTI4Y0E2MEdBOEQ0elJ4OFJKVkN2a19ReHpyUzd3SWFUa3gtV2FPR2ZUR19NWVdpOXJWWnFFcmc?oc=5",
-          "cat": "Markets"
-        }
-      ]
-    },
-    {
-      "question": "Will Bitcoin reach $47,500 in December?",
-      "topic": "Markets",
-      "url": "https://polymarket.com/event/will-bitcoin-reach-47pt5k-in-december-2026-from-december-14",
-      "yes": 84,
-      "change24h": -10,
-      "vol24h": 140368,
-      "headlines": [
-        {
-          "title": "This December Rally Has One Major Problem (NASDAQ:SOXX)",
-          "source": "Seeking Alpha",
-          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNZkFMRTB2bUxVNDRUUTdCZ0d6YTdTZjVuVDlubkVWTzd6R0VOWmU4eXppLUZFekhtX0ExUHRFTGdoekRDLUNFaU9WRndkYUZTWVZ1NTI4Y0E2MEdBOEQ0elJ4OFJKVkN2a19ReHpyUzd3SWFUa3gtV2FPR2ZUR19NWVdpOXJWWnFFcmc?oc=5",
-          "cat": "Markets"
-        }
-      ]
-    },
     {
       "question": "Will the Fed increase interest rates by 25 bps after the January 2027 meeting?",
       "topic": "Macro",
       "url": "https://polymarket.com/event/will-the-fed-increase-interest-rates-by-25-bps-after-the-january-2027-meeting-20260729233815506",
-      "yes": 85,
-      "change24h": 2,
-      "vol24h": 143758,
+      "yes": 86,
+      "change24h": 3,
+      "vol24h": 59267,
       "headlines": [
         {
           "title": "Gold, silver prices outlook: US inflation data, Fed signals to keep bullion volatile next week",
@@ -65,25 +17,9 @@
         },
         {
           "title": "Fed to Look Beyond Moderation in Preferred Inflation Gauge",
-          "source": "Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNWVNDclA0QVNqdjJMTGkwUWVpYkJaMlFHeVZoZXozTkhKX045aWhNb1FIRk1UbVVoa3ZMZ1VIbWE3ZnZiNm5sbGVSbVFUcTU3cUpCY3hQZVIxSjRfSVMxb2ZlQlEydXladWE1WDI2bnhOdmVURWMtMGpjQ1ZuX0lHY29LcWRvTDNReGVQeDdrSUgwUC04ZHJPdkFfXzl1OEk5cHFj?oc=5",
+          "source": "Bloomberg",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPcEhmNDlQY1pEd2xBelRNYkxqSmFuTE91ZU9fVFFlcTNYd3FrNlkxaXNSd0Z4MFpPU3B2ZWlWb1RCcUtFUDBWbklKOVYxNHluVGVQMlR1REowVkxVNEkwZXU5aUNFU0Z6MFF4SExMdERYWUpTNHpUUHd1cG1IbTVodmMyLWxvMVU5emlxSm1CMDFSY1JoajZvTGFJQWJTTHhQWld1c0pJNlZsZ0NXS1E?oc=5",
           "cat": "Macro"
-        }
-      ]
-    },
-    {
-      "question": "Will Minnesota Timberwolves win the 2027 NBA Finals?",
-      "topic": "NBA",
-      "url": "https://polymarket.com/event/will-minnesota-timberwolves-win-the-2027-nba-finals",
-      "yes": 10,
-      "change24h": 2,
-      "vol24h": 30033,
-      "headlines": [
-        {
-          "title": "Detroit Lions at Minnesota Vikings best prop bets for Sunday Night Football",
-          "source": "Burlington Free Press",
-          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOMzJOMndzYnc5V3lyR19lVHM1MTVlTjB1Tk8ycHlnSDZkNjZZbWJvZ3Qta0N6TUpKTFZPcGVrOFNPUkVQTTdrSEo0RnZ4dDBJME5mbnIxQUxDdi1qeHJQMEZOWDRWMlFIM2pvRWRZRW1NYWxiWmdRSHVvQ3pvV1JGUjVnUmIxZVRQUzhPMHliUDNvUzB1eHJpVEhWNTJadzNBMHJoZFVhczdTS0ZqNHhzdFBmTnlNeFBPSXlacjgwLTNYR1dDU1RScA?oc=5",
-          "cat": "NFL"
         }
       ]
     },
@@ -93,7 +29,7 @@
       "url": "https://polymarket.com/event/will-there-be-no-change-in-fed-interest-rates-after-the-january-2027-meeting-20260729233815505",
       "yes": 14,
       "change24h": -1,
-      "vol24h": 25477,
+      "vol24h": 30459,
       "headlines": [
         {
           "title": "Gold, silver prices outlook: US inflation data, Fed signals to keep bullion volatile next week",
@@ -103,19 +39,19 @@
         },
         {
           "title": "Fed to Look Beyond Moderation in Preferred Inflation Gauge",
-          "source": "Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNWVNDclA0QVNqdjJMTGkwUWVpYkJaMlFHeVZoZXozTkhKX045aWhNb1FIRk1UbVVoa3ZMZ1VIbWE3ZnZiNm5sbGVSbVFUcTU3cUpCY3hQZVIxSjRfSVMxb2ZlQlEydXladWE1WDI2bnhOdmVURWMtMGpjQ1ZuX0lHY29LcWRvTDNReGVQeDdrSUgwUC04ZHJPdkFfXzl1OEk5cHFj?oc=5",
+          "source": "Bloomberg",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPcEhmNDlQY1pEd2xBelRNYkxqSmFuTE91ZU9fVFFlcTNYd3FrNlkxaXNSd0Z4MFpPU3B2ZWlWb1RCcUtFUDBWbklKOVYxNHluVGVQMlR1REowVkxVNEkwZXU5aUNFU0Z6MFF4SExMdERYWUpTNHpUUHd1cG1IbTVodmMyLWxvMVU5emlxSm1CMDFSY1JoajZvTGFJQWJTTHhQWld1c0pJNlZsZ0NXS1E?oc=5",
           "cat": "Macro"
         }
       ]
     },
     {
-      "question": "Will the Fed decrease interest rates by 25 bps after the January 2027 meeting?",
+      "question": "Will the Fed increase interest rates by 50+ bps after the January 2027 meeting?",
       "topic": "Macro",
-      "url": "https://polymarket.com/event/will-the-fed-decrease-interest-rates-by-25-bps-after-the-january-2027-meeting-20260729233815504",
-      "yes": 0,
+      "url": "https://polymarket.com/event/will-the-fed-increase-interest-rates-by-50-bps-after-the-january-2027-meeting-20260729233815507",
+      "yes": 1,
       "change24h": 0,
-      "vol24h": 132604,
+      "vol24h": 45310,
       "headlines": [
         {
           "title": "Gold, silver prices outlook: US inflation data, Fed signals to keep bullion volatile next week",
@@ -125,28 +61,86 @@
         },
         {
           "title": "Fed to Look Beyond Moderation in Preferred Inflation Gauge",
-          "source": "Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNWVNDclA0QVNqdjJMTGkwUWVpYkJaMlFHeVZoZXozTkhKX045aWhNb1FIRk1UbVVoa3ZMZ1VIbWE3ZnZiNm5sbGVSbVFUcTU3cUpCY3hQZVIxSjRfSVMxb2ZlQlEydXladWE1WDI2bnhOdmVURWMtMGpjQ1ZuX0lHY29LcWRvTDNReGVQeDdrSUgwUC04ZHJPdkFfXzl1OEk5cHFj?oc=5",
+          "source": "Bloomberg",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPcEhmNDlQY1pEd2xBelRNYkxqSmFuTE91ZU9fVFFlcTNYd3FrNlkxaXNSd0Z4MFpPU3B2ZWlWb1RCcUtFUDBWbklKOVYxNHluVGVQMlR1REowVkxVNEkwZXU5aUNFU0Z6MFF4SExMdERYWUpTNHpUUHd1cG1IbTVodmMyLWxvMVU5emlxSm1CMDFSY1JoajZvTGFJQWJTTHhQWld1c0pJNlZsZ0NXS1E?oc=5",
           "cat": "Macro"
         }
       ]
     },
     {
-      "question": "Will Oklahoma City Thunder win the 2027 NBA Finals?",
-      "topic": "NBA",
-      "url": "https://polymarket.com/event/will-oklahoma-city-thunder-win-the-2027-nba-finals",
-      "yes": 9,
+      "question": "Tesla and SpaceX merger officially announced by December 31?",
+      "topic": "Markets",
+      "url": "https://polymarket.com/event/tesla-and-spacex-merger-officially-announced-by-december-31",
+      "yes": 1,
       "change24h": 0,
-      "vol24h": 9387,
+      "vol24h": 35779,
       "headlines": [
         {
-          "title": "Fantasy adds, NBA bets to make for Sunday: Jared McCain to step up for Thunder?",
-          "source": "ESPN",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPWGJNQVpJbDNqQVloa1VqczV5NDZZQ2p2VFllSVpOaHVJZXlBRi0yeXVJanhFQkU0aHhxcXh3QU9yTEVnWjFRTV93VnZEaHNFMXVtUUlqX3pjWXZkWThCU004a2NUUUNuQVd0bnpPbUI0ck5YN2hZMG1VVkdSNTNJdU1NSmNsb0JGejB5VzlyLVAwN1lkQ0QxcFhvc1UySmpoVmFFRGZRMlpZMVk?oc=5",
+          "title": "Dow Jones Futures Due After Market's Best 3 Days Since April 2025; CrowdStrike, Tesla, SpaceX Among 17 Buys",
+          "source": "Investor's Business Daily",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPaF9nRldGbHFMa0lpZldjUXRIeWhwNGViQnpUMG90UlU0cFJTWGFTOXBURXB5QXM2RS12WWhxVktKQTgtR1dXdDNvWnRyOTB1VFJxZXh5eklIWGJqaUkybTdxU251UTBfUmpCNU9GOFpubVdwNk9SUFhtRWlMc2RBcllrMzJhc3JjYU9yVVZGZEtYLTN2Qjl4eTFJeGVJUHpNTVowb0ppLUxkUldCM0VRMXV0ZzNsdw?oc=5",
+          "cat": "Markets"
+        }
+      ]
+    },
+    {
+      "question": "Will Orlando Magic win the 2027 NBA Finals?",
+      "topic": "NBA",
+      "url": "https://polymarket.com/event/will-orlando-magic-win-the-2027-nba-finals",
+      "yes": 1,
+      "change24h": 0,
+      "vol24h": 26548,
+      "headlines": [
+        {
+          "title": "Goga Bitadze to Miss Remainder of the 2026-27 Season | Orlando Magic",
+          "source": "NBA.com",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOc1ViN0tpek1rSjd4WUd3S19wWVdxaXAySnhHdEY3bnBrTXNBUlJPREwtUUFLY3VXMzRVRGNrSTVwanlTdzhVaHNlNFdKd0lLZnlPaDRUXzJOZnZfQzV5VVQ2bHQ4ZkpZN2xxaXhNcnk1WE1pNlluWHZoUm56Z2RITTNsUGtKa1hRcHkyWmRFQ1BqdkkyeE1LbUFR?oc=5",
+          "cat": "NBA"
+        }
+      ]
+    },
+    {
+      "question": "Will the Buffalo Bills win the 2027 NFL league championship?",
+      "topic": "NFL",
+      "url": "https://polymarket.com/event/will-the-buffalo-bills-win-the-2027-nfl-league-championship",
+      "yes": 17,
+      "change24h": 0,
+      "vol24h": 14759,
+      "headlines": [
+        {
+          "title": "Bears PFF grades: Best, worst performers in Week 15 loss vs. Bills",
+          "source": "Yahoo Sports",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQSHZ3VElqZG1wQnFRSVFpdDJtYXlPVUdLVk9UQ2dFb2VHR3AzLUI1cFlkbmwzZGZoUElTUWdyNG5YR0wyaVdFZnhfcUphcFpmdEVRTnhhSnNKQW9IdjRhM0F5eWFnV05TMlJQblM3WFg5akQ2UVJuOTA3al8xM1RjWU0xOWh2ZnM?oc=5",
+          "cat": "NFL"
+        }
+      ]
+    },
+    {
+      "question": "Will San Antonio Spurs win the 2027 NBA Finals?",
+      "topic": "NBA",
+      "url": "https://polymarket.com/event/will-san-antonio-spurs-win-the-2027-nba-finals",
+      "yes": 26,
+      "change24h": 0,
+      "vol24h": 11480,
+      "headlines": [
+        {
+          "title": "Spurs vs. Bucks: How to watch the game, who's starting, who's out",
+          "source": "San Antonio Express-News",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQcjkyX0VDSmR5a21kS2ZzN2tRTWhpSG1QWGV3TGZ2d0k4NHBQc1RubW14SE16eWhEWVc4UDhCY1AtWGtkWklkdkppTXJmbFJWam1HRUEtMjJINVZJeW9NZFlpTHRVM05iVU1vRkVwc1F1emwwVGttVXB0QUN0V0hRVUkzMF9XYlRzUERLM0ZuTldTNTBTYkhPNkc0LU1VcEI3VXc?oc=5",
           "cat": "NBA"
         }
       ]
     }
   ],
-  "moversOnly": []
+  "moversOnly": [
+    {
+      "question": "Bitcoin quantum-resistant upgrade activated by June 30, 2027?",
+      "topic": "Markets",
+      "url": "https://polymarket.com/event/bitcoin-quantum-resistant-upgrade-activated-by-june-30-2027",
+      "yes": 18,
+      "change24h": -8,
+      "vol24h": 12356,
+      "headlines": []
+    }
+  ]
 }
