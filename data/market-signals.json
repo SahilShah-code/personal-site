@@ -1,51 +1,51 @@
 {
-  "updated": "2026-12-20T11:17:59.481Z",
+  "updated": "2026-12-20T16:26:32.631Z",
   "withNews": [
+    {
+      "question": "Will NVIDIA close above its Jensen-return close by December 31, 2026?",
+      "topic": "Markets",
+      "url": "https://polymarket.com/event/will-nvidia-close-above-its-jensen-return-close-by-december-31",
+      "yes": 7,
+      "change24h": -14,
+      "vol24h": 8741,
+      "headlines": [
+        {
+          "title": "This December Rally Has One Major Problem (NASDAQ:SOXX)",
+          "source": "Seeking Alpha",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNZkFMRTB2bUxVNDRUUTdCZ0d6YTdTZjVuVDlubkVWTzd6R0VOWmU4eXppLUZFekhtX0ExUHRFTGdoekRDLUNFaU9WRndkYUZTWVZ1NTI4Y0E2MEdBOEQ0elJ4OFJKVkN2a19ReHpyUzd3SWFUa3gtV2FPR2ZUR19NWVdpOXJWWnFFcmc?oc=5",
+          "cat": "Markets"
+        }
+      ]
+    },
+    {
+      "question": "Will Ethereum reach $1,600 in December?",
+      "topic": "Markets",
+      "url": "https://polymarket.com/event/will-ethereum-reach-1600-in-december-2026",
+      "yes": 75,
+      "change24h": -11,
+      "vol24h": 9571,
+      "headlines": [
+        {
+          "title": "This December Rally Has One Major Problem (NASDAQ:SOXX)",
+          "source": "Seeking Alpha",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNZkFMRTB2bUxVNDRUUTdCZ0d6YTdTZjVuVDlubkVWTzd6R0VOWmU4eXppLUZFekhtX0ExUHRFTGdoekRDLUNFaU9WRndkYUZTWVZ1NTI4Y0E2MEdBOEQ0elJ4OFJKVkN2a19ReHpyUzd3SWFUa3gtV2FPR2ZUR19NWVdpOXJWWnFFcmc?oc=5",
+          "cat": "Markets"
+        }
+      ]
+    },
     {
       "question": "Will Bitcoin reach $47,500 in December?",
       "topic": "Markets",
       "url": "https://polymarket.com/event/will-bitcoin-reach-47pt5k-in-december-2026-from-december-14",
-      "yes": 82,
-      "change24h": -14,
-      "vol24h": 146307,
+      "yes": 84,
+      "change24h": -10,
+      "vol24h": 140368,
       "headlines": [
         {
-          "title": "The Fed Just Raised Rates During a December Sell-Off. History Says What Could Happen in 2027.",
-          "source": "The Motley Fool",
-          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOZkFhWkVBUGVUM25hNWNaVE1JZWp4YW05Z2RhbWxJem1FdWlzNmpUZDRnckFSd2lmVEpwcEg1VDhqLVRTUWVPM0dYNjZoWnVzUkwwd1pzVHZPSTJ6MXdYT1JNQWE3Z1JyRjlLMWNIOXd0WGJkbzBCQnF2MjZFWDBJcUFPTndYT3FxelVyU1FRUzR3S2pxVllDQ2NLRGFPSWtNZE1SQ1NCU1Y5bGF2NGdnN3pTZWItcXNpNkJhWXRMU2VaNXByZ3BOcnhCTjk1NFk?oc=5",
-          "cat": "Macro"
-        }
-      ]
-    },
-    {
-      "question": "Will Bitcoin reach $50,000 in December?",
-      "topic": "Markets",
-      "url": "https://polymarket.com/event/will-bitcoin-reach-50k-in-december-2026-from-december-10",
-      "yes": 48,
-      "change24h": -13,
-      "vol24h": 26269,
-      "headlines": [
-        {
-          "title": "The Fed Just Raised Rates During a December Sell-Off. History Says What Could Happen in 2027.",
-          "source": "The Motley Fool",
-          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOZkFhWkVBUGVUM25hNWNaVE1JZWp4YW05Z2RhbWxJem1FdWlzNmpUZDRnckFSd2lmVEpwcEg1VDhqLVRTUWVPM0dYNjZoWnVzUkwwd1pzVHZPSTJ6MXdYT1JNQWE3Z1JyRjlLMWNIOXd0WGJkbzBCQnF2MjZFWDBJcUFPTndYT3FxelVyU1FRUzR3S2pxVllDQ2NLRGFPSWtNZE1SQ1NCU1Y5bGF2NGdnN3pTZWItcXNpNkJhWXRMU2VaNXByZ3BOcnhCTjk1NFk?oc=5",
-          "cat": "Macro"
-        }
-      ]
-    },
-    {
-      "question": "Will Bitcoin dip to $45,000 in December?",
-      "topic": "Markets",
-      "url": "https://polymarket.com/event/will-bitcoin-dip-to-45k-in-december-2026-from-december-18",
-      "yes": 77,
-      "change24h": 10,
-      "vol24h": 46900,
-      "headlines": [
-        {
-          "title": "The Fed Just Raised Rates During a December Sell-Off. History Says What Could Happen in 2027.",
-          "source": "The Motley Fool",
-          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOZkFhWkVBUGVUM25hNWNaVE1JZWp4YW05Z2RhbWxJem1FdWlzNmpUZDRnckFSd2lmVEpwcEg1VDhqLVRTUWVPM0dYNjZoWnVzUkwwd1pzVHZPSTJ6MXdYT1JNQWE3Z1JyRjlLMWNIOXd0WGJkbzBCQnF2MjZFWDBJcUFPTndYT3FxelVyU1FRUzR3S2pxVllDQ2NLRGFPSWtNZE1SQ1NCU1Y5bGF2NGdnN3pTZWItcXNpNkJhWXRMU2VaNXByZ3BOcnhCTjk1NFk?oc=5",
-          "cat": "Macro"
+          "title": "This December Rally Has One Major Problem (NASDAQ:SOXX)",
+          "source": "Seeking Alpha",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNZkFMRTB2bUxVNDRUUTdCZ0d6YTdTZjVuVDlubkVWTzd6R0VOWmU4eXppLUZFekhtX0ExUHRFTGdoekRDLUNFaU9WRndkYUZTWVZ1NTI4Y0E2MEdBOEQ0elJ4OFJKVkN2a19ReHpyUzd3SWFUa3gtV2FPR2ZUR19NWVdpOXJWWnFFcmc?oc=5",
+          "cat": "Markets"
         }
       ]
     },
@@ -55,19 +55,35 @@
       "url": "https://polymarket.com/event/will-the-fed-increase-interest-rates-by-25-bps-after-the-january-2027-meeting-20260729233815506",
       "yes": 85,
       "change24h": 2,
-      "vol24h": 142484,
+      "vol24h": 143758,
       "headlines": [
         {
-          "title": "Fed to Look Beyond Moderation in Preferred Inflation Gauge",
-          "source": "Bloomberg",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPcEhmNDlQY1pEd2xBelRNYkxqSmFuTE91ZU9fVFFlcTNYd3FrNlkxaXNSd0Z4MFpPU3B2ZWlWb1RCcUtFUDBWbklKOVYxNHluVGVQMlR1REowVkxVNEkwZXU5aUNFU0Z6MFF4SExMdERYWUpTNHpUUHd1cG1IbTVodmMyLWxvMVU5emlxSm1CMDFSY1JoajZvTGFJQWJTTHhQWld1c0pJNlZsZ0NXS1E?oc=5",
+          "title": "Gold, silver prices outlook: US inflation data, Fed signals to keep bullion volatile next week",
+          "source": "The Times of India",
+          "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQQ2NCZHo0UWhmUWxkanRjWXZ2bUpwblpzd0dWUERYcjhDM0dxTzcwRy1LZ1ZRTVVYOWNUaVlCc21tVTZyZ3BmNXExSnFxTjdyUXFhZnE3d3B6VEpFTjNld0F5VEJoNWFkWmxOOWJPajJWTnlYZUJDSGJsazUydlpRVmpya3JZc0M3YXN4eXNmLVc3QzhFdFNyR3Zpa29sR1llZFZmd0tzaC1lbnAwNUlrTy1FTVhNdVFLTG9JZ2E4dl9xQm5WNGtjMEt2dW5wY091aHlHSHR4ckVMVnNJRThwZXd5blJnelRpcndYbmY0eXVGRjBWV0c2SFhOQlU1UFJZa1VnX000V3nSAY4CQVVfeXFMTWg2S19QQmJ3R01OQWpDS09PTUxSZ0JlcDNza0ExNWx1Q0dacURsTVlIRzRmUTFnOFctRHcwZXZMVE1qZmZ6QzVuOHd2OVlScFg0ejNzYzZBN29YOFN6Q3FrTXk1Z1E4WHdVdTRoTE9lNFR2N1dIMGNuSjhpVDEzVmR3cGhkNXFaZTF1U0x0eWoxQVZjb0tCaExrQ2RoVEVGa0lDWUdlUGVtVkdweVhjTmtFYUlZUURZdy1UN1BmcVZ1Ukh4OS1GeGxHQjlZeUticXJzNnJrclU2WU1rT0FQLXN6TDNxUC1WenRxN1hkcjktVVlBeXE4SEdpMEFjSERTTVkzVTNBMy1ta1RidHBR?oc=5",
           "cat": "Macro"
         },
         {
-          "title": "The Fed Just Raised Rates During a December Sell-Off. History Says What Could Happen in 2027.",
-          "source": "The Motley Fool",
-          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOZkFhWkVBUGVUM25hNWNaVE1JZWp4YW05Z2RhbWxJem1FdWlzNmpUZDRnckFSd2lmVEpwcEg1VDhqLVRTUWVPM0dYNjZoWnVzUkwwd1pzVHZPSTJ6MXdYT1JNQWE3Z1JyRjlLMWNIOXd0WGJkbzBCQnF2MjZFWDBJcUFPTndYT3FxelVyU1FRUzR3S2pxVllDQ2NLRGFPSWtNZE1SQ1NCU1Y5bGF2NGdnN3pTZWItcXNpNkJhWXRMU2VaNXByZ3BOcnhCTjk1NFk?oc=5",
+          "title": "Fed to Look Beyond Moderation in Preferred Inflation Gauge",
+          "source": "Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNWVNDclA0QVNqdjJMTGkwUWVpYkJaMlFHeVZoZXozTkhKX045aWhNb1FIRk1UbVVoa3ZMZ1VIbWE3ZnZiNm5sbGVSbVFUcTU3cUpCY3hQZVIxSjRfSVMxb2ZlQlEydXladWE1WDI2bnhOdmVURWMtMGpjQ1ZuX0lHY29LcWRvTDNReGVQeDdrSUgwUC04ZHJPdkFfXzl1OEk5cHFj?oc=5",
           "cat": "Macro"
+        }
+      ]
+    },
+    {
+      "question": "Will Minnesota Timberwolves win the 2027 NBA Finals?",
+      "topic": "NBA",
+      "url": "https://polymarket.com/event/will-minnesota-timberwolves-win-the-2027-nba-finals",
+      "yes": 10,
+      "change24h": 2,
+      "vol24h": 30033,
+      "headlines": [
+        {
+          "title": "Detroit Lions at Minnesota Vikings best prop bets for Sunday Night Football",
+          "source": "Burlington Free Press",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOMzJOMndzYnc5V3lyR19lVHM1MTVlTjB1Tk8ycHlnSDZkNjZZbWJvZ3Qta0N6TUpKTFZPcGVrOFNPUkVQTTdrSEo0RnZ4dDBJME5mbnIxQUxDdi1qeHJQMEZOWDRWMlFIM2pvRWRZRW1NYWxiWmdRSHVvQ3pvV1JGUjVnUmIxZVRQUzhPMHliUDNvUzB1eHJpVEhWNTJadzNBMHJoZFVhczdTS0ZqNHhzdFBmTnlNeFBPSXlacjgwLTNYR1dDU1RScA?oc=5",
+          "cat": "NFL"
         }
       ]
     },
@@ -77,35 +93,19 @@
       "url": "https://polymarket.com/event/will-there-be-no-change-in-fed-interest-rates-after-the-january-2027-meeting-20260729233815505",
       "yes": 14,
       "change24h": -1,
-      "vol24h": 41130,
+      "vol24h": 25477,
       "headlines": [
         {
-          "title": "Fed to Look Beyond Moderation in Preferred Inflation Gauge",
-          "source": "Bloomberg",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPcEhmNDlQY1pEd2xBelRNYkxqSmFuTE91ZU9fVFFlcTNYd3FrNlkxaXNSd0Z4MFpPU3B2ZWlWb1RCcUtFUDBWbklKOVYxNHluVGVQMlR1REowVkxVNEkwZXU5aUNFU0Z6MFF4SExMdERYWUpTNHpUUHd1cG1IbTVodmMyLWxvMVU5emlxSm1CMDFSY1JoajZvTGFJQWJTTHhQWld1c0pJNlZsZ0NXS1E?oc=5",
+          "title": "Gold, silver prices outlook: US inflation data, Fed signals to keep bullion volatile next week",
+          "source": "The Times of India",
+          "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQQ2NCZHo0UWhmUWxkanRjWXZ2bUpwblpzd0dWUERYcjhDM0dxTzcwRy1LZ1ZRTVVYOWNUaVlCc21tVTZyZ3BmNXExSnFxTjdyUXFhZnE3d3B6VEpFTjNld0F5VEJoNWFkWmxOOWJPajJWTnlYZUJDSGJsazUydlpRVmpya3JZc0M3YXN4eXNmLVc3QzhFdFNyR3Zpa29sR1llZFZmd0tzaC1lbnAwNUlrTy1FTVhNdVFLTG9JZ2E4dl9xQm5WNGtjMEt2dW5wY091aHlHSHR4ckVMVnNJRThwZXd5blJnelRpcndYbmY0eXVGRjBWV0c2SFhOQlU1UFJZa1VnX000V3nSAY4CQVVfeXFMTWg2S19QQmJ3R01OQWpDS09PTUxSZ0JlcDNza0ExNWx1Q0dacURsTVlIRzRmUTFnOFctRHcwZXZMVE1qZmZ6QzVuOHd2OVlScFg0ejNzYzZBN29YOFN6Q3FrTXk1Z1E4WHdVdTRoTE9lNFR2N1dIMGNuSjhpVDEzVmR3cGhkNXFaZTF1U0x0eWoxQVZjb0tCaExrQ2RoVEVGa0lDWUdlUGVtVkdweVhjTmtFYUlZUURZdy1UN1BmcVZ1Ukh4OS1GeGxHQjlZeUticXJzNnJrclU2WU1rT0FQLXN6TDNxUC1WenRxN1hkcjktVVlBeXE4SEdpMEFjSERTTVkzVTNBMy1ta1RidHBR?oc=5",
           "cat": "Macro"
         },
         {
-          "title": "The Fed Just Raised Rates During a December Sell-Off. History Says What Could Happen in 2027.",
-          "source": "The Motley Fool",
-          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOZkFhWkVBUGVUM25hNWNaVE1JZWp4YW05Z2RhbWxJem1FdWlzNmpUZDRnckFSd2lmVEpwcEg1VDhqLVRTUWVPM0dYNjZoWnVzUkwwd1pzVHZPSTJ6MXdYT1JNQWE3Z1JyRjlLMWNIOXd0WGJkbzBCQnF2MjZFWDBJcUFPTndYT3FxelVyU1FRUzR3S2pxVllDQ2NLRGFPSWtNZE1SQ1NCU1Y5bGF2NGdnN3pTZWItcXNpNkJhWXRMU2VaNXByZ3BOcnhCTjk1NFk?oc=5",
+          "title": "Fed to Look Beyond Moderation in Preferred Inflation Gauge",
+          "source": "Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNWVNDclA0QVNqdjJMTGkwUWVpYkJaMlFHeVZoZXozTkhKX045aWhNb1FIRk1UbVVoa3ZMZ1VIbWE3ZnZiNm5sbGVSbVFUcTU3cUpCY3hQZVIxSjRfSVMxb2ZlQlEydXladWE1WDI2bnhOdmVURWMtMGpjQ1ZuX0lHY29LcWRvTDNReGVQeDdrSUgwUC04ZHJPdkFfXzl1OEk5cHFj?oc=5",
           "cat": "Macro"
-        }
-      ]
-    },
-    {
-      "question": "Will Los Angeles Lakers win the 2027 NBA Finals?",
-      "topic": "NBA",
-      "url": "https://polymarket.com/event/will-los-angeles-lakers-win-the-2027-nba-finals",
-      "yes": 5,
-      "change24h": 1,
-      "vol24h": 10429,
-      "headlines": [
-        {
-          "title": "‘Better Player Than (Nikola) Jokić in 2027,’ ‘Worth Every Penny’ — NBA Fans React After Austin Reaves Leads Luka Dončić-Less Lakers Past Nuggets",
-          "source": "Yahoo Sports",
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNOHk3T1ZTVDFPOGc5WjNGQlBBWWR2UVBMTzlaalczeVFveW9wcVp0MFdaMDNGa1UwaHhLd1E5czY1X1FjWXEwc1d4cndRTzl4X0VsbmhUeEREcDdZbE5fdFNuUlV4cWNRMDljMENhd2QwRnMwVlJDMG05b1p3ZW5CbFlRX3pPT2NFbjRB?oc=5",
-          "cat": "NBA"
         }
       ]
     },
@@ -115,82 +115,38 @@
       "url": "https://polymarket.com/event/will-the-fed-decrease-interest-rates-by-25-bps-after-the-january-2027-meeting-20260729233815504",
       "yes": 0,
       "change24h": 0,
-      "vol24h": 160673,
+      "vol24h": 132604,
       "headlines": [
         {
-          "title": "Fed to Look Beyond Moderation in Preferred Inflation Gauge",
-          "source": "Bloomberg",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPcEhmNDlQY1pEd2xBelRNYkxqSmFuTE91ZU9fVFFlcTNYd3FrNlkxaXNSd0Z4MFpPU3B2ZWlWb1RCcUtFUDBWbklKOVYxNHluVGVQMlR1REowVkxVNEkwZXU5aUNFU0Z6MFF4SExMdERYWUpTNHpUUHd1cG1IbTVodmMyLWxvMVU5emlxSm1CMDFSY1JoajZvTGFJQWJTTHhQWld1c0pJNlZsZ0NXS1E?oc=5",
+          "title": "Gold, silver prices outlook: US inflation data, Fed signals to keep bullion volatile next week",
+          "source": "The Times of India",
+          "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQQ2NCZHo0UWhmUWxkanRjWXZ2bUpwblpzd0dWUERYcjhDM0dxTzcwRy1LZ1ZRTVVYOWNUaVlCc21tVTZyZ3BmNXExSnFxTjdyUXFhZnE3d3B6VEpFTjNld0F5VEJoNWFkWmxOOWJPajJWTnlYZUJDSGJsazUydlpRVmpya3JZc0M3YXN4eXNmLVc3QzhFdFNyR3Zpa29sR1llZFZmd0tzaC1lbnAwNUlrTy1FTVhNdVFLTG9JZ2E4dl9xQm5WNGtjMEt2dW5wY091aHlHSHR4ckVMVnNJRThwZXd5blJnelRpcndYbmY0eXVGRjBWV0c2SFhOQlU1UFJZa1VnX000V3nSAY4CQVVfeXFMTWg2S19QQmJ3R01OQWpDS09PTUxSZ0JlcDNza0ExNWx1Q0dacURsTVlIRzRmUTFnOFctRHcwZXZMVE1qZmZ6QzVuOHd2OVlScFg0ejNzYzZBN29YOFN6Q3FrTXk1Z1E4WHdVdTRoTE9lNFR2N1dIMGNuSjhpVDEzVmR3cGhkNXFaZTF1U0x0eWoxQVZjb0tCaExrQ2RoVEVGa0lDWUdlUGVtVkdweVhjTmtFYUlZUURZdy1UN1BmcVZ1Ukh4OS1GeGxHQjlZeUticXJzNnJrclU2WU1rT0FQLXN6TDNxUC1WenRxN1hkcjktVVlBeXE4SEdpMEFjSERTTVkzVTNBMy1ta1RidHBR?oc=5",
           "cat": "Macro"
         },
         {
-          "title": "The Fed Just Raised Rates During a December Sell-Off. History Says What Could Happen in 2027.",
-          "source": "The Motley Fool",
-          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOZkFhWkVBUGVUM25hNWNaVE1JZWp4YW05Z2RhbWxJem1FdWlzNmpUZDRnckFSd2lmVEpwcEg1VDhqLVRTUWVPM0dYNjZoWnVzUkwwd1pzVHZPSTJ6MXdYT1JNQWE3Z1JyRjlLMWNIOXd0WGJkbzBCQnF2MjZFWDBJcUFPTndYT3FxelVyU1FRUzR3S2pxVllDQ2NLRGFPSWtNZE1SQ1NCU1Y5bGF2NGdnN3pTZWItcXNpNkJhWXRMU2VaNXByZ3BOcnhCTjk1NFk?oc=5",
+          "title": "Fed to Look Beyond Moderation in Preferred Inflation Gauge",
+          "source": "Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNWVNDclA0QVNqdjJMTGkwUWVpYkJaMlFHeVZoZXozTkhKX045aWhNb1FIRk1UbVVoa3ZMZ1VIbWE3ZnZiNm5sbGVSbVFUcTU3cUpCY3hQZVIxSjRfSVMxb2ZlQlEydXladWE1WDI2bnhOdmVURWMtMGpjQ1ZuX0lHY29LcWRvTDNReGVQeDdrSUgwUC04ZHJPdkFfXzl1OEk5cHFj?oc=5",
           "cat": "Macro"
         }
       ]
     },
     {
-      "question": "Will Chicago Bulls win the 2027 NBA Finals?",
+      "question": "Will Oklahoma City Thunder win the 2027 NBA Finals?",
       "topic": "NBA",
-      "url": "https://polymarket.com/event/will-chicago-bulls-win-the-2027-nba-finals",
-      "yes": 0,
+      "url": "https://polymarket.com/event/will-oklahoma-city-thunder-win-the-2027-nba-finals",
+      "yes": 9,
       "change24h": 0,
-      "vol24h": 97823,
+      "vol24h": 9387,
       "headlines": [
         {
-          "title": "Flagg scores season-high 48 in final game as a teen, leading the Mavericks over the Bulls 128-107",
-          "source": "CT Insider",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNRE5QYnpXNGhlTXJuRlVsUWY3dkgxWUVzaUlfSkVfbW0xQXFPeVFnVnJmdFdzTFk1SVJlSXRHcTVidUdxWVdwSkpVU3FySkdsSTFQaVNuYklrRFpRazV3REoyUWU0M0Y3QndaZmR5TzQxTThvY1dLcVdSQm9Gd3Mwa0pqNThtd05VQjRyN2JfcVl2QVEwSWdTeXZodzhscFdlalE?oc=5",
-          "cat": "NBA"
-        }
-      ]
-    },
-    {
-      "question": "Will Boston Celtics win the 2027 NBA Finals?",
-      "topic": "NBA",
-      "url": "https://polymarket.com/event/will-boston-celtics-win-the-2027-nba-finals",
-      "yes": 13,
-      "change24h": 0,
-      "vol24h": 32502,
-      "headlines": [
-        {
-          "title": "Today in Boston Celtics history: Pierce goes for 42; Bird scores 40, Mariaschin passes",
-          "source": "Yahoo Sports",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNaEo4OTgwR3ZrUG5kalpGQzNiNWRlOE5zcVdSdHBXRlhRRlZPd0VLOGV1Yl9UTlZNOTM3cnhhOEhsa2FZcmdwY0hSU1hlSDNNTUtUeExDZE4tTXNObDZXX050d3EyMVo5SUIyWDk5VW9ETHV3aGtaTy1zTFNMTWMzLXV5MnpmZ0ZrS2xKWWxaRlUwZw?oc=5",
+          "title": "Fantasy adds, NBA bets to make for Sunday: Jared McCain to step up for Thunder?",
+          "source": "ESPN",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPWGJNQVpJbDNqQVloa1VqczV5NDZZQ2p2VFllSVpOaHVJZXlBRi0yeXVJanhFQkU0aHhxcXh3QU9yTEVnWjFRTV93VnZEaHNFMXVtUUlqX3pjWXZkWThCU004a2NUUUNuQVd0bnpPbUI0ck5YN2hZMG1VVkdSNTNJdU1NSmNsb0JGejB5VzlyLVAwN1lkQ0QxcFhvc1UySmpoVmFFRGZRMlpZMVk?oc=5",
           "cat": "NBA"
         }
       ]
     }
   ],
-  "moversOnly": [
-    {
-      "question": "ICC Cricket World Cup Qualifiers Playoff: Namibia vs UAE",
-      "topic": "World Cup",
-      "url": "https://polymarket.com/event/crint-nam-are-2026-12-19",
-      "yes": 0,
-      "change24h": -62,
-      "vol24h": 50647,
-      "headlines": []
-    },
-    {
-      "question": "ICC Cricket World Cup Qualifiers Playoff: Italy vs Jersey",
-      "topic": "World Cup",
-      "url": "https://polymarket.com/event/crint-ita-jer-2026-12-19",
-      "yes": 0,
-      "change24h": -58,
-      "vol24h": 60192,
-      "headlines": []
-    },
-    {
-      "question": "Will Japan Q4 GDP growth (annualized) be between 0.0% and 0.8%?",
-      "topic": "Macro",
-      "url": "https://polymarket.com/event/will-japan-q4-gdp-growth-annualized-be-between-0pt0-and-0pt8",
-      "yes": 28,
-      "change24h": -6,
-      "vol24h": 8045,
-      "headlines": []
-    }
-  ]
+  "moversOnly": []
 }
