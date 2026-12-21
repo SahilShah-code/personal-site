@@ -1,13 +1,61 @@
 {
-  "updated": "2026-12-21T13:41:41.278Z",
+  "updated": "2026-12-21T23:52:53.710Z",
   "withNews": [
+    {
+      "question": "Will Ethereum reach $1,600 in December?",
+      "topic": "Markets",
+      "url": "https://polymarket.com/event/will-ethereum-reach-1600-in-december-2026",
+      "yes": 49,
+      "change24h": -28,
+      "vol24h": 11399,
+      "headlines": [
+        {
+          "title": "A Fourth Straight Gain Erases the S&P 500’s December Loss as Megacaps Take the Lead",
+          "source": "RealMoney Pro",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNVlVzY29xWGNjV1NldGVhVUdBZURoSE5UY1JzVllXMWpWNHU2S01Udl9NWDdpZS1lVDNBYXBuX1dmYXZxYjQwTExCUm42MVc4R3NZUTJHeEVhRmRBdm9adU5qelhPRWlNNFJoWUoweV9mTWpWcTFzRlYzU2VzLU1RY0tVdW4welhxZEtjX1RhRzBmSlNpUTV0ck5iWkRNR1VUYzBJbUROb3VXSVdyQ0M2UmdiMW1WN3hUV0ZUTC1tZFltUEE?oc=5",
+          "cat": "Markets"
+        }
+      ]
+    },
+    {
+      "question": "Will Bitcoin reach $47,500 in December?",
+      "topic": "Markets",
+      "url": "https://polymarket.com/event/will-bitcoin-reach-47pt5k-in-december-2026-from-december-14",
+      "yes": 58,
+      "change24h": -26,
+      "vol24h": 120252,
+      "headlines": [
+        {
+          "title": "A Fourth Straight Gain Erases the S&P 500’s December Loss as Megacaps Take the Lead",
+          "source": "RealMoney Pro",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNVlVzY29xWGNjV1NldGVhVUdBZURoSE5UY1JzVllXMWpWNHU2S01Udl9NWDdpZS1lVDNBYXBuX1dmYXZxYjQwTExCUm42MVc4R3NZUTJHeEVhRmRBdm9adU5qelhPRWlNNFJoWUoweV9mTWpWcTFzRlYzU2VzLU1RY0tVdW4welhxZEtjX1RhRzBmSlNpUTV0ck5iWkRNR1VUYzBJbUROb3VXSVdyQ0M2UmdiMW1WN3hUV0ZUTC1tZFltUEE?oc=5",
+          "cat": "Markets"
+        }
+      ]
+    },
+    {
+      "question": "Will Bitcoin reach $50,000 in December?",
+      "topic": "Markets",
+      "url": "https://polymarket.com/event/will-bitcoin-reach-50k-in-december-2026-from-december-10",
+      "yes": 27,
+      "change24h": -23,
+      "vol24h": 27392,
+      "headlines": [
+        {
+          "title": "A Fourth Straight Gain Erases the S&P 500’s December Loss as Megacaps Take the Lead",
+          "source": "RealMoney Pro",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNVlVzY29xWGNjV1NldGVhVUdBZURoSE5UY1JzVllXMWpWNHU2S01Udl9NWDdpZS1lVDNBYXBuX1dmYXZxYjQwTExCUm42MVc4R3NZUTJHeEVhRmRBdm9adU5qelhPRWlNNFJoWUoweV9mTWpWcTFzRlYzU2VzLU1RY0tVdW4welhxZEtjX1RhRzBmSlNpUTV0ck5iWkRNR1VUYzBJbUROb3VXSVdyQ0M2UmdiMW1WN3hUV0ZUTC1tZFltUEE?oc=5",
+          "cat": "Markets"
+        }
+      ]
+    },
     {
       "question": "Will the Fed's upper bound reach 5.0% or higher in 2027?",
       "topic": "Macro",
       "url": "https://polymarket.com/event/will-the-feds-upper-bound-reach-5pt0-or-higher-in-2027",
-      "yes": 26,
-      "change24h": -9,
-      "vol24h": 8064,
+      "yes": 32,
+      "change24h": 10,
+      "vol24h": 8127,
       "headlines": [
         {
           "title": "Fate of Fed's rate-projection chart uncertain as Warsh retools public communications",
@@ -16,177 +64,104 @@
           "cat": "Macro"
         },
         {
-          "title": "[Correspondent's Column] U.S. Fed's 2% Inflation-Targeting Regime Comes Under Scrutiny",
-          "source": "매일경제",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1YSHpNXzJ0djF6YzFRZ0xfZkZaczNKOHpnMF9fSjI4dGxCTkVTaWZrRWFTWVNTd2owbTlQWUZKLVhyVTBiWHR5LXFlYkhZcVVJdTFuQkV3?oc=5",
+          "title": "The Fed's favorite inflation number comes out two days before Christmas. What a 3.3% reading would mean fo",
+          "source": "The Economic Times",
+          "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxPRGJVc1N0OWJ5OHBUNmlTVDJTSnlOeHkxYzNLUXFYMW9WLUMtZDc4SGtQdl9fYXA2aTQ4U1dTXzZFbms2Sk5JRHFQYlRzSVUwZHZKQXpCZk5uZnJFWm9xX2o1WGd2MlptWGRMdnd5M1l3bEpVVk9PdlMyeThlYWRSaXMxWExRV0djWXRQblJPbTJyZWU3UUdaTG9yRDVVVG42eWRUSGNFYloxcFpmYmhQb3FuQktjZ1pFT291X0syUDhESkdnZlVlU3VQQmF1Zkowem5WenVNN2lZQzNEa255V2MxMjBzVk1BOUlSMFVQUkthbkhYWDI0VWJrU2g2SGtzaGxYbVJmQl9XeDB0bUZJWmx2UVRJRFhXN0x0Vk5R0gGjAkFVX3lxTE9KaG10NlFwR0VNZWFWUDUzc3Y0TTN1Z1B6V1FjdlpGSGw1aGp0dFdremM3bDRxNEF6NDVmWThNU1RKTHlMTUlxMUtpRWI1X0gtak9LR1F5cjZiUkh3WjNXT1VHZ1k3Vmp2V2RtenB4RHV2ZWphRmJBM1hfX2N5V3NaQzFUaHUxcHZQcDFlaENSSmJjQm0tT1FERm94QkhKTmZ3amlxSVNfenpvc214Ni1JQnZqbnhtMV9lTGxzZlhRdnQ1cWVGRFNGcWluRGJSbEdhTThNaF81OXYyUmtTeUd4eUpFdS1xOWFySTh4X19lTFdTREZfWmVkSE1lQTI4MEd0LVBtYVBJQnVXNE04ZHphYko0anNkRUlLcUthdkdTQmNDZw?oc=5",
           "cat": "Macro"
         }
       ]
     },
     {
-      "question": "Will the Minnesota Vikings win the 2027 NFL league championship?",
-      "topic": "NFL",
-      "url": "https://polymarket.com/event/will-the-minnesota-vikings-win-the-2027-nfl-league-championship",
-      "yes": 3,
-      "change24h": -2,
-      "vol24h": 10627,
+      "question": "Will the Fed increase interest rates by 25 bps after the June 2027 meeting?",
+      "topic": "Macro",
+      "url": "https://polymarket.com/event/will-the-fed-increase-interest-rates-by-25-bps-after-the-june-2027-meeting",
+      "yes": 32,
+      "change24h": 8,
+      "vol24h": 13171,
       "headlines": [
         {
-          "title": "“Time For Kirk Cousins To Be A Full-Time Family Man”: Fox Radio Host Throws Shade At Vikings QB After 2-INT Performance vs. Lions",
+          "title": "What the Fed will be watching in this week's inflation report",
+          "source": "www.marketplace.org",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOS3pTU2N2ajQtOHRvb2ZjVlNJa2FhLUVmUGQyQUlKakdOVWt2STltb0FNX2x6UUpYWmJPY2hjeEpBLUV3SXlVdDlHU2kxcnJlS1QyVUg1TTRId2c2VHdtemFVeUNlbWhRTVhVNVFjU0ZBdHRFdFlOUWtsMXdpY29jVlA0dnNhN2UzZlNuaTh3Z3dWSTVfSkl5LQ?oc=5",
+          "cat": "Macro"
+        },
+        {
+          "title": "PCE Inflation Report: Prices May Have Stopped Rising in November. The Fed Might Hike Anyway",
+          "source": "24/7 Wall St.",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxONngzUWprZFVjSVBXWG1aS2NUN0Y1OTMzSnNDSkx1dWdnUmNsVk5qeEc4SHFnREJBbnFYLXZheWRLNTNIVUdScXNVSDRfY2pHck9LMFdNbzNYMGZLSWJDSGlDWk53Zm5UejJ6UmViQk5NMHpPd1NjSVRsbzBSdzlybkE0M0MzRFpGZ21QTk9SSnlwOUtwYXROeTZPeU02UHpOYU1HU0RVc2JLYlVRSzVvZF9ZbmFuMl9LcU0zMTkxSXZCUURrT3Z3Sk1MSnZQQQ?oc=5",
+          "cat": "Macro"
+        }
+      ]
+    },
+    {
+      "question": "Will the Fed increase interest rates by 25 bps after the March 2027 meeting?",
+      "topic": "Macro",
+      "url": "https://polymarket.com/event/will-the-fed-increase-interest-rates-by-25-bps-after-the-march-2027-meeting",
+      "yes": 61,
+      "change24h": 3,
+      "vol24h": 9854,
+      "headlines": [
+        {
+          "title": "What the Fed will be watching in this week's inflation report",
+          "source": "www.marketplace.org",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOS3pTU2N2ajQtOHRvb2ZjVlNJa2FhLUVmUGQyQUlKakdOVWt2STltb0FNX2x6UUpYWmJPY2hjeEpBLUV3SXlVdDlHU2kxcnJlS1QyVUg1TTRId2c2VHdtemFVeUNlbWhRTVhVNVFjU0ZBdHRFdFlOUWtsMXdpY29jVlA0dnNhN2UzZlNuaTh3Z3dWSTVfSkl5LQ?oc=5",
+          "cat": "Macro"
+        },
+        {
+          "title": "PCE Inflation Report: Prices May Have Stopped Rising in November. The Fed Might Hike Anyway",
+          "source": "24/7 Wall St.",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxONngzUWprZFVjSVBXWG1aS2NUN0Y1OTMzSnNDSkx1dWdnUmNsVk5qeEc4SHFnREJBbnFYLXZheWRLNTNIVUdScXNVSDRfY2pHck9LMFdNbzNYMGZLSWJDSGlDWk53Zm5UejJ6UmViQk5NMHpPd1NjSVRsbzBSdzlybkE0M0MzRFpGZ21QTk9SSnlwOUtwYXROeTZPeU02UHpOYU1HU0RVc2JLYlVRSzVvZF9ZbmFuMl9LcU0zMTkxSXZCUURrT3Z3Sk1MSnZQQQ?oc=5",
+          "cat": "Macro"
+        }
+      ]
+    },
+    {
+      "question": "Will the Kansas City Chiefs win the 2027 NFL league championship?",
+      "topic": "NFL",
+      "url": "https://polymarket.com/event/will-the-kansas-city-chiefs-win-the-2027-nfl-league-championship",
+      "yes": 8,
+      "change24h": 0,
+      "vol24h": 17596,
+      "headlines": [
+        {
+          "title": "NFL DFS, Chiefs vs. Patriots: Top daily Fantasy picks, lineup advice for 'Monday Night Football'",
+          "source": "CBS Sports",
+          "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNOTRYY2JhVjFLSGhLVm12VUc4a2kyeTBuYXFqOGpRQUZNTC1MLVNGYl9oeWZYOXdoU19wQmVRcGlFVlJKUHdWQTlHZ2J0RU50b1k5UFRkZG52LWVDQ1ZGV2xIUnlxaloxanJrNndVbnBPcWd6NG9GVGU5Yy0zbk1Ka0UwZ0F5enpOU1E5VzY1Tkd0M0QxSTNWcVI4STd1T1NnZHpsbXdfT21mcDJycHRTbHhZVTFXU2hzczI4aVZINXRDWl9HajQ5RVQ2Y21iUDlfdmlJeTk0cEUwd0JxdXVfdHFwQnpJNXpTSVE?oc=5",
+          "cat": "NFL"
+        },
+        {
+          "title": "Patriots vs. Chiefs live updates, inactives, where to watch: Tommy DeVito active for Week 15 'Monday Night Football' showdown with Patrick Mahomes",
           "source": "Yahoo Sports",
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNZ2k1T3duX3dwNlFhcF8yY2lRX2EtWXBYclJtcXJ2NldtLVJxdjllSkdiNlB3aHhicE9BYndydmRKTl9lUmFONzlLZWJzT3VyTEVYS3B2LU83alJFekx6QjBuN0Y4cTlWM3g3ajVlRFJMeFhIWmlxWmw5dG9xUlc0dGkyd0xCX28?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPRk50ZHF1ZEJjcnYtOHYzMkpQcDYwcmVpcGNpbDd0NndXZEptbGQ2OGhCWjBXQ05rSHF3SHhkMVhnQXllLWRUQ1YwUlZHYzFzVDZHVDFuTGZYN2pTWWU3OHZHN2dTZmQzUVU0N191czB6dHlwSG0yR056ZlZCbjFacW1wbGsxTkRXQmNBeExGWHljT2NLRHowZEZhQndlajg2MmdEVnJKdFZjcTNPRGZ3c3NjaV94UEpfc2dIUHRjUF8yb2RXZGhNdlBn?oc=5",
           "cat": "NFL"
         }
       ]
     },
     {
-      "question": "Will the Fed increase interest rates by 50+ bps after the January 2027 meeting?",
-      "topic": "Macro",
-      "url": "https://polymarket.com/event/will-the-fed-increase-interest-rates-by-50-bps-after-the-january-2027-meeting-20260729233815507",
+      "question": "Will the New York Giants win the 2027 NFL league championship?",
+      "topic": "NFL",
+      "url": "https://polymarket.com/event/will-the-new-york-giants-win-the-2027-nfl-league-championship",
       "yes": 1,
       "change24h": 0,
-      "vol24h": 78606,
+      "vol24h": 7870,
       "headlines": [
         {
-          "title": "Bond Traders Look Beyond Holidays And Expect Testing January",
-          "source": "Bloomberg.com",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNaThlMndCTE8yR09HUGF5QmV0NlF4TnlXNENRY1JzY0NyUWZ6aVplZXZkY2lkeGYtdzZLSE01eXBjbGtyMUJXWmdRZF9UeENoREJhX3IwaHZKVWNHM2hiOGR5ZmtuTWw2ZmxxajdfU0pFbE1tYU1oamc3anJGQ0hpV1dlc3JzVjhJR0ZDT1JlUjZoRjZKRFpEWTUtS2tLRDFwcnhreEQ3UDdLcEh3eHFQNjNR?oc=5",
-          "cat": "Macro"
-        },
-        {
-          "title": "US Stock Market Today: S&P 500 Futures Edge Higher On Fed Path And Inflation Test",
-          "source": "Simply Wall St",
-          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNcDZSVlJoUXJ6MGF6ZTJmTzRKa3lmVUh4TVpMLVFCUXNWMUpBVWhhbVI0TTRIQ3FGa01ORW5OX0JTX2E4dUZmNk5qckhHUUljUFB1R0h4WTg5Y0h4a1FjSTBHTnZGZ0FPamV2a3FXMGRtQ0tlOG9Ea0l1X0M2emRwajNibnlUaURfZHNsN1piNm9LMHBTRjlPdzUySUg3RWhxUnhQRGphbm1TRmNIczRuMWxLc1RJU2hidDgyR0pNWVZWVG1mMUNHbNIBzgFBVV95cUxPVFhfeUNTSnBSSmJoTW9nNF9lQy0ycURubERXT0lJNVhCZzI3em1jdUFoUGxMQ29LT3IzQUpIclRhQ1g0c3NMMEpTSDlNYlI0SWl4MjlVTXc3SFpOd2pvR2wxcjZpbGdrQ1hBOWR1d3FLcHd2Tm5ndWY3Z2tFeWt4elZYMHVlUExWeVpvVFBycWFpV2ZOSzJBMGtuZGZBQVFBeDZTcFZpSDRXNHMyMTJDbVRxQ1pzSUdrV090ZXQ3S0ljRlJsTjYzWVpxTmFmQQ?oc=5",
+          "title": "New York Stocks Rise Four Days Straight as S&P 500 Surges 6.6%",
+          "source": "조선일보",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQWlBmSmRMVG1qdDlGOWYxTklxSDNPVDN3UXFjX1JXZVF5UUJSaGt1NzU4YkQyZlh0b1Nxb3plcjlnUXZVMU14dEZTY1JUZjlvVVNUUzM5TGxGQTFXV2Nrd19kYzBaeW11elpoRkxZSXNkNWw0alMyenRTNXY4VDRlUlVIRkJCbEtJNWllMnR3?oc=5",
           "cat": "Markets"
-        }
-      ]
-    },
-    {
-      "question": "Will the Fed increase interest rates by 25 bps after the January 2027 meeting?",
-      "topic": "Macro",
-      "url": "https://polymarket.com/event/will-the-fed-increase-interest-rates-by-25-bps-after-the-january-2027-meeting-20260729233815506",
-      "yes": 85,
-      "change24h": 0,
-      "vol24h": 69938,
-      "headlines": [
-        {
-          "title": "Bond Traders Look Beyond Holidays And Expect Testing January",
-          "source": "Bloomberg.com",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNaThlMndCTE8yR09HUGF5QmV0NlF4TnlXNENRY1JzY0NyUWZ6aVplZXZkY2lkeGYtdzZLSE01eXBjbGtyMUJXWmdRZF9UeENoREJhX3IwaHZKVWNHM2hiOGR5ZmtuTWw2ZmxxajdfU0pFbE1tYU1oamc3anJGQ0hpV1dlc3JzVjhJR0ZDT1JlUjZoRjZKRFpEWTUtS2tLRDFwcnhreEQ3UDdLcEh3eHFQNjNR?oc=5",
-          "cat": "Macro"
-        },
-        {
-          "title": "US Stock Market Today: S&P 500 Futures Edge Higher On Fed Path And Inflation Test",
-          "source": "Simply Wall St",
-          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNcDZSVlJoUXJ6MGF6ZTJmTzRKa3lmVUh4TVpMLVFCUXNWMUpBVWhhbVI0TTRIQ3FGa01ORW5OX0JTX2E4dUZmNk5qckhHUUljUFB1R0h4WTg5Y0h4a1FjSTBHTnZGZ0FPamV2a3FXMGRtQ0tlOG9Ea0l1X0M2emRwajNibnlUaURfZHNsN1piNm9LMHBTRjlPdzUySUg3RWhxUnhQRGphbm1TRmNIczRuMWxLc1RJU2hidDgyR0pNWVZWVG1mMUNHbNIBzgFBVV95cUxPVFhfeUNTSnBSSmJoTW9nNF9lQy0ycURubERXT0lJNVhCZzI3em1jdUFoUGxMQ29LT3IzQUpIclRhQ1g0c3NMMEpTSDlNYlI0SWl4MjlVTXc3SFpOd2pvR2wxcjZpbGdrQ1hBOWR1d3FLcHd2Tm5ndWY3Z2tFeWt4elZYMHVlUExWeVpvVFBycWFpV2ZOSzJBMGtuZGZBQVFBeDZTcFZpSDRXNHMyMTJDbVRxQ1pzSUdrV090ZXQ3S0ljRlJsTjYzWVpxTmFmQQ?oc=5",
-          "cat": "Markets"
-        }
-      ]
-    },
-    {
-      "question": "Will the Detroit Lions win the 2027 NFL league championship?",
-      "topic": "NFL",
-      "url": "https://polymarket.com/event/will-the-detroit-lions-win-the-2027-nfl-league-championship",
-      "yes": 5,
-      "change24h": 0,
-      "vol24h": 42279,
-      "headlines": [
-        {
-          "title": "“Time For Kirk Cousins To Be A Full-Time Family Man”: Fox Radio Host Throws Shade At Vikings QB After 2-INT Performance vs. Lions",
-          "source": "Yahoo Sports",
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNZ2k1T3duX3dwNlFhcF8yY2lRX2EtWXBYclJtcXJ2NldtLVJxdjllSkdiNlB3aHhicE9BYndydmRKTl9lUmFONzlLZWJzT3VyTEVYS3B2LU83alJFekx6QjBuN0Y4cTlWM3g3ajVlRFJMeFhIWmlxWmw5dG9xUlc0dGkyd0xCX28?oc=5",
-          "cat": "NFL"
-        }
-      ]
-    },
-    {
-      "question": "Will the Cleveland Browns win the 2027 NFL league championship?",
-      "topic": "NFL",
-      "url": "https://polymarket.com/event/will-the-cleveland-browns-win-the-2027-nfl-league-championship",
-      "yes": 1,
-      "change24h": 0,
-      "vol24h": 18357,
-      "headlines": [
-        {
-          "title": "Knicks rule out Jalen Brunson and four others for Cleveland",
-          "source": "Yahoo Sports",
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPZmxzd0ZZVlZwSzZYdGxjNzBXTEg0NzMzaU9sS2MyU2k2VnpnNGtob0cxUGFYaXVBb1U4OUdJMWtEWmRmRDlRbVlBT1BTaVpWdTVDcDhfYlBqWmNuR2dYUmttYnIwOGdVZkZDaUJyMngxMHhyUlY2MnpqUUd6Vy02WHo5REVHUmpEbWtj?oc=5",
-          "cat": "NBA"
         }
       ]
     }
   ],
   "moversOnly": [
     {
-      "question": "Will Ethereum reach $1,600 in December?",
-      "topic": "Markets",
-      "url": "https://polymarket.com/event/will-ethereum-reach-1600-in-december-2026",
-      "yes": 51,
-      "change24h": -34,
-      "vol24h": 10231,
-      "headlines": []
-    },
-    {
-      "question": "Will Bitcoin reach $47,500 in December?",
-      "topic": "Markets",
-      "url": "https://polymarket.com/event/will-bitcoin-reach-47pt5k-in-december-2026-from-december-14",
-      "yes": 61,
-      "change24h": -31,
-      "vol24h": 124876,
-      "headlines": []
-    },
-    {
-      "question": "Will Ethereum dip to $1,400 in December?",
-      "topic": "Markets",
-      "url": "https://polymarket.com/event/will-ethereum-dip-to-1400-in-december-2026-from-december-17",
-      "yes": 66,
-      "change24h": 29,
-      "vol24h": 12250,
-      "headlines": []
-    },
-    {
-      "question": "Will Jaxon Smith-Njigba win the 2026 NFL Offensive Player of the Year award for the 2026-27 NFL season?",
-      "topic": "NFL",
-      "url": "https://polymarket.com/event/will-jaxon-smith-njigba-win-the-2026-nfl-offensive-player-of-the-year-award-for-the-2026-27-nfl-season-20260716005216294",
-      "yes": 41,
-      "change24h": -28,
-      "vol24h": 6075,
-      "headlines": []
-    },
-    {
-      "question": "Will Bitcoin reach $50,000 in December?",
-      "topic": "Markets",
-      "url": "https://polymarket.com/event/will-bitcoin-reach-50k-in-december-2026-from-december-10",
-      "yes": 32,
-      "change24h": -27,
-      "vol24h": 21616,
-      "headlines": []
-    },
-    {
       "question": "Will Jahmyr Gibbs win the 2026 NFL Offensive Player of the Year award for the 2026-27 NFL season?",
       "topic": "NFL",
       "url": "https://polymarket.com/event/will-jahmyr-gibbs-win-the-2026-nfl-offensive-player-of-the-year-award-for-the-2026-27-nfl-season-20260716005216289",
       "yes": 56,
-      "change24h": 25,
-      "vol24h": 11112,
-      "headlines": []
-    },
-    {
-      "question": "Will Bitcoin dip to $42,500 in December?",
-      "topic": "Markets",
-      "url": "https://polymarket.com/event/will-bitcoin-dip-to-42pt5k-in-december-2026-from-december-5",
-      "yes": 60,
-      "change24h": 22,
-      "vol24h": 83786,
-      "headlines": []
-    },
-    {
-      "question": "Will Bitcoin reach $52,500 in December?",
-      "topic": "Markets",
-      "url": "https://polymarket.com/event/will-bitcoin-reach-52pt5k-in-december-2026",
-      "yes": 17,
-      "change24h": -17,
-      "vol24h": 18694,
+      "change24h": 23,
+      "vol24h": 11678,
       "headlines": []
     }
   ]
