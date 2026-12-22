@@ -1,47 +1,19 @@
 {
-  "updated": "2026-12-22T04:39:10.910Z",
+  "updated": "2026-12-22T13:04:57.583Z",
   "withNews": [
     {
       "question": "Will the New England Patriots make the 2027 NFL Playoffs?",
       "topic": "NFL",
       "url": "https://polymarket.com/event/will-the-new-england-patriots-make-the-2027-nfl-playoffs",
-      "yes": 78,
-      "change24h": 33,
-      "vol24h": 6364,
+      "yes": 80,
+      "change24h": 35,
+      "vol24h": 7343,
       "headlines": [
         {
-          "title": "Chiefs vs Patriots live updates, score, highlights, where to watch 'Monday Night Football'",
-          "source": "USA Today",
-          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOblE0SnV6eGxRQ3I2c0s5XzcwSTdlVFdFWml4Z1Bhay04MHoyUW9xYkhyUlFHY0pyOUprZ0NTQVV4R0ZBX29NVUd2NXRDWENqa0ZHM2tQa2QxSngxMUwyMkJqY1Z2dG9sVjVFOG1kbE9rZWJzYzZtYXRzR3hoZXEwYkZlb0xaeU1Ha00xaWQwZzlvbnZ3TFI4ZHVJeUxBSjdmNWVZbGtOdXh5OVR2Sm5Hbzl4WWNWb0xRYlZBc09tMUlvelhuVG5lQWYwN0g?oc=5",
+          "title": "Troy Aikman, Joe Buck put drama aside to rip referees during Chiefs-Patriots classic: ‘Bad as I’ve ever seen’",
+          "source": "Yahoo Sports",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPVmozOWRKRnZ3dVRGeTNCOFQycWpwV3dUejc0SDQyZ0RQeW05NHp0SDRGbFZzWm1Fa25nQkdnVkg4ZktuNldQdXVySVRXXzM4S1QtSk5sSkhHNHdsS3NwUEE0aWNfc2ZnTF96amFNRURIRmF4MHBNV25yTUUtblAwWWJPVQ?oc=5",
           "cat": "NFL"
-        },
-        {
-          "title": "Tommy DeVito, Patriots shock Chiefs on 'Monday Night Football' with last-minute TD: Live updates and reaction",
-          "source": "The New York Times",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOQkgtU1F5TzllYXd6VUhuTGpPYmJDTEwtX04zVkFQblFHRGpscTJXUXhlbGJrTlV0OGF6cE55ckZlUXdnbEVldmhPSFBBODdKSUktcXlKSkFBSEVKQjlYeUU4RlJzU1VqOGItYzNFNlE2cTdtS001S01mYmgwMEhjQmFTb1pFZHZQdWdGY2NTR2pUeXNFQkt2MkIxV05BQ3B0S0VFRTN2bmxCTHJfb1k0?oc=5",
-          "cat": "NFL"
-        }
-      ]
-    },
-    {
-      "question": "Will the Fed's upper bound reach 5.0% or higher in 2027?",
-      "topic": "Macro",
-      "url": "https://polymarket.com/event/will-the-feds-upper-bound-reach-5pt0-or-higher-in-2027",
-      "yes": 33,
-      "change24h": 7,
-      "vol24h": 7332,
-      "headlines": [
-        {
-          "title": "Fate of Fed's rate-projection chart uncertain as Warsh retools public communications",
-          "source": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOMTVrTHRHa014dG13al9odFAta1ZITGE2M3Ftd2EwZzh1TUxtNE9hS1I3a1lSWV9VLTdULXVOaU9vNnExZEwzSzJhTXRsYk5SRVo2TWh1anNPSmRiUWVhRzBRQ3hURDdaRFEyT1lBaUJaTFlUS05XOHhpYklSUHZOZnh3RWNBMndoVUdGcUlkT3FlS2tNN2JMQ2FTMF9Rd21pUjZRcGluSTMzV3VHcUNseVYzLXkzLXpVbUtUZjBpbWNwWU9veVNjZnZB?oc=5",
-          "cat": "Macro"
-        },
-        {
-          "title": "The Fed's favorite inflation number comes out two days before Christmas. What a 3.3% reading would mean fo",
-          "source": "The Economic Times",
-          "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxPRGJVc1N0OWJ5OHBUNmlTVDJTSnlOeHkxYzNLUXFYMW9WLUMtZDc4SGtQdl9fYXA2aTQ4U1dTXzZFbms2Sk5JRHFQYlRzSVUwZHZKQXpCZk5uZnJFWm9xX2o1WGd2MlptWGRMdnd5M1l3bEpVVk9PdlMyeThlYWRSaXMxWExRV0djWXRQblJPbTJyZWU3UUdaTG9yRDVVVG42eWRUSGNFYloxcFpmYmhQb3FuQktjZ1pFT291X0syUDhESkdnZlVlU3VQQmF1Zkowem5WenVNN2lZQzNEa255V2MxMjBzVk1BOUlSMFVQUkthbkhYWDI0VWJrU2g2SGtzaGxYbVJmQl9XeDB0bUZJWmx2UVRJRFhXN0x0Vk5R0gGjAkFVX3lxTE9KaG10NlFwR0VNZWFWUDUzc3Y0TTN1Z1B6V1FjdlpGSGw1aGp0dFdremM3bDRxNEF6NDVmWThNU1RKTHlMTUlxMUtpRWI1X0gtak9LR1F5cjZiUkh3WjNXT1VHZ1k3Vmp2V2RtenB4RHV2ZWphRmJBM1hfX2N5V3NaQzFUaHUxcHZQcDFlaENSSmJjQm0tT1FERm94QkhKTmZ3amlxSVNfenpvc214Ni1JQnZqbnhtMV9lTGxzZlhRdnQ1cWVGRFNGcWluRGJSbEdhTThNaF81OXYyUmtTeUd4eUpFdS1xOWFySTh4X19lTFdTREZfWmVkSE1lQTI4MEd0LVBtYVBJQnVXNE04ZHphYko0anNkRUlLcUthdkdTQmNDZw?oc=5",
-          "cat": "Macro"
         }
       ]
     },
@@ -49,10 +21,16 @@
       "question": "Will the Fed increase interest rates by 25 bps after the June 2027 meeting?",
       "topic": "Macro",
       "url": "https://polymarket.com/event/will-the-fed-increase-interest-rates-by-25-bps-after-the-june-2027-meeting",
-      "yes": 31,
-      "change24h": 6,
-      "vol24h": 10065,
+      "yes": 34,
+      "change24h": 8,
+      "vol24h": 17807,
       "headlines": [
+        {
+          "title": "Can Kevin Warsh's Fed get inflation to the 2% target?",
+          "source": "Fortune",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQNVZhS2VoTTJySEFOd3ZxQkJRMlZiVE55R0xKNFRLYWVNR3o5aURMOWw3QWd2MTJsZlpEVmpSSU1XSjAwWkhfcU9mX2daMGt5LUpwX3lJVnY4NmxrSmxhbWx2N05mYVN2QjlfdVpWNGJNU05RYnBHMGxLZ0d6UnE1X29yTU9zVC1CUlZUdDZDMndLQUZjRG1yMXhfMmxSendkSUE?oc=5",
+          "cat": "Macro"
+        },
         {
           "title": "What the Fed will be watching in this week's inflation report",
           "source": "Marketplace.org",
@@ -66,9 +44,15 @@
       "topic": "Macro",
       "url": "https://polymarket.com/event/will-3-fed-rate-hikes-happen-in-2027",
       "yes": 21,
-      "change24h": -3,
-      "vol24h": 17958,
+      "change24h": -4,
+      "vol24h": 28270,
       "headlines": [
+        {
+          "title": "Can Kevin Warsh's Fed get inflation to the 2% target?",
+          "source": "Fortune",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQNVZhS2VoTTJySEFOd3ZxQkJRMlZiVE55R0xKNFRLYWVNR3o5aURMOWw3QWd2MTJsZlpEVmpSSU1XSjAwWkhfcU9mX2daMGt5LUpwX3lJVnY4NmxrSmxhbWx2N05mYVN2QjlfdVpWNGJNU05RYnBHMGxLZ0d6UnE1X29yTU9zVC1CUlZUdDZDMndLQUZjRG1yMXhfMmxSendkSUE?oc=5",
+          "cat": "Macro"
+        },
         {
           "title": "What the Fed will be watching in this week's inflation report",
           "source": "Marketplace.org",
@@ -81,21 +65,31 @@
       "question": "Will the New England Patriots win the 2027 NFL league championship?",
       "topic": "NFL",
       "url": "https://polymarket.com/event/will-the-new-england-patriots-win-the-2027-nfl-league-championship",
-      "yes": 3,
-      "change24h": 2,
-      "vol24h": 14267,
+      "yes": 2,
+      "change24h": 1,
+      "vol24h": 15630,
       "headlines": [
         {
-          "title": "Chiefs vs Patriots live updates, score, highlights, where to watch 'Monday Night Football'",
-          "source": "USA Today",
-          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOblE0SnV6eGxRQ3I2c0s5XzcwSTdlVFdFWml4Z1Bhay04MHoyUW9xYkhyUlFHY0pyOUprZ0NTQVV4R0ZBX29NVUd2NXRDWENqa0ZHM2tQa2QxSngxMUwyMkJqY1Z2dG9sVjVFOG1kbE9rZWJzYzZtYXRzR3hoZXEwYkZlb0xaeU1Ha00xaWQwZzlvbnZ3TFI4ZHVJeUxBSjdmNWVZbGtOdXh5OVR2Sm5Hbzl4WWNWb0xRYlZBc09tMUlvelhuVG5lQWYwN0g?oc=5",
+          "title": "Troy Aikman, Joe Buck put drama aside to rip referees during Chiefs-Patriots classic: ‘Bad as I’ve ever seen’",
+          "source": "Yahoo Sports",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPVmozOWRKRnZ3dVRGeTNCOFQycWpwV3dUejc0SDQyZ0RQeW05NHp0SDRGbFZzWm1Fa25nQkdnVkg4ZktuNldQdXVySVRXXzM4S1QtSk5sSkhHNHdsS3NwUEE0aWNfc2ZnTF96amFNRURIRmF4MHBNV25yTUUtblAwWWJPVQ?oc=5",
           "cat": "NFL"
-        },
+        }
+      ]
+    },
+    {
+      "question": "Will the Fed's upper bound reach 5.0% or higher in 2027?",
+      "topic": "Macro",
+      "url": "https://polymarket.com/event/will-the-feds-upper-bound-reach-5pt0-or-higher-in-2027",
+      "yes": 25,
+      "change24h": -1,
+      "vol24h": 15083,
+      "headlines": [
         {
-          "title": "Tommy DeVito, Patriots shock Chiefs on 'Monday Night Football' with last-minute TD: Live updates and reaction",
-          "source": "The New York Times",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOQkgtU1F5TzllYXd6VUhuTGpPYmJDTEwtX04zVkFQblFHRGpscTJXUXhlbGJrTlV0OGF6cE55ckZlUXdnbEVldmhPSFBBODdKSUktcXlKSkFBSEVKQjlYeUU4RlJzU1VqOGItYzNFNlE2cTdtS001S01mYmgwMEhjQmFTb1pFZHZQdWdGY2NTR2pUeXNFQkt2MkIxV05BQ3B0S0VFRTN2bmxCTHJfb1k0?oc=5",
-          "cat": "NFL"
+          "title": "Fate of Fed's rate-projection chart uncertain as Warsh retools public communications",
+          "source": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOMTVrTHRHa014dG13al9odFAta1ZITGE2M3Ftd2EwZzh1TUxtNE9hS1I3a1lSWV9VLTdULXVOaU9vNnExZEwzSzJhTXRsYk5SRVo2TWh1anNPSmRiUWVhRzBRQ3hURDdaRFEyT1lBaUJaTFlUS05XOHhpYklSUHZOZnh3RWNBMndoVUdGcUlkT3FlS2tNN2JMQ2FTMF9Rd21pUjZRcGluSTMzV3VHcUNseVYzLXkzLXpVbUtUZjBpbWNwWU9veVNjZnZB?oc=5",
+          "cat": "Macro"
         }
       ]
     },
@@ -105,18 +99,12 @@
       "url": "https://polymarket.com/event/will-the-kansas-city-chiefs-win-the-2027-nfl-league-championship",
       "yes": 7,
       "change24h": 0,
-      "vol24h": 21244,
+      "vol24h": 21851,
       "headlines": [
         {
-          "title": "Chiefs vs Patriots live updates, score, highlights, where to watch 'Monday Night Football'",
-          "source": "USA Today",
-          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOblE0SnV6eGxRQ3I2c0s5XzcwSTdlVFdFWml4Z1Bhay04MHoyUW9xYkhyUlFHY0pyOUprZ0NTQVV4R0ZBX29NVUd2NXRDWENqa0ZHM2tQa2QxSngxMUwyMkJqY1Z2dG9sVjVFOG1kbE9rZWJzYzZtYXRzR3hoZXEwYkZlb0xaeU1Ha00xaWQwZzlvbnZ3TFI4ZHVJeUxBSjdmNWVZbGtOdXh5OVR2Sm5Hbzl4WWNWb0xRYlZBc09tMUlvelhuVG5lQWYwN0g?oc=5",
-          "cat": "NFL"
-        },
-        {
-          "title": "Tommy DeVito, Patriots shock Chiefs on 'Monday Night Football' with last-minute TD: Live updates and reaction",
-          "source": "The New York Times",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOQkgtU1F5TzllYXd6VUhuTGpPYmJDTEwtX04zVkFQblFHRGpscTJXUXhlbGJrTlV0OGF6cE55ckZlUXdnbEVldmhPSFBBODdKSUktcXlKSkFBSEVKQjlYeUU4RlJzU1VqOGItYzNFNlE2cTdtS001S01mYmgwMEhjQmFTb1pFZHZQdWdGY2NTR2pUeXNFQkt2MkIxV05BQ3B0S0VFRTN2bmxCTHJfb1k0?oc=5",
+          "title": "Troy Aikman, Joe Buck put drama aside to rip referees during Chiefs-Patriots classic: ‘Bad as I’ve ever seen’",
+          "source": "Yahoo Sports",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPVmozOWRKRnZ3dVRGeTNCOFQycWpwV3dUejc0SDQyZ0RQeW05NHp0SDRGbFZzWm1Fa25nQkdnVkg4ZktuNldQdXVySVRXXzM4S1QtSk5sSkhHNHdsS3NwUEE0aWNfc2ZnTF96amFNRURIRmF4MHBNV25yTUUtblAwWWJPVQ?oc=5",
           "cat": "NFL"
         }
       ]
@@ -127,88 +115,88 @@
       "url": "https://polymarket.com/event/will-indiana-pacers-win-the-2027-nba-finals",
       "yes": 1,
       "change24h": 0,
-      "vol24h": 15713,
+      "vol24h": 14750,
       "headlines": [
         {
-          "title": "Game Rewind: Pacers at Lakers",
-          "source": "NBA.com",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1EZ1M4WVA5SE1sMTd1SWk1SnMzcm04Q3VJOHdpQm9lRHBoNE1RTXVTS05WMzE3Nnh0dWptODBoQ2gyYzk2ZmdzbnR0d19XNlhjdUstQ2tpSTNaTVpfVkstN2E0b0hzRXZ0YjVR?oc=5",
-          "cat": "NBA"
+          "title": "4 Indiana Football Players With Big NFL Draft Decisions to Make",
+          "source": "Sports Illustrated",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQV3JieW9kY1F2OXlGMGM1M245S1FFSzlJdmhwZlViaDhid1JsdFR5THRUMGwxRlVMcGhXbklTOU9iYjBZU2JOYkZBYVJOTU9mNmZpOXpJdFo1dk9lRk9aXzgtQVAydkg1bWJWY1dBaXpfSk9TT2VPZl9FRmhrZUxZTnlfZWxUUlBmb3EyOWt5Rk9NcE42bzBWbXlmakdIdTc4SWNSU0FJUGlqSzA?oc=5",
+          "cat": "NFL"
         }
       ]
     }
   ],
   "moversOnly": [
     {
+      "question": "Will NVIDIA close above its Jensen-return close by December 31, 2026?",
+      "topic": "Markets",
+      "url": "https://polymarket.com/event/will-nvidia-close-above-its-jensen-return-close-by-december-31",
+      "yes": 5,
+      "change24h": -16,
+      "vol24h": 6123,
+      "headlines": []
+    },
+    {
       "question": "Will Argentina’s annual inflation in 2026 be between 30% and 34.9%?",
       "topic": "NFL",
       "url": "https://polymarket.com/event/will-argentinas-annual-inflation-in-2026-be-between-30-and-34pt9",
-      "yes": 84,
-      "change24h": -12,
-      "vol24h": 8378,
+      "yes": 82,
+      "change24h": -15,
+      "vol24h": 10403,
+      "headlines": []
+    },
+    {
+      "question": "Will Bitcoin dip to $42,000 December 21-27?",
+      "topic": "Markets",
+      "url": "https://polymarket.com/event/will-bitcoin-dip-to-42k-december-21-27-2026",
+      "yes": 35,
+      "change24h": -14,
+      "vol24h": 28535,
       "headlines": []
     },
     {
       "question": "Will Ethereum reach $1,600 in December?",
       "topic": "Markets",
       "url": "https://polymarket.com/event/will-ethereum-reach-1600-in-december-2026",
-      "yes": 52,
-      "change24h": -10,
-      "vol24h": 9100,
+      "yes": 39,
+      "change24h": -13,
+      "vol24h": 11086,
       "headlines": []
     },
     {
-      "question": "Will the price of Bitcoin be above $48,000 on December 23?",
+      "question": "Will Bitcoin reach $50,000 December 21-27?",
       "topic": "Markets",
-      "url": "https://polymarket.com/event/bitcoin-above-48k-on-december-23-2026",
-      "yes": 9,
-      "change24h": -10,
-      "vol24h": 6756,
+      "url": "https://polymarket.com/event/will-bitcoin-reach-50k-december-21-27-2026",
+      "yes": 14,
+      "change24h": -11,
+      "vol24h": 26241,
       "headlines": []
     },
     {
-      "question": "Will the price of Ethereum be above $1,600 on December 23?",
+      "question": "Will Bitcoin reach $48,000 December 21-27?",
       "topic": "Markets",
-      "url": "https://polymarket.com/event/ethereum-above-1600-on-december-23-2026",
-      "yes": 7,
-      "change24h": -9,
-      "vol24h": 6219,
-      "headlines": []
-    },
-    {
-      "question": "Will the price of Bitcoin be above $48,000 on December 24?",
-      "topic": "Markets",
-      "url": "https://polymarket.com/event/bitcoin-above-48k-on-december-24-2026",
-      "yes": 13,
-      "change24h": -9,
-      "vol24h": 5620,
+      "url": "https://polymarket.com/event/will-bitcoin-reach-48k-december-21-27-2026",
+      "yes": 36,
+      "change24h": -11,
+      "vol24h": 22956,
       "headlines": []
     },
     {
       "question": "Will Bitcoin dip to $40,000 by December 31, 2026?",
       "topic": "Markets",
       "url": "https://polymarket.com/event/will-bitcoin-dip-to-40000-by-december-31-2026-593-522-842-874-931-776-991-167-531-959",
-      "yes": 21,
-      "change24h": -8,
-      "vol24h": 64447,
+      "yes": 24,
+      "change24h": -9,
+      "vol24h": 61828,
       "headlines": []
     },
     {
-      "question": "Another NVIDIA board member announced resignation or removal by December 31, 2027?",
+      "question": "Will Bitcoin dip to $40,000 December 21-27?",
       "topic": "Markets",
-      "url": "https://polymarket.com/event/another-nvidia-board-member-announced-resignation-or-removal-by-december-31-2027",
-      "yes": 52,
-      "change24h": -8,
-      "vol24h": 7459,
-      "headlines": []
-    },
-    {
-      "question": "Will Bitcoin reach $50,000 in December?",
-      "topic": "Markets",
-      "url": "https://polymarket.com/event/will-bitcoin-reach-50k-in-december-2026-from-december-10",
-      "yes": 33,
-      "change24h": -7,
-      "vol24h": 39480,
+      "url": "https://polymarket.com/event/will-bitcoin-dip-to-40k-december-21-27-2026",
+      "yes": 16,
+      "change24h": -9,
+      "vol24h": 9782,
       "headlines": []
     }
   ]
