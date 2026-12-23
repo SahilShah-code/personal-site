@@ -1,35 +1,47 @@
 {
-  "updated": "2026-12-23T12:48:02.627Z",
+  "updated": "2026-12-23T22:21:47.060Z",
   "withNews": [
     {
       "question": "Will Mexico’s 2026 Annual Inflation be between 4.00% and 4.49%?",
       "topic": "NFL",
       "url": "https://polymarket.com/event/will-mexicos-2026-annual-inflation-be-between-4pt00-and-4pt49",
-      "yes": 19,
-      "change24h": -53,
-      "vol24h": 7028,
+      "yes": 9,
+      "change24h": -63,
+      "vol24h": 9515,
       "headlines": [
         {
-          "title": "Treasuries Steady as Traders Await Release of PCE Inflation Data",
-          "source": "Bloomberg.com",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOQzlNMGxoOU9qWVFlWWR1NU5LYTVBaXNRcnpLNnc5YmdZci0xM3hKWWNlMU84UXhPa0lEX05lTnRrUE5FS3c3S2RBVHV3dGZqVWxhOFI4dGJIVlQyTlc1UFhHV1JwQWhwNGp4b0RsTUZidlNMQTNPQmN3T0FVUFZkYldaMTZYRVh1T2RORmk3bFVvVmNNUE15amZTcDJuSzV2YktlOHUyNExabE9XY1dSeWk3MWtDdw?oc=5",
+          "title": "Second Wave of Inflation: Core Services PCE Price Index Keeps Surging as Inflation Infests the Broad Economy",
+          "source": "Wolf Street",
+          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOVlhJYUVGR2hibGhBTkhReWpXT05sTmlHcS1GREVTeG4xTWxGMVhzUVJ1Vms4S2M3Z2doeUMwWlF1aUFSM3JPVHVZWExaRy1wc0lXVk00ZFFCWW1qZ0w2dHREalE3MXljNEt4U2VqNUdaQUNaZzRYbE11NDNiSEdPbWVBdXVfNjRWbXFia0lHRzFVUURENVVXOTFyeE11bzAxZjdOcFdIQTE0aXJ6MFNObW03Z2VtNXpYSTRic2NXRjBocTZLQ1JZNHdaS19FdzVVSUxaZDktZTNRQQ?oc=5",
+          "cat": "Macro"
+        },
+        {
+          "title": "The Fed's Preferred Core Inflation Metric Just Hit a Three-Year High, Increasing the Odds of a Rate Hike in January",
+          "source": "Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOWmsxR3RiLVVXZDJ6emxaZjY2TkdpY2V1blh2OTF1MlRBR1RJTGNVRE9BY2FSaG0yYnpoWV9SRHc2TGtGaUNyYVdrZ2RBXzA4SEhzWVk3R3hLa29HRWh6bVFSMlJkNW5PUjNqRzB5UVVaNGRzcW16UWJCT1dtemcwbVRYbjBtSGEzbEloTnZvNlpUNk5HQkowRUIycU9OdmkxZFVn?oc=5",
           "cat": "Macro"
         }
       ]
     },
     {
-      "question": "Will the Fed decrease interest rates by 25 bps after the January 2027 meeting?",
-      "topic": "Macro",
-      "url": "https://polymarket.com/event/will-the-fed-decrease-interest-rates-by-25-bps-after-the-january-2027-meeting-20260729233815504",
-      "yes": 0,
-      "change24h": 0,
-      "vol24h": 137113,
+      "question": "DOJ criminally charges NVIDIA by December 31, 2027?",
+      "topic": "Markets",
+      "url": "https://polymarket.com/event/doj-criminally-charges-nvidia-by-december-31-2027",
+      "yes": 15,
+      "change24h": -35,
+      "vol24h": 8409,
       "headlines": [
         {
-          "title": "US Core PCE inflation set to edge lower, leaving hawkish Fed outlook intact",
-          "source": "FXStreet",
-          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNd2pkbnlIelBOTXpCNnAwZ1JjOE1WMDBCUXk4Wlk1RUlVWmQyWmNqQnJJZnBwNm5BM05qY2xJZ2tPWG9hOVZBbUxkRTlCdEQwQ21xb3gtVHZWX1BUNS11emQwaXRGQndRd0J2SVM2VENSbjlER0hvODlYS0JRbC1KMkNwZjJRM0tPTHJkX21Sc1c3TUw4Sjk3TUNTS0k5U2FjUkNjNFY0Q0xWSkVGT1hSTTlMcnNwY2tOMTRzcHZVdmozRXp3UjM1dnR5RWtReFEt?oc=5",
-          "cat": "Macro"
+          "title": "Nvidia Now Trades at 15 Times Earnings, Below the S&P 500. Is It a No-Brainer Buy?",
+          "source": "The Globe and Mail",
+          "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPVXNtUnhnUHhWWUQ4Uy0wM2pKZ0ctemVxUGdwTG9HRGZmWmNhVktnd0gwU1dlVExiRzV4VlZ2di1vYzkxczM5Q0xmdm94bTFfUVhfRkpVTW9kUXp0QzlHWjYwc01hY1BfeWtHSFE0cTNOb193ZmhndGZZblVHOHBjM281Snk0MjgwcEZzNzdoYl91RUtPTEpmUHBmU3ozQWZRVGZtYWFtWTJBTmFSWWkwaTZLOEZnWjRkSFpkY2ZsMXJ5U0FMNE5DN29tRDJXa1Y1SFlqTkVKbXlMS1dtUllIWjZqNkpGdDVfWUFSSEgtWlFMb19jMnAzdA?oc=5",
+          "cat": "Markets"
+        },
+        {
+          "title": "Nvidia Now Trades at 15 Times Earnings, Below the S&P 500. Is It a No-Brainer Buy?",
+          "source": "Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOWmlfYnVqZEdxWTBxcjVWdXRwSEUta09CdDNyU2szV0JHd1hpZWpMcXdpR1VWM0trcDl4S0N1eHVWTDhDZlZXYzhRMUhDRzBpQnFRLVIwMmVmYlhqbDNSak5xc1gyTWROY1NDZ25PNHA4MGc2SFoyOFgxMEt6cUtVUWVMV00ybFFmdWNfUFZEVmpDelNHM1E?oc=5",
+          "cat": "Markets"
         }
       ]
     },
@@ -37,138 +49,178 @@
       "question": "Will there be no change in Fed interest rates after the January 2027 meeting?",
       "topic": "Macro",
       "url": "https://polymarket.com/event/will-there-be-no-change-in-fed-interest-rates-after-the-january-2027-meeting-20260729233815505",
-      "yes": 14,
-      "change24h": 0,
-      "vol24h": 89497,
+      "yes": 12,
+      "change24h": -3,
+      "vol24h": 317779,
       "headlines": [
         {
-          "title": "US Core PCE inflation set to edge lower, leaving hawkish Fed outlook intact",
-          "source": "FXStreet",
-          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNd2pkbnlIelBOTXpCNnAwZ1JjOE1WMDBCUXk4Wlk1RUlVWmQyWmNqQnJJZnBwNm5BM05qY2xJZ2tPWG9hOVZBbUxkRTlCdEQwQ21xb3gtVHZWX1BUNS11emQwaXRGQndRd0J2SVM2VENSbjlER0hvODlYS0JRbC1KMkNwZjJRM0tPTHJkX21Sc1c3TUw4Sjk3TUNTS0k5U2FjUkNjNFY0Q0xWSkVGT1hSTTlMcnNwY2tOMTRzcHZVdmozRXp3UjM1dnR5RWtReFEt?oc=5",
+          "title": "US economic growth gains momentum. What will the Fed do in 2027?",
+          "source": "MarketPulse",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPdFZhU09pRjRXOVBCU2Z2ZEtVV1RYZHdTVGpSX2hhMl9qMlJMNmYwVnhwVUxvTVhna1Vac1IyQjd3N3dCeGtzdFkxcXFJYms3d05adzdnaTYzUkpwaXlvTTdqbFd1VUJxSy1qamwtM1labTRsaFV2RFh0b3M3QjFGQ3VsVFJYUTkzRTBaY05CZXhFNFVy?oc=5",
+          "cat": "Macro"
+        },
+        {
+          "title": "MUFG Sees US Two-Year Yield at 3.75% in 2027 on Fed Rate Cuts",
+          "source": "Bloomberg.com",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNSm91V3VPMkF4a3d4UGFadnlyaF81dFdpbHlCNVJXMVE3LVV0al9xT2t0MGRtRG9XWnBvZmZSMzVpdGZ5cTJRaXBiLVptQTkxdHNOYWhWcG1NWmg1MnBZUEZYSjBEQWlDVjhOMEdLUnR2aTRDTU12Mm9NWHI3OGR2c25CRThYWk82Q3gyVWU1RHE4c3ZnSVZyRnd1eldGUGtSbVc1aHlrNDMzMGtXMXRPYw?oc=5",
           "cat": "Macro"
         }
       ]
     },
     {
-      "question": "Will the Fed decrease interest rates by 50+ bps after the January 2027 meeting?",
+      "question": "Will the Fed increase interest rates by 25 bps after the January 2027 meeting?",
       "topic": "Macro",
-      "url": "https://polymarket.com/event/will-the-fed-decrease-interest-rates-by-50-bps-after-the-january-2027-meeting-20260729233815503",
-      "yes": 0,
-      "change24h": 0,
-      "vol24h": 76991,
+      "url": "https://polymarket.com/event/will-the-fed-increase-interest-rates-by-25-bps-after-the-january-2027-meeting-20260729233815506",
+      "yes": 88,
+      "change24h": 3,
+      "vol24h": 272133,
       "headlines": [
         {
-          "title": "US Core PCE inflation set to edge lower, leaving hawkish Fed outlook intact",
-          "source": "FXStreet",
-          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNd2pkbnlIelBOTXpCNnAwZ1JjOE1WMDBCUXk4Wlk1RUlVWmQyWmNqQnJJZnBwNm5BM05qY2xJZ2tPWG9hOVZBbUxkRTlCdEQwQ21xb3gtVHZWX1BUNS11emQwaXRGQndRd0J2SVM2VENSbjlER0hvODlYS0JRbC1KMkNwZjJRM0tPTHJkX21Sc1c3TUw4Sjk3TUNTS0k5U2FjUkNjNFY0Q0xWSkVGT1hSTTlMcnNwY2tOMTRzcHZVdmozRXp3UjM1dnR5RWtReFEt?oc=5",
+          "title": "US economic growth gains momentum. What will the Fed do in 2027?",
+          "source": "MarketPulse",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPdFZhU09pRjRXOVBCU2Z2ZEtVV1RYZHdTVGpSX2hhMl9qMlJMNmYwVnhwVUxvTVhna1Vac1IyQjd3N3dCeGtzdFkxcXFJYms3d05adzdnaTYzUkpwaXlvTTdqbFd1VUJxSy1qamwtM1labTRsaFV2RFh0b3M3QjFGQ3VsVFJYUTkzRTBaY05CZXhFNFVy?oc=5",
+          "cat": "Macro"
+        },
+        {
+          "title": "MUFG Sees US Two-Year Yield at 3.75% in 2027 on Fed Rate Cuts",
+          "source": "Bloomberg.com",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNSm91V3VPMkF4a3d4UGFadnlyaF81dFdpbHlCNVJXMVE3LVV0al9xT2t0MGRtRG9XWnBvZmZSMzVpdGZ5cTJRaXBiLVptQTkxdHNOYWhWcG1NWmg1MnBZUEZYSjBEQWlDVjhOMEdLUnR2aTRDTU12Mm9NWHI3OGR2c25CRThYWk82Q3gyVWU1RHE4c3ZnSVZyRnd1eldGUGtSbVc1aHlrNDMzMGtXMXRPYw?oc=5",
           "cat": "Macro"
         }
       ]
     },
     {
-      "question": "Will Washington Wizards win the 2027 NBA Finals?",
-      "topic": "NBA",
-      "url": "https://polymarket.com/event/will-washington-wizards-win-the-2027-nba-finals",
-      "yes": 0,
-      "change24h": 0,
-      "vol24h": 10204,
+      "question": "Will the Fed increase interest rates by 25 bps after the March 2027 meeting?",
+      "topic": "Macro",
+      "url": "https://polymarket.com/event/will-the-fed-increase-interest-rates-by-25-bps-after-the-march-2027-meeting",
+      "yes": 61,
+      "change24h": 1,
+      "vol24h": 9412,
       "headlines": [
         {
-          "title": "Game Recap: Wizards 109, Raptors 102 (Dec. 22)",
-          "source": "NBA.com",
-          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE10MXpYZ3J4OXdHMzRpc3lDaFB6LV9ZX0FVek1wdFZnTjEtU3hKeHJobUxhTTdTNmpBdHRpM2tOaDlqTUd2Y0d5VVo3dVdXc0pqejVSOFNDV2NQYm5PdThjM0RibTVXbUZNUjhJeXhLVFJYbzlqN2p4Qy0xQmVwZw?oc=5",
-          "cat": "NBA"
+          "title": "US economic growth gains momentum. What will the Fed do in 2027?",
+          "source": "MarketPulse",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPdFZhU09pRjRXOVBCU2Z2ZEtVV1RYZHdTVGpSX2hhMl9qMlJMNmYwVnhwVUxvTVhna1Vac1IyQjd3N3dCeGtzdFkxcXFJYms3d05adzdnaTYzUkpwaXlvTTdqbFd1VUJxSy1qamwtM1labTRsaFV2RFh0b3M3QjFGQ3VsVFJYUTkzRTBaY05CZXhFNFVy?oc=5",
+          "cat": "Macro"
+        },
+        {
+          "title": "MUFG Sees US Two-Year Yield at 3.75% in 2027 on Fed Rate Cuts",
+          "source": "Bloomberg.com",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNSm91V3VPMkF4a3d4UGFadnlyaF81dFdpbHlCNVJXMVE3LVV0al9xT2t0MGRtRG9XWnBvZmZSMzVpdGZ5cTJRaXBiLVptQTkxdHNOYWhWcG1NWmg1MnBZUEZYSjBEQWlDVjhOMEdLUnR2aTRDTU12Mm9NWHI3OGR2c25CRThYWk82Q3gyVWU1RHE4c3ZnSVZyRnd1eldGUGtSbVc1aHlrNDMzMGtXMXRPYw?oc=5",
+          "cat": "Macro"
         }
       ]
     },
     {
-      "question": "Will NVIDIA be the largest company in the world by market cap on December 31?",
-      "topic": "Markets",
-      "url": "https://polymarket.com/event/will-nvidia-be-the-largest-company-in-the-world-by-market-cap-on-december-31-244",
+      "question": "Will the Pittsburgh Steelers win the 2027 NFL league championship?",
+      "topic": "NFL",
+      "url": "https://polymarket.com/event/will-the-pittsburgh-steelers-win-the-2027-nfl-league-championship",
       "yes": 1,
       "change24h": 0,
-      "vol24h": 8165,
+      "vol24h": 20435,
       "headlines": [
         {
-          "title": "Own an S&P 500 Index Fund? Nvidia Stock Alone Was More Than Half of Your Loss on Dec. 22",
-          "source": "The Globe and Mail",
-          "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNWkRHY0lsRU9CbkhCVTJNQWd5cFVuYjBvaV9OMW5Rd3Z3MWhkbWNYOEZBN2s3ZC1ISmlaUFlBX3pRMHBKdm51SFVYTVlzRE5MZV9tb2xXTUw3V3ROZVJ0UEFCNTYxTDc2ZE54MWluT2EtMFhmNGFFc0JxUndrZ0c4RzlnQzhHN1U5bGhyUjNGUXl6TnczUDQwZWtSYzNTNDUzNzBFRDMtZGRtYXJBb05LQ3dZcnZxclU4amNaU1FnYmJtZDRGZ0VxQWp6WDNyZi0yMW1XZVpBNTdOdGlac3BQZk5MOFAyRGx6dTN4TnpWOUxiUE5Mb21lbHAyd1Bmc1E?oc=5",
-          "cat": "Markets"
+          "title": "Steelers Place DL Keeanu Benton On IR",
+          "source": "NFL Rumors - ProFootballRumors.com",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOTDFJOVJGTk1NX1lhRUF5eHhQQUJEVzRvRmlDa1N2aG5iNmpscFNSaTFRSG5wck5XSDJZUWxhcjNSRHA4NGRVbnFsdW5MbHZyWUdzUC14aEtrOTZCbGNMaWRvWmloOGFPVzhzaDJ0U0lUb0phNE9xcUlXVVo2cEtPaFRfWWF3QQ?oc=5",
+          "cat": "NFL"
+        }
+      ]
+    },
+    {
+      "question": "Will the Los Angeles Rams win the 2027 NFL league championship?",
+      "topic": "NFL",
+      "url": "https://polymarket.com/event/will-the-los-angeles-rams-win-the-2027-nfl-league-championship",
+      "yes": 1,
+      "change24h": 0,
+      "vol24h": 11349,
+      "headlines": [
+        {
+          "title": "Seahawks Announce Week 16 Captains vs. Los Angeles Rams",
+          "source": "Seattle Seahawks",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOajNHUm5pUnpPNnljUG9VUElBREVEZXBoY2hRRFQ3RWpDazBiazVnajRscHRqZVphU2NCZU5wLVA2V2xFY3dVSG1YZ3U2NGUyLVJCZTlrSnV5bWxHSlVLLU9GcTJiYmpaVmRRY1p6a21wNEhlbHZ0N052VjR1eDVwa0tTbWRfd1FzWGwwbw?oc=5",
+          "cat": "NFL"
+        },
+        {
+          "title": "Rams waiting to see if WR Davante Adams will be ready vs. Seahawks",
+          "source": "Orange County Register",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPbWRsS01oUE9WVU1VZDFibWRHcDc2eFJkU3AtNm13S0dBbkg5UWYxQU1CVDFiSW1hYkFKUVhVWG9pSTFDX3RhaXR5NDNyeFdYQklZVWI2VzdZZkZudms5TU5GclB1NmVlaXFwMGZESHRtRUJxMEVCVmljcXJKdldZVDJLdTZjT2dOdHlXYWtMN2U4WDBhazJvUzA0VUI3NjhoQjBUMzZIaw?oc=5",
+          "cat": "NFL"
         }
       ]
     }
   ],
   "moversOnly": [
     {
-      "question": "Will Bitcoin dip to $44,000 December 21-27?",
+      "question": "Will Bitcoin reach $50,000 December 21-27?",
       "topic": "Markets",
-      "url": "https://polymarket.com/event/will-bitcoin-dip-to-44k-december-21-27-2026",
-      "yes": 27,
-      "change24h": -43,
-      "vol24h": 50413,
-      "headlines": []
-    },
-    {
-      "question": "Will the price of Bitcoin be above $46,000 on December 25?",
-      "topic": "Markets",
-      "url": "https://polymarket.com/event/bitcoin-above-46k-on-december-25-2026",
-      "yes": 73,
-      "change24h": 34,
-      "vol24h": 10796,
-      "headlines": []
-    },
-    {
-      "question": "Will Ethereum dip to $1,400 December 21-27?",
-      "topic": "Markets",
-      "url": "https://polymarket.com/event/will-ethereum-dip-to-1400-december-21-27-2026",
-      "yes": 24,
-      "change24h": -32,
-      "vol24h": 11492,
+      "url": "https://polymarket.com/event/will-bitcoin-reach-50k-december-21-27-2026",
+      "yes": 28,
+      "change24h": -42,
+      "vol24h": 76119,
       "headlines": []
     },
     {
       "question": "Will Bitcoin reach $50,000 in December?",
       "topic": "Markets",
       "url": "https://polymarket.com/event/will-bitcoin-reach-50k-in-december-2026-from-december-10",
-      "yes": 53,
-      "change24h": 28,
-      "vol24h": 94917,
+      "yes": 47,
+      "change24h": -31,
+      "vol24h": 108140,
       "headlines": []
     },
     {
-      "question": "Will Ethereum dip to $1,400 in December?",
+      "question": "Will the price of Bitcoin be above $48,000 on December 25?",
       "topic": "Markets",
-      "url": "https://polymarket.com/event/will-ethereum-dip-to-1400-in-december-2026-from-december-17",
-      "yes": 40,
+      "url": "https://polymarket.com/event/bitcoin-above-48k-on-december-25-2026",
+      "yes": 30,
+      "change24h": -29,
+      "vol24h": 8297,
+      "headlines": []
+    },
+    {
+      "question": "Will Bitcoin reach $52,000 December 21-27?",
+      "topic": "Markets",
+      "url": "https://polymarket.com/event/will-bitcoin-reach-52k-december-21-27-2026",
+      "yes": 9,
       "change24h": -28,
-      "vol24h": 7376,
+      "vol24h": 43705,
       "headlines": []
     },
     {
-      "question": "Will Bitcoin dip to $42,500 in December?",
+      "question": "Will Ethereum reach $1,600 December 21-27?",
       "topic": "Markets",
-      "url": "https://polymarket.com/event/will-bitcoin-dip-to-42pt5k-in-december-2026-from-december-5",
-      "yes": 27,
-      "change24h": -25,
-      "vol24h": 85478,
+      "url": "https://polymarket.com/event/will-ethereum-reach-1600-december-21-27-2026",
+      "yes": 46,
+      "change24h": -28,
+      "vol24h": 20591,
       "headlines": []
     },
     {
-      "question": "Will Bitcoin dip to $42,000 December 21-27?",
+      "question": "Will Bitcoin reach $52,500 in December?",
       "topic": "Markets",
-      "url": "https://polymarket.com/event/will-bitcoin-dip-to-42k-december-21-27-2026",
-      "yes": 12,
+      "url": "https://polymarket.com/event/will-bitcoin-reach-52pt5k-in-december-2026",
+      "yes": 21,
+      "change24h": -23,
+      "vol24h": 47285,
+      "headlines": []
+    },
+    {
+      "question": "Will the price of Bitcoin be above $50,000 on December 25?",
+      "topic": "Markets",
+      "url": "https://polymarket.com/event/bitcoin-above-50k-on-december-25-2026",
+      "yes": 7,
       "change24h": -22,
-      "vol24h": 125194,
+      "vol24h": 12794,
       "headlines": []
     },
     {
-      "question": "Will Bitcoin reach $50,000 December 21-27?",
+      "question": "Will Ethereum reach $1,600 in December?",
       "topic": "Markets",
-      "url": "https://polymarket.com/event/will-bitcoin-reach-50k-december-21-27-2026",
-      "yes": 36,
-      "change24h": 22,
-      "vol24h": 62845,
+      "url": "https://polymarket.com/event/will-ethereum-reach-1600-in-december-2026",
+      "yes": 60,
+      "change24h": -20,
+      "vol24h": 15995,
       "headlines": []
     }
   ]
