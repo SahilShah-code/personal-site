@@ -1,20 +1,18 @@
 {
-  "updated": "2026-12-24 06:45 UTC",
-  "net_return_pct": -44.4,
-  "realized_return_pct": -44.4,
+  "updated": "2026-12-24 14:38 UTC",
+  "net_return_pct": -42,
+  "realized_return_pct": -42,
   "unrealized_return_pct": 0,
-  "win_rate_pct": 25,
-  "settled_total": 8,
+  "win_rate_pct": 33.3,
+  "settled_total": 6,
   "curve": [
     0,
-    -100,
-    -60.4,
-    20,
-    -19.5,
-    6.2,
-    -5.5,
-    -34.3,
-    -44.4
+    98.5,
+    0.7,
+    28,
+    10,
+    -29.5,
+    -42
   ],
   "active": [],
   "settled": [
@@ -59,20 +57,6 @@
       "result": "yes",
       "date": "2026-11-07",
       "return_pct": 98.5
-    },
-    {
-      "title": "yes New York,yes Karl-Anthony Towns: 35+,no Karl-Anthony Towns: 12+",
-      "ticker": "KXMVECROSSCATEGORY-S2026ML7R7PA5O5WTJ7CS-2O2XR2UUA",
-      "result": "no",
-      "date": "2026-10-28",
-      "return_pct": -24.3
-    },
-    {
-      "title": "Philadelphia wins",
-      "ticker": "KXNFLGAME-26OCT26DALPHI-PHI",
-      "result": "no",
-      "date": "2026-10-27",
-      "return_pct": -100
     }
   ]
 }
