@@ -1,50 +1,87 @@
 {
-  "updated": "2026-12-26T12:01:24.897Z",
+  "updated": "2026-12-26T21:09:41.124Z",
   "categories": [
     {
       "key": "nba",
       "label": "NBA",
-      "items": []
+      "items": [
+        {
+          "title": "Dybantsa and Riley lead the Wizards to a 123-113 win over Trail Blazers despite Davis' absence",
+          "source": "Newsday",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPZE5BeDZtYm13a2lRWFp5bk53N2lHTlBNMXZUbEt5dm5RTGVoUnAwOGg2QTBWOG10OXU5ckNSX2pvZk1UR2tPdDRSMy1YVEJXQVMzN0hxSFpoTk5pUm9vMFNxN0g5Q3Y2QTg2S1JjeGdxOC1pR2d6RnMzNktYSzJHOGFn?oc=5",
+          "ts": 1798317908000
+        },
+        {
+          "title": "NBA season live updates: Latest news, scores as league resumes after annual Christmas slate - The Athletic",
+          "source": "The New York Times",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPRHFCc3ZURnlFcmNfVS1kdHJCZ045Z19DZXF4VmIyWThFOEtucWZWenNBN2VIaGgyelRtTlZqbGo4R2J3VWdyR0o2NGZGN0VqcXhzREM3Q0gteUo3VHY3Wmx1WjVhRXBnQWN2U2ZjNVRVRHpuLXhTN2oyaXFmaUNoMDlwTFhLVWFCOC1uT1VmdktMRUhVd0VCR0hLajAyU29IeEZWWnRnZjhFdw?oc=5",
+          "ts": 1798317267000
+        },
+        {
+          "title": "Victor Wembanyama Says NBA Finals Loss To Knicks Left 'Definitely Big Scars'",
+          "source": "RealGM",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOYnBveGk3RDQ4aHhHYXpmVU81bFUtcU1UdExWbkFNMEdDamx0am9jRG1TZmVfbXc5VDl2X203dGFkd2dWVGNEVHk5MHJIMGoyQmpQem5zbkF2aFVvZVRQUXhTMXByVGYtdllvOEFSbUhidHpBODJldkpGLWdGZE1RNE9md2lLRkFIWVNWa0RORk51TFgzcEsxRXlTMV81SktsREc0S3kyMEVuRm4yNVlCYjc1NDVhSzVZQWZF?oc=5",
+          "ts": 1798316679000
+        },
+        {
+          "title": "Warriors’ Draymond Green admits he thinks about his NBA future ‘often’",
+          "source": "Yahoo Sports",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPMGlkaUQ3UkZFRFIwWlVDdVZGR3cyTlQwcUZoRk0wVFBiTVZrRm5BR3NhU3JXTF9TUkRiTGZ5dlNLcmROLVBEVlREMVMyVW1DdTRJcHRSalZBREFZOXZRQ2ZwZktmeFVvSUlpVUFqQjdneXhMXzFQWjJYZE9NSDFXVlhYaEdING93dGR1b2Z5cEJkT0Vj?oc=5",
+          "ts": 1798315702000
+        },
+        {
+          "title": "Pacers’ 22-Year Christmas Drought Trails Only Kings",
+          "source": "Yahoo Sports",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPY1BhOHRsSlJWcEtyMVVIcFdlMy01YjB2NHJ1aTlRYTdTNGtkcHNSdW11Mmd5S3p5eHdwbnhKSTlaNnZyZFhoUE9OYmE1ZjMwa3Fqa1FZWFhtdk5uNFRsLWZDSEJaWHM4VmJrelpHQjVLb0c3bFZCWk5HNHNXUEh2MElPc2xpYlhXNXFhQ3V2dmg?oc=5",
+          "ts": 1798315565000
+        },
+        {
+          "title": "Far removed from ‘Linsanity,’ Jeremy Lin is continuing his basketball journey behind the microphone for ESPN",
+          "source": "The Boston Globe",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNT2hfNTZBNlg3UkFpZkY4dVI2X3F6eF9yVzdCUk1ONVJjWE5KQWZ6UDVaNkN3SHYzTmF6UGZ5eUVFRERXVEtOb3hZSGFXSndQZmtmTm00SWxBQ3BlT0lyeUxUWkhxTTVob2tjVHl2ZDFRNUxadG51WDNaenRFc2xQbg?oc=5",
+          "ts": 1798315210000
+        }
+      ]
     },
     {
       "key": "nfl",
       "label": "NFL",
       "items": [
         {
-          "title": "NFL results and movie reviews, plus Wemby’s catharsis",
-          "source": "The New York Times",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNZlU2TG0zWE5tdnkwVFVFWWdHdXNLYy1VTElfZ1g4SG1ZUmxRUU9wN2lsX3d5VkFadmVIODUxbkVDYy1HZEtTZjVZNGlmaVZmb0JoclFiODNpaXp4dTRBRnFLR0s3QVNXa2E4YlFpUEIzWEJwSERRZjgwelUwWjE2MVo2NWV6dldaOThmU2tRbTVwcnh3TXIxWm1BaE5fM0F1LWlKTXc4aw?oc=5",
-          "ts": 1798285620000
+          "title": "Which Former Oklahoma Players are Fighting for NFL Playoff Spots?",
+          "source": "Sports Illustrated",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNM2pvMWlIc1FndzVyeDVfVGVUQUluamJWNTlJcENiT2JYNThQa2FvbkRtWXVHOXVMcDg3ZVU5bzJ1a3g4T2hxM2NKZXBNX2dDWTZCaUJNb3p4SWlZWnY4THR1TkExdFQ5bFppUDNPc29qRGxYUGJxS3FDMFk5R1FmMUJ3cV9HLUJucDktbUxhSmtkNEc3cWRZWmVPcEE3UGhlUWpkUllpZWVXaVp6dHJqeHdXUEx3ZkVuaTdjQjQwdw?oc=5",
+          "ts": 1798318800000
         },
         {
-          "title": "Jaguars vs. Cowboys: Who has advantage in Sunday Night matchup?",
+          "title": "NOTEBOOK: St. Brown questionable for Lions-Giants",
+          "source": "Detroit Lions",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOTFBDMHliX1NQQVZ1cUpBUkFZVFktTE0wTk1HaFpJNUVNY0p3QmZPZ1YzMmRYWlNQb3VjY0lLTjJJM2tMZWh1b01abmpUay1mRUlVNUtxTmdxeFBqUVpsVXNyTHBMM2s5cU8wem5pT1pROTZIV2x4WlFnbWplanJ5ZUpDV1BKU2ktWUpDbE5tUlFNMi1fU3c?oc=5",
+          "ts": 1798318395000
+        },
+        {
+          "title": "Patriots’ Christian Gonzalez lands on injury report ahead of Jets matchup",
           "source": "Yahoo Sports",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPcVMxTWc2TWpkRFVRd1prQzFUcHFZNXNPME1hclZfZWwwVmVQcWtxVmhsM1ItZmFGS2F5X2lRY0dRSTVPSzhUM2tiRHFrQlJudHEwVlhKNlBIMWxBY3Q5OWkyVXZsOXp1Vk5reE9DNjlOZzNGWXU3TjZnNjMwb2J4dUpDTFgwRTZvWXAxUE5NcWxVdw?oc=5",
-          "ts": 1798284810000
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPQzEyand2SHlyRnM5bUZFRGhSNTZMaVNuU3VCSmNXTWVCVlZ0Q2toQ0pnbm51dE1XQklvRktNUUUzX2tuVmoyeW5MdU5ucUhOd1BtSkhaS1JPQ2s5QU1qSGVweEVpemZicXQzUWlNMVlwV2JuMTdrS0tRN2pWSERzLVFNMUgtbDBZb1oxd1pDVG1MN3I2eGI2bw?oc=5",
+          "ts": 1798318079000
         },
         {
-          "title": "The Bills switched things up in Denver. Will it set the stage for a happy ending?",
-          "source": "The New York Times",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNTFhrUzMtZHBhc1RFeDZTdkxJMmVCc1pFdjlNaHpHMGxqd2JRUzRteXdEUFdBTEl2RWlfRlhtWk5Dck1sSXIxVjVQVUFvVDJReWkxc05WcE81cTdlTDFyREVyZXJUUEk5Wm44OG1LV0JreTh4UC00VC04R2ZEdTNpclFxSEFva0xPN3FsWVNydi0?oc=5",
-          "ts": 1798284652000
+          "title": "Bengals' Chase Brown out vs. Colts; Samaje Perine to be RB1",
+          "source": "ESPN",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOeVFjLTdvOS1nSVowOEMxWmtQZEo5aTI0RklCOVFvdEg4dzZYaGxRMzJabTZzS0ZVS2pBbjVhTUVmUnVPSm9VUXRTWU9OZGNyNVdBQzNMX3hxYkJDSS1mMHhjdGljaWRLc1ZtUzB4OTh3UzNBN19LNHRlakFnOENMQWpsVGNtcHU5dU9IemJwNnRNVVhjTVE?oc=5",
+          "ts": 1798317960000
         },
         {
-          "title": "How Ben Johnson’s Bears embraced a new center and old-school football to beat the Packers",
-          "source": "The New York Times",
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNYVhxakJENy1ibEplYUdsczljU0RFUGFUTURGUDh1Wlo0cVlyUHVCaHFHN1FkM0VCdnBQdHFLUFB5NXdESVh3d0hpM0tRUkpKZ1JGcld6WUZoRjlFeXBIbW51aEQ3X2xCZWd3ZVhpaUJBeDY1cEU0VGNBTEJxeW43Y2RUQWhxd0VmWFBMWUNwSkhONnJyNnc?oc=5",
-          "ts": 1798284621000
-        },
-        {
-          "title": "“He Think He Pat McAfee”: Ex-Bills Star Takes a Shot at Ryan Clark for Picking Bo Nix Over Josh Allen During Netflix Christmas Broadcast",
+          "title": "NFL Injury Report, Week 16: Latest news, fantasy football implications as Bijan Robinson, Drake London, Chase Brown, Bucky Irving ruled out; Amon-Ra St. Brown's availability uncertain for Monday night",
           "source": "Yahoo Sports",
-          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQUGtOYThfMm5sRnpvc1BZcGNjTW8zXzU4bUxSTXp5bEpmTzktWW9IcDR1dEx1cVFaTGFVaGJPWnRORy02ZDQ1WmoxRHlqYWJJUFVVZnhHaUVrSWpLOVFKbUdNbTF2MHBHX1IzLTdmSzRoMFFkU293WklkZk5lWTJIS2xZZXE?oc=5",
-          "ts": 1798284600000
+          "url": "https://news.google.com/rss/articles/CBMi5gJBVV95cUxOQ0pTU0hPOE4yYXBCcTZ2VmJCQVJCN0hDVzNseHdyazlIWUo0aWdzbHRpQjRocTJxZTRGUXJHM0V4QmstYTMtQUQ5NnlWY2JEUlYzUUVQSmdfanh5dzRpR3NOVmJvZmlTUWxienJBYlE1aUtJbnVmYUVLZVJxQVVSamdpUzF6cWxSelJWaEFyZERFeXNNUzEwWXkya0VDamUyRmx4SDdoTHIzOThySnBmX2I4U0s2RllFcDRTdGt5TzRQLW9YZERPN2FZMDdtY2E4WC15X3FfS0RuMEhyTnkzOVdKSG1xYnZmWlpTeXdQMGt1X2hKMFhyeTZfNTdzVmlrRGppeWtKYUhCSko0MF9vU2RJZzZzZnAxaGM3cEVScXBOZkdLbWpGeTE3MjhvMTZ4REtsNHBUVTdmcE1fTHNWZFQwd2JTQVRfZE1WclVjMTF3azJsN0FZSGdOMl9UanBfS0NVQ2xB?oc=5",
+          "ts": 1798316496000
         },
         {
-          "title": "NFL delivers Christmas Day drama with three tight games that reshape the playoff picture",
-          "source": "CT Insider",
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQU0hYSG00eE5ETTkyYlpIaGh4eUJhWUNaa0RJVHNxNjR3WUtVaXZQdjVpanVMdjRvUW0zSmhPQXF1YXQ3Z1dobVNCd0pHQ0NXM1RBMDBnUmZaTTZ6bEJHYWwzUllkWkxXZUtXMlRqMnJWSmhpaEdJVHdJdFBEMFRsNGtXN0FqZHU0MUVzRlN3MlBEVU9uenZPLUFXRFJBUDBJLUlFSzR3?oc=5",
-          "ts": 1798283857000
+          "title": "Joe Mixon's mysterious previous foot injury is 'similar' to avascular necrosis, Seahawks GM John Schneider says",
+          "source": "Yahoo Sports",
+          "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQSTFSRk10NFBJRm1wYkstcndPYl90TVJ4RktzVkk5a2Zqa3JRc3JQMThNc29qcXpBNVo1RjVzNXdoTEtsU1EyX3BnXzFKRDA3NVpUdXNfMUlvZFVEWlpSQk1DakI5d3pYWXJMaHhRcWJwd0FiSm1td1ptc283UER1SnlBWmdCZGEtUEJqbFpJRWxjWWtQRFVaU0Fqdk1FS0YyUTVON0tPcmM2VDlaZXZxekpTQ0V4VFVneVhmU2gwZ01iV1ZpUWdMM1l0cVRZRW9xMXlCNnNFVUZJdlM0OTlsYlJXR3ZhbnFpbW1paElQZXR0STVLTG9Mbm5DcXAxc25KNUxj?oc=5",
+          "ts": 1798316342000
         }
       ]
     },
@@ -52,6 +89,12 @@
       "key": "tennis",
       "label": "Tennis",
       "items": [
+        {
+          "title": "How ATP and WTA top 10s at the end of 2026 compare to how they looked in 2025",
+          "source": "Yahoo Sports",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNYXF4a3VJbjFsdGZtSURGTzNQdFg5dXdaNmo3SVhsNU5KZ3RpY2RvVnJuRUoyNmZjWW05Mkk5RUhrTG5XN3lGX1h1SXdKQTA4OEZoYUEwRVcyelhyTnFMejR5M0ZSb0Z4N0JITEFucjBIZlZZdEFQQkdmbGhXeDRNQg?oc=5",
+          "ts": 1798308000000
+        },
         {
           "title": "Five ATP and WTA players who had seasons to forget in 2026",
           "source": "Yahoo Sports",
@@ -81,24 +124,67 @@
           "source": "Sky Sports",
           "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPQmI5dmJjZUZRclhSTHlialVlTThiSy1BRlpTSmpOVUlvbnNOY3FXT0hiRWJ6NnRYQm1hYjVaZnJFSU9Ob3hFeHNxRHlrOWRuV3FTMEZWWFJXU0wyY3pQT0tzVGRaT3BFX0xTX1BpSnBFaDAyUWxaM2VDOTdJbEt3ZG5ESlM1TlBCSkw4MHk0a3A0RHk0Z2FSQUQ4TTd2Rm1qYWhva2VoZDRLOW1HNVBSS25QdVVpYi1XY1dOZ1pvSV9iNWk2ZEdJdFF3?oc=5",
           "ts": 1794816000000
-        },
-        {
-          "title": "ATP/WTA: Alcaraz and Vacherot shine with silverware",
-          "source": "Roland Garros",
-          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOSWxyU3dIbDAyZ2NJMVo3eGc0NnRKUGZvTzZBcjFOUTI0U0t5akVFRDhWQzItczRFanBzN19OdHB3SVBSZS1sZGk3MXBWNTg1NTZqY2JaZWZiejRYa2N3aFA1R1dYR0FFUGtMOWUxRG5XTU93OGJmYUJmY3FGWXo5U2s1RTlFQkxVV1NOeU9OZnkwM0hsaTV4REVERjc5VkQyQ2VUOFlYRmhKQVJEZGpLY3p6YU9rSGhPc2lfZjEwb1RkNjA?oc=5",
-          "ts": 1793606400000
         }
       ]
     },
     {
       "key": "worldcup",
       "label": "World Cup",
-      "items": []
+      "items": [
+        {
+          "title": "How Two Torino Starts Could Keep Marcus Pedersen at Olympiacos Despite MLS Links",
+          "source": "Yahoo Sports",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNS21LcTRSS19GUnhGX2lxQkVlc2lHNG9md0x2enk1dGlwM281dldRQUJqczFTN3NRaFU3Sl9vLVlXNDdzM0VQN0NCVm9SMzJzREluWFRieTljSHdLbzgycllvYWswVkRLTm9CREFCN2hiS2VFRG44QnpWcU13cENkX2ZVOGhnNFRrWkctSg?oc=5",
+          "ts": 1798317021000
+        },
+        {
+          "title": "Ousmane Dembélé Looks to Defend His Crown at the Globe Soccer Awards",
+          "source": "beIN SPORTS",
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOSUprS0NZdDJ4azRsVGo4ejREMHVGQ3Z5NnIweEtCem4zdXhMbUdqazFPemMtXzJQRG9fdGg3RlBOOXZCQXVfYm9vXzcwSmV2R2p2WUpLem1OMl84WXhLWHdCOXFVWF80b2RpZmVMRWtzVmxKdC1VekNqTjM1a29ZaHlRaTE4R3hNM0lxaGV0TGEwOFZvNFdWWW9pMXRQcng5VjRWMGg2bUswNXpDalBQQzh5d29Jd3I5MnZjYlBUTi0wUkFmMkFtV1B5Y0FJQmRIWWhMZg?oc=5",
+          "ts": 1798314465000
+        },
+        {
+          "title": "Morocco in the firing line of Spanish comments: Madrid raise the stakes over the 2030 World Cup final",
+          "source": "Yardbarker",
+          "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPMnJ6UEFuZUFGaFFkbTN3T19UWUgtOVVKcktFNVgwUWExX1l3T0o2bXNiMUhBR0ZjS2lzNGd1R3BuUU1iVFloZy04V19EenNzazRuM1lXWVBQcVRCbXJOdkV5N1I4R0FjSTBMUDNGQk1ILV9aWG5EaEpicjJpOWZaTFBjUEotMVY0TUM3aFp2cXExNGZfT0gtOVFrdGR1LXlQbnVsRTBDQkluanpkUlVkTHNFdHFDSEhtQy1lcjA4U2xLTDZ5TDNqV3NnME5kRnh6TF9zaXNPNV9vbXVCMkRiR01FazhCWGtpNDR5cXVkdExoU0k?oc=5",
+          "ts": 1798313938000
+        },
+        {
+          "title": "Bild exposes how dysfunction, indecision, bad communication killed Germany’s World Cup hopes",
+          "source": "Bavarian Football Works",
+          "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQZnE1U2FwQVRPUDZQYWlXcmVIb0xFVlFnMHBiQlVTZUk5ZVZMT1IwSWNnMGxDOVVEcjNnVWVNeHV5NUFyRzNkQXMyYVJlSkhYN1ctV196WklxTnp6ODNVQnZDYUdCZ1JsNHpMZ05DOHNiOGV5SVMtdHJDWTg5cGdQdEhDS19jT0NTRzBmdEtlSS0xQ3JHbF9mSndDY3Rud0ctRGxQNGZzcmMwWlpvMUxvUzd1cWFTcXVLTU5ZSmZ1MVBJaUJEWHFCZ1BsdHUwWTdiQVppazBRZ1BYNE1sWll6Umtmd29qVFN2d29ZRktTaXZQd0ZlZ0E?oc=5",
+          "ts": 1798311600000
+        },
+        {
+          "title": "Brazil 2027 fever builds as Women’s World Cup tops 1M tickets",
+          "source": "Diario AS",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQV3ZkOHJkYUVWd1U5dkg2S3hobUhjMTdqdWlETUFmNEs1bVhzVmlBSG9GOFFsQTY2QUkwLTRqV2FhRFFkblZnM20zd0wzWkc1X1VKMDJNamkzTlJ2SmoyRHdvaF93b1Q2YXdrX3A2TEExOVZ2WTRoaEtUaVY0RkI4eENYdHdPTUdsTE1SZS11SDI4MG5URkt2QWdRekPSAbABQVVfeXFMT3RLTEdaNTNBQzJST2t5aWNabHdzSVdRLTktU1BZNXdsblhrMTk1T2lGNWh1dUNhT3dRSUR3RGZsQm1rVVFoUEZEam91QkE5cUtIREwxYVFtVC0tNFFCTUJEbDZPb3Nodm1wdHBxbk16bUYyMU9pT2pXLXNMTmFHbkxnR3JrVnZmTjVrNFRFNWloUl9lYTE2Ni1hV242RWE4U1UtV1BwTFVacDV1QjMxWVg?oc=5",
+          "ts": 1798311545000
+        },
+        {
+          "title": "World Cup Champions & Latin American Soccer Legends",
+          "source": "SportsGrid",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPNElMOGIyandRZnZHVHZQQV9Dd2JpQ1Nzc1pUU1lhN2dQVXhvR3FaNUxWV2hndHdNMTVwX3RMMzdKcGstVHhfMEJjOEpuU1gycHhYWnhHMHY4RUNRLTg0QUZ3cWl5anNBVGYzQXplbl81VngtSlEwdnBKSG1PdHlkZW42eEhYeTRRQlVKdmh4ZE9Oc1U?oc=5",
+          "ts": 1798305090000
+        }
+      ]
     },
     {
       "key": "macro",
       "label": "Macro",
       "items": [
+        {
+          "title": "Core PCE Inflation Rises to 3.4% in November, a Three-Year High",
+          "source": "immigration-analytics.com",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQQXJYWU1WNEd4c29kYlFBUnRlNXFyZDhINHVoWDFvbDlUYTYwbTJpZzhsbS1ycDN4ZmVKN1RwaTlQdGpHRWRfUW5FNGl5TTRxWjJSdmU5TVdoNTBIZmFRZzh0bHpCMDdidzNSbHNQbjNmZ2JJaTFWakpSekkwcklwNFlmSHNMVjU1a0RydU50ZnhiZkJpWGI0?oc=5",
+          "ts": 1798304815000
+        },
+        {
+          "title": "Federal Reserve minutes dominate a holiday-shortened week, providing insight into inflation fight",
+          "source": "The Washington Post",
+          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxONkJnZnZUMU9jRHdXODBUbWhoY2liNE12U3Via29VczNWNFNTVjFVeXRwM1AyU3dFUWs1Y2FmVm5YVF9nekhXY0hnMnhOQk4xdHpoYnpGWkUteDdlcDVRLUM3SE1Oa1RpSXZGZEt6N1hjSC1GZU1CVjRsS2V6NFdJdm1fY1RUdU45ZWJoQWxRT2ZzSmNIazdBNDg2QzduY3JIZXIxVmNIcl9nUzZDUk1OUllMLVpIaEVMcXpXMmVUM2tISjhVbHB2dEhLOEZxX29jYTNUWnRNNzNnSENx?oc=5",
+          "ts": 1798303992000
+        },
         {
           "title": "Trump and Federal Reserve set for confrontation in 2027",
           "source": "The Hill",
@@ -106,16 +192,10 @@
           "ts": 1798282800000
         },
         {
-          "title": "The Stock Market Sounds an Alarm as Investors Get Bad News About President Trump’s Economy",
-          "source": "Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQYkFaMnh0MFQwT1JKRlNYanE2bEMwS1JsdUtLdk9QNzh3QkZNUThIV0diT2VqUTl4dkRiSGFpRXRwUlMwWmRZbGFJblBZOUkyZGtEWGRyeFRELUNYMGNyZW1pQzJQVTVUTFFJeDk1MlVPYzVjU29SLWY0THBIYXZnV0twRnBiYzJFZDVyTGpIX0hoM25MMTBIaUR4TDVFdGViWEE?oc=5",
-          "ts": 1798279682000
-        },
-        {
           "title": "Persistent inflation keeps Fed on track for further rate hikes in 2027",
           "source": "Anadolu Ajansı",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPRThoSUdGbHJhUlRJOTFURnRJQTJEVUk1WTRhT2pIV2VNRnkxZGZYWGdLZ2xVajRJNHBnQTJJTVJkcUZlLTFWcFdWS0MxVERnS0E1dnctZUhJSnZrZHB1ODRad0FqZmRtVjhPZWJ1SUlYN1FKOFpKQ2VNUnFRZlVONFpJbjdoM3hmWU1WUVJlM0hvel83TmI1Tk1GUjktdmJRV0NVR25iS2ExSnM?oc=5",
-          "ts": 1798277190000
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPa0Z4ZjZpVHpSRkh0VHlsdlVFeE5USU9hUnh1U0ZjMG5sMjE5enRORDhpc1hVMk9nekZoT09IZ1JqMWlMNW53RHpRVmowMEVRdjFNVUd4OW9BR1BlalQ1cWsxdmI1NTNsaHB2UktNbktxSkxHOTFGeWtCamRnemlNSTJFd09mZ2Q4SXBDYmVXbFdya0hmX3hyZVBVc3R2TmI3VndMOFJsdXlpOGIyaDhMZQ?oc=5",
+          "ts": 1798277161000
         },
         {
           "title": "Federal Reserve minutes dominate a holiday-shortened week, providing insight into inflation fight",
@@ -128,12 +208,6 @@
           "source": "Stocktwits",
           "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQT1ZzZ19fTDNXanNKdE5BRUVFNDltaG1mVktaWUhwd2tPSEdPaEI3Z1R5NktaVTJnNnNCVkhEUmVHbGJ0YS1QYmU5b0JkNzd6QUpzckZjR0xER01jQ1JCeVV4Ri0yOXdGUEM4Zi1ONlN5VzNqc0JGWGM3ZXJ5eDMtTkVPc3dfQzQ5ZkFtWGtWRTRTX2FBZHRxOUFadE93dVNDeHEwMUMyMDczQVpBUG1QNjd0M2pod2hFZ2NYeE1sbFZ4U09NT3lhOEhTQ2FDV2RLMnk2X01FWEdiYUJwYjl4Z01NeGE0NkRMa29Tbkx4aVlfcUNJWmZFd3dPR2NjTzlSTjBKeGt0RGY?oc=5",
           "ts": 1798217233000
-        },
-        {
-          "title": "No Fed Official Has Leaned Dovish for 158 Straight Days, Bloomberg Economics Warns Rate Hikes May Overshoot",
-          "source": "BigGo Finance",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBubG5IRDVJY2RlM25aQ1ZkcTYwTjRrMVpvcUpnQzhrNjEtd18xR1FhMERpeUtlWkRxTTJacUlQV3VsVDllTU5Xak9Cd0FVcmpmV3I5QVpzSWZNU05XdkRZVTlkYXJGVHNZeWctZUM0UXJXaWdxNnc?oc=5",
-          "ts": 1798208700000
         }
       ]
     },
@@ -142,47 +216,84 @@
       "label": "Markets",
       "items": [
         {
-          "title": "The Stock Market Is Flashing 4 Warning Signs At Once. Here's How I'd Invest $1,000 Right Now.",
-          "source": "The Motley Fool",
-          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOWjhlX1pXcGlOS1dQXzBlYloxVkNnQllHYWt6VVMwdVcxWGdUNjZ6ZVBKNl9YY0FFZ3cyeE5YcFQ1ZDllc1lRejN5MmdqNkVoUDdhekNrVWF0V1QzM1lfX1ZHUldhYTQ2RUxhQ1c1Mk1nTlhrdWNzVEVGMDBkcnEtRFg2MDEydW41MmdKdURMQnhSMDNLcWloSVdDem9EakNxRzVqZjVyeFkzeTJHMkhaOG43bkJDNHdZTFVpTV83RGZSTWJpcUo5TTlXRjdzM1JBVFE?oc=5",
-          "ts": 1798283762000
+          "title": "Top Reasons Goldman Sachs, UBS, and Deutsche Bank Are Bullish on S&P 500 in 2027",
+          "source": "Benzinga",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQVzZnaXd1eHZrcU1Qc2RIb0QzRW9KUzR1V2ZqX0tidHEyck50SkFpUnZiQ0NtellUeldKX1lTZlZSUmNqNTZDX1ZBNThBN3MzeS1YM2M0WmxTR3l3YXZLcGVRMUEyT1hBRFZoSm04YlRKZDR4S3pNN3h4aXBPdHBTbFhQSU5tRDRZTFh1bXhMS0VmNG0tX2FNMmFLNzNmdkp3MnRjczFZWG9FU01lR3cweFBib3pWdV9RRmhCVVotdDZZcU9OYnFIcWJjay1BTDg?oc=5",
+          "ts": 1798317005000
         },
         {
-          "title": "The Stock Market Is Riding a Streak That's 19 for 19 Since 1950. History Says This Is What Comes Next.",
+          "title": "If a Recession Is Coming, History Says This Is the Single Best Investing Move to Make Right Now",
+          "source": "The Motley Fool",
+          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNOGNHc1EzYXk4VGJhT2M5NmVYakdxUHBVY1VEdHRIZEVMd2Y1ME4tb0dTbm5DRzBRVTJjS0dyVlBmMW9vbHh0VU5kcWYtYWZzQmhMWkhsYjRvNDhjaWlDLW9ydHl6UXpycjROZF9femxiN2pEdEJnaklQN2FDLWFRZ2k1Z0s4SzdUdERYMGUxeFBtWFVuQWlRYXhKdTlObDVRc1k5SmcxUU5kei1BYUpyWVVCX3UzMTZBRkJVSjhSbkVOOXN0eTUxNHJLMmdTdG02MG9V?oc=5",
+          "ts": 1798317002000
+        },
+        {
+          "title": "SpaceX Is Worth $2 Trillion but Isn't in the S&P 500. Here's What It Needs to Get In.",
           "source": "Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQU2lOeUdTeWxQc3BRd0YyTXhKUnozUlUzN3AtUG84M2VvV3FVVkpzckR0S3hWREFzYldvSjZBSjBGcWNaYmJhZGVtMVlBQTczNFAyYmhxelQtSmNpWmRPYlcxaEFMU0lHLU43N3BrUEFxdVlPMmIxRXRUc2dXRDhsTlEzelZBdkk1RGs0RkpLN2I3Vzc4aXdzUzB6QW5ydw?oc=5",
-          "ts": 1798280521000
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNcXRmU201alNmU2pXRFZLaVNoV1g1enpVUDBLTG5CaXdiaHZYbUF3LVVSc19UQlh0VV9yRU1LaXBWRi04ZGpoTm9faXpYQUN4VlJxY1lJemNabDNUeUhVU1FNeWtMdlM0V2VfNGV1VXp0eUdPZHFYbzhKdU1wZDBkWXJCQ1NhSTNGTzNBbEZQbTNfUWZUR3NROQ?oc=5",
+          "ts": 1798315502000
         },
         {
-          "title": "Fed Raised Rates Despite Job Losses, Echoing a 2005 Move That Preceded an S&P 500 Drawdown",
+          "title": "SpaceX, worth about $2 trillion, cannot join the S&P 500 before June 12, 2027",
           "source": "PrimeXBT",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPWWlPRzZEdWlyakVudW5ubDlLVWZxRFVFRjlBUDhkYnBCUy1pem43UlZwV0ZjeGdIcF94YnFpWGFVTkRxRTFxcEZTYm5DazM5c3N6bmd2bEl5T0REemEzZXFmSlJyZTFSVm5SaUJUTHZrRllIcGw0QnB6NjZuZ2tvcWRDZWRvYlJpRGZscHFGd0dLZWRsSS1XLTFUOVBobUszeFZNcTRrcndnQQ?oc=5",
-          "ts": 1798279306000
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOSUVnSWpTWGhHMGJDLXpENU5KSjdIX3BBeWQ2VUFCMUZLODV4R2JzNzZXOE52aGpVbGk5VnI5RVU2M0lVSDVLMXV4SDN2aDZXRU9zVE1nVnZwemFfdDQ5bmhEVUJubUVUeEY2dHJfUms5M1NnTXpmWVBpdG1obF94STgxRlpudTNycjVyVlk2ZWNhN1pZeVhodWliUDQ1Q3B4?oc=5",
+          "ts": 1798315333000
         },
         {
-          "title": "The Stock Market Sounds an Alarm as Investors Get Bad News About President Trump’s Economy",
+          "title": "SpaceX Is Worth $2 Trillion but Isn't in the S&P 500. Here's What It Needs to Get In.",
           "source": "The Motley Fool",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPaUZoWHdMV2JrSWZRYVZJSGpjZ1VrMFFYeG1wWVF6QlpIMzZUYXh6dlBpREp2bm55TXdYLWRFclZabmk0bDdrTFBqVmg4ZDZINXAyOVp1cDZmRzZnTEh4am1ZdG9fZS1SeEtEeVd3MlZOaWhkUGcwdEs1SGVhMDZUWUZVT1pER0hvRXlYRkJha1BFd3A0QW5oazhxeVRZelhzWWc?oc=5",
-          "ts": 1798278482000
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNV0VFYnRJREhqWGlOQXd4c2FjWWNSUkp3RXFkdlBVMzZMZ1Vrc3V0QlJEY3g0RWxKZVh6VDBZRTFIay1HOVRzZGhJb0hnRnh1dEF4R3dRd3pnaXg2d0tqUE5ZREFURm84cVBPaUdpZ0hJVm03c095d0tPVFlZY3pndWd1bFEyVi1rTzhWMkN2c1NxNFRndThvMGM2V3pWai1GS2toVDdsWXJIRnIxM2c?oc=5",
+          "ts": 1798314302000
         },
         {
-          "title": "Stock Market Investors Just Got a Rare Warning From the Federal Reserve. History Says This Could Happen in 2027.",
+          "title": "Growth Stocks vs. Value Stocks: Which Should You Buy in 2027?",
           "source": "The Motley Fool",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOR0s1TDVnazBsR2lWRFZ6bm51Y3cyUkdwYmJmaGdLUnJzYXBZMHdvRmZLM1hiYnc1LWhGc2lDcGx4d0RWaVoyQ2plSjQ4RXhOdVBWR0E2SFpoYll5YjVvME5ucF9TMFlJdngzQ0lJVkhiYVR0aFkxX3U5STUtZkFBUnotNTZZbGlnQ2FxVVZlOFVmY1B0U2dzLVlRNHZLeTda?oc=5",
-          "ts": 1798276322000
-        },
-        {
-          "title": "The 4 Best Stocks to Hold If the Market Gets Rough in 2027",
-          "source": "Nasdaq",
-          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOODNIX210eVlJVVNuU19fV3E3M085T2dSRlY5dTdYa21tMGFpODRwekhSM01OcWJHeDhNTHhJVDkxN0FlLXVTdTRnWEx2NG1xZmMyQkFaaTQybDdzek1LTEpDZzAyVFdvM2EwbU9jYzBUa1VSMzZMVVgycHozbGNZY2lR?oc=5",
-          "ts": 1798271160000
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPLV9PVC1aVnJsZ1RIc0stbXFfZkhpU1R6Sm9mUWVKOV9zdU5NT09KbVB4czNsUUhvdkd4WXNCVXFiaW81cU5HSWJ4UHZMaUZZVUV6c0Nmb1VUZDgyOWlBdlRMQXY0UWdwcHROaXlqOVQyb1E1d0tyZVYwVVhscG9YZ0lqOS0zMWlqZjhEa05DSEwzZE9vWVNSSXlXZkRjaUdOWmM4?oc=5",
+          "ts": 1798311602000
         }
       ]
     },
     {
       "key": "biotech",
       "label": "Biotech",
-      "items": []
+      "items": [
+        {
+          "title": "Biotech Regulations — Global Pharma Shifts as US and EU Overhaul Rules",
+          "source": "The Korea Daily",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1XeGdTSXpvZVdRVE1CNXp3ZGJlZ1BPQnZMM3VielZ3RnZNbkVxR1R4ZE9tRjdSeGNESEhQdVh5cmhOeVhVZXBZQUNfU2R6bENCTVh0c2prVlY2U29feGxQTVA2YldUTmFDUjZodkxyRndqZGdkY3c?oc=5",
+          "ts": 1798105419000
+        },
+        {
+          "title": "Why the US’ new clinical trial rules will not blunt China’s biotech edge",
+          "source": "South China Morning Post",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQOXhUM293aWg4M204V1BLMzh3UzlSamRyd1dGYW9iQzVyVnhRc1RfQTdURVVHbUdydkhpMUh6aUQzSDB0WmhjQVA4Q0I2OHI0enF6eUF0emFxUmtTenFZeURDX0FUNTBhMmN6X2owUzRlcXIzVmdkclFBOUg3WTVoaE84WTNGSGJDYXowUjZ3c3J1cDB6RW9oRVpCMTI1NWIzM1RwSEV4aktmX2VYaDNVMGc3eUhOcU12a1JBbURvUXhIeDZfMFhzRm1HUdIBywFBVV95cUxQVkRjWjNBdmJpUFpDTGVYbjdzc3R6M1VocWJvOU92T1llLURxVUE5S0ctOVIxYW9kX253U0pqZ3NNZEhFRThBcUNUdGF4VDZHV1lZdUEyaEZSaWc3aUdmOG5ZU2ZxTy1nZ2tpQmtQdV9DZmloUlFMUG1GQkZCQ3BjSzFEblBuejl2bmtZZFlJdVk3S0FRczlsbDJ0UGcwYW1HLWQ4blc5bG96ZjMxQkd1endyQ1NhdlRKeHZoZkozSEZ4eDZPNkQxeGpzaw?oc=5",
+          "ts": 1798005608000
+        },
+        {
+          "title": "Servier halts development of menin inhibitor over ‘unresolved safety concerns’",
+          "source": "Fierce Biotech",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOWFl0R3Vma2hnUEZ4dVFVRWFSRW9aT0FJMkdCOE8wZVBaaTlGTXEwQndRWFh0UGVSVVZCVVl5dGhWVWFSNVU0TnNjTDVmXzZsblU5cXFRZzJhd1NUQkF5T1pBSk5FRXE5NklTdDBQZWFlVnUyZWJmdVhIRDlzLUYyV3lkeHg4em95OXlmZTU4WU1RaVMxaTF3MFRtb2ttRTFzSjVjZVlJS2dzTGR0cE1Uem00NkhCWTVkazJGNEh2ZjNSZUQy?oc=5",
+          "ts": 1797970200000
+        },
+        {
+          "title": "KoNECT Strengthens New Drug Development Support With Former FDA Reviewer and Global Experts",
+          "source": "헬스조선",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQZ1VnZk1HaHk5eDFBRWEzRjJqN1FpVmIzVnctSVo1eFMtY2N1R0cyOE1MQ3ZBdE9wZjhKaW9tMXBzOUl4UndrRnFsNDhRZjVZUkJ6VlZpSXJBSTNsRlhlV2d5NW5wbDF1cTZKZDBCdENoUUo4LXRLOG5qRFhfQTNKb3Jramc1b2pURVE?oc=5",
+          "ts": 1797583065000
+        },
+        {
+          "title": "Drug Development that Moves at the Speed of Change: A Future-Forward Perspective",
+          "source": "Fierce Biotech",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQLTZoZkk5Z1NZdFBPajBJWnk4MVVHYVZ3YU55SFozcTl2Z2FDN09wejYtanRqN3FtT2pscVdySmY0Z185T1RjQ1lJanJRUDJhMW5SNER4RUxYeENadFJVMmxzelRpcmIzekdyQnlBUEtJSzg2R0NIeW5YYlBxaVRWWGxENmIyZHl6REx6NHNkcVFMaFFDVGFIRDJ1c3hPaVBSWHBWYg?oc=5",
+          "ts": 1797235200000
+        },
+        {
+          "title": "China leads global clinical trials as drug development gap with US narrows",
+          "source": "Chosunbiz",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPSjVEVjNmNWJMWUVWb1lHUmJDQ1pfUzc0dk5QYjBsb05GdUQ4TmZiY19hQ0lidF9fUWhIbWo4Y3VMcTdIdkd4aVhCVkRRelZNZmhhMjd4OWg4RUlaeDZpeFVpX3QxbE91NjRUWV9JNm5COS1qQzA1NV8yeHI0cTV5UNIBlAFBVV95cUxQWkhsaXpMQl9WdUZGcHlyRTRWZjVOWjRVUnNLQVBjbHBqZG5IbTdIcENCQklKSzN4SU91a2xGMlp4eW41UG9lQlVySk5oQkhKNVhhejM3X3BGN1JJbjlENzhIRjJYbnk5ZjR0RDRsTFB0d1Fwa3NMSWN6Tmp4cm1HOFkxd1dlLXNFbEhCeVJ4cXlEb0ly?oc=5",
+          "ts": 1796947200000
+        }
+      ]
     },
     {
       "key": "biotechmkts",
@@ -201,12 +312,6 @@
           "ts": 1797984054000
         },
         {
-          "title": "Gilead shares gain as FDA approves CAR-T therapy for blood cancer",
-          "source": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNQ0hHUTRKOGdvb25HelhhOTluTmlkUkxSVWk0UkE5X1U0QU1GQ1VHblJOSUh6dnN0YXZvQ3lHckVIRDhlWEs4LXdzc25maGRSeHBQV2lGN3hYR2h5dEU5UnRmN1AxZkYzclJBM20xM3hDblRlZkJnMjliYVQxSTBQQVNkSzU4eVZwYTE2UVVmbENpSDBucVJ5T2FaR0E1aTlCODludQ?oc=5",
-          "ts": 1797955958000
-        },
-        {
           "title": "Gilead (NASDAQ: GILD) Climbs on FDA Approval of Zenddmya as Carvykti Partner Legend Biotech Sinks 11%",
           "source": "Investorideas.com",
           "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQRVdaRjBBck5qd3BxSjZNOXV5VDBaWjg4Mm81YkRuOVpZb2FZZmY4WU9mZloyeUh1RXdRRXZxS3dnSmkwOUluVnB6Snc0UkxYRWhXcEQzUnJkYklCaGktTkhuR1E3eUtaM0R3dmlVOTFzRzZjVTZuT1lPOEQxcDV1UkpFRER2VlpZMG5VUFJibU1MbFRDNUJXS0hLdVFuMENKRFFHNU5uT0gyaGlXbG1rcA?oc=5",
@@ -223,6 +328,12 @@
           "source": "Quantisnow",
           "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNWlBwUUJnR1M3eWQ4Z2Nvb3dzVEx1Sy0tX3V5Ukd0WTdvOVItY3Q3MjNzV1VjeVVKbUZLcXA4Mkg1N0Y0QnVwenVrUDgwVVRINmpvU2c0ZmJmZ2dCY25vdEJZWHhPNnEyRjljN1JuWVlVeHY3QmNKSERReExDai1VSC1CdmtxWVk1cFpkZ2FhVDRKUnB0Q0RvLTBnNkNZXzFLWk9LNk5Qanhlc3A4OWQ4TA?oc=5",
           "ts": 1797869676000
+        },
+        {
+          "title": "Gilead’s $7.8B Cancer Bet, 3 FDA Deadlines And A New S&P 500 Entrant — Biotech Stocks To Watch This Week",
+          "source": "Stocktwits",
+          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNa2x6YnRHQURfNHlsaTRlRjlCanh4QTUxWnpUVnlvNk53cUZYcXZjT1l2U0pMZFN1SkFEUFBNNW5LNC1IOFZTLTdYTUJiRlF0dEpMOTBSalJ0eTF0WWpMTThobW5kM0k4dldJblozMVJZbU9MM3dIa1RwOVcwczl5UjFnUEJONVFXdlE5aXBpMHdiWDVpWnJfY1hiOWFMazg2cWdXTlUtdUNkS0g0ekx2SEtIcEhxRUFqTGxYejlGVlotbXVTMzdwREtzcTgtVkhFUTV0UU9iVXM4enNKaS1F?oc=5",
+          "ts": 1797820276000
         }
       ]
     }
