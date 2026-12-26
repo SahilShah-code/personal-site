@@ -1,19 +1,35 @@
 {
-  "updated": "2026-12-26T03:38:32.504Z",
+  "updated": "2026-12-26T12:01:28.615Z",
   "withNews": [
     {
       "question": "Will the Green Bay Packers make the 2027 NFL Playoffs?",
       "topic": "NFL",
       "url": "https://polymarket.com/event/will-the-green-bay-packers-make-the-2027-nfl-playoffs",
       "yes": 5,
-      "change24h": -13,
-      "vol24h": 5961,
+      "change24h": -12,
+      "vol24h": 5967,
       "headlines": [
         {
-          "title": "Draymond Green Available to Face Denver - NBA News | Fantasy Basketball",
-          "source": "RotoBaller",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNMXhEU05KT3A4akdpSThMenVqMjhmbFVfRl9zY0JqQVU0dWRTUk52Z1JsUmRsN09CNWJYV0Y0UG01YkJ4eHl1X3dUbDhsMlFuNGhubjhyQ3ZxaHFjVmlaTTR0Nm1HcUxGRlFyby1jekNlQmlfN1Z0VmJIMEZlUWhKYWZ6bTJERnNadFp4cDBIZw?oc=5",
-          "cat": "NBA"
+          "title": "How Ben Johnson’s Bears embraced a new center and old-school football to beat the Packers",
+          "source": "The New York Times",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNYVhxakJENy1ibEplYUdsczljU0RFUGFUTURGUDh1Wlo0cVlyUHVCaHFHN1FkM0VCdnBQdHFLUFB5NXdESVh3d0hpM0tRUkpKZ1JGcld6WUZoRjlFeXBIbW51aEQ3X2xCZWd3ZVhpaUJBeDY1cEU0VGNBTEJxeW43Y2RUQWhxd0VmWFBMWUNwSkhONnJyNnc?oc=5",
+          "cat": "NFL"
+        }
+      ]
+    },
+    {
+      "question": "Will Josh Allen win the 2026 NFL MVP?",
+      "topic": "NFL",
+      "url": "https://polymarket.com/event/will-josh-allen-win-the-2026-nfl-mvp",
+      "yes": 13,
+      "change24h": 5,
+      "vol24h": 10689,
+      "headlines": [
+        {
+          "title": "“He Think He Pat McAfee”: Ex-Bills Star Takes a Shot at Ryan Clark for Picking Bo Nix Over Josh Allen During Netflix Christmas Broadcast",
+          "source": "Yahoo Sports",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQUGtOYThfMm5sRnpvc1BZcGNjTW8zXzU4bUxSTXp5bEpmTzktWW9IcDR1dEx1cVFaTGFVaGJPWnRORy02ZDQ1WmoxRHlqYWJJUFVVZnhHaUVrSWpLOVFKbUdNbTF2MHBHX1IzLTdmSzRoMFFkU293WklkZk5lWTJIS2xZZXE?oc=5",
+          "cat": "NFL"
         }
       ]
     },
@@ -21,36 +37,20 @@
       "question": "Will no Fed rate cuts happen in 2027?",
       "topic": "Macro",
       "url": "https://polymarket.com/event/will-no-fed-rate-cuts-happen-in-2027",
-      "yes": 51,
-      "change24h": 3,
-      "vol24h": 12709,
+      "yes": 47,
+      "change24h": -4,
+      "vol24h": 13489,
       "headlines": [
         {
-          "title": "Donald Trump Just Told the Fed, \"There Is No Inflation,\" but Economists Have Linked 2 of the 3 Biggest Inflation Drivers to the President",
-          "source": "Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPTEFfcTd2Nk1nTlJITHRCS01lWk4zVEo5b0JVOXJMcll6T3MxNjRDc3RHU2c5cFQ2NzJ6WDg1LXZIZ3dzTGlHZ2VfaWIyNG1HT0Z0SHJjRGFiV2poY1ZwQ1ljSzMtUVBtZUJ3VWxOOVBGTmI2cjhGS1h5SG9oNDN2V0dVMXNXdE9mdXdCMmFiR3dJMFhCcEE?oc=5",
+          "title": "Persistent inflation keeps Fed on track for further rate hikes in 2027",
+          "source": "Anadolu Ajansı",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPRThoSUdGbHJhUlRJOTFURnRJQTJEVUk1WTRhT2pIV2VNRnkxZGZYWGdLZ2xVajRJNHBnQTJJTVJkcUZlLTFWcFdWS0MxVERnS0E1dnctZUhJSnZrZHB1ODRad0FqZmRtVjhPZWJ1SUlYN1FKOFpKQ2VNUnFRZlVONFpJbjdoM3hmWU1WUVJlM0hvel83TmI1Tk1GUjktdmJRV0NVR25iS2ExSnM?oc=5",
           "cat": "Macro"
         },
         {
-          "title": "Is the Fed Fighting Inflation in the Wrong Economy? Bank of America’s Credit Charts Raise an Uncomfortable Question",
-          "source": "The Dark Side Of The Boom",
-          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQZDhaSDk4VnQxMzRQUEpPUV90eVhJSHJ0UWlQUGJ3cEFjdDFDQmxUQXdNOE1Ha2xQWDJOcW1UaF9JZEh2T0dzM1lNOEtudGN5X2EyQWVGOXJVdndKekJWcXVaN2owWEJzM1NHWlJ2Uk5ZaTBqaTBXcGhPekV5Yk9WdFVn?oc=5",
-          "cat": "Macro"
-        }
-      ]
-    },
-    {
-      "question": "Will South Korea's SA Unemployment Rate increase between November and December 2026?",
-      "topic": "Macro",
-      "url": "https://polymarket.com/event/will-south-koreas-sa-unemployment-rate-increase-between-november-and-december-2026",
-      "yes": 87,
-      "change24h": 3,
-      "vol24h": 7147,
-      "headlines": [
-        {
-          "title": "Price Increases Kept Pressure on U.S. Consumers in November",
-          "source": "The New York Times",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPUks2MUdwS1hjR093eUFUNDFLdnNmZmtiT0FmZ1ZfaWltS05NVWtvRm9tZk1tQlc3M0ZrcUVRSEEtTEUzZEZLLW4xeFVRRndrSmhtZEc4d1M0VmlqaE5wbndQLWJTa3lDUC02VmZ4aFJ4OV9TdGNBal9CVTZ2TjJsSzhDU3ZRR0dTVTJlY1F3?oc=5",
+          "title": "PCE Inflation Comes In Hotter Than Expected For November — Economist Warns Fed Could ‘Slow The Economy Unnecessarily’",
+          "source": "Stocktwits",
+          "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQT1ZzZ19fTDNXanNKdE5BRUVFNDltaG1mVktaWUhwd2tPSEdPaEI3Z1R5NktaVTJnNnNCVkhEUmVHbGJ0YS1QYmU5b0JkNzd6QUpzckZjR0xER01jQ1JCeVV4Ri0yOXdGUEM4Zi1ONlN5VzNqc0JGWGM3ZXJ5eDMtTkVPc3dfQzQ5ZkFtWGtWRTRTX2FBZHRxOUFadE93dVNDeHEwMUMyMDczQVpBUG1QNjd0M2pod2hFZ2NYeE1sbFZ4U09NT3lhOEhTQ2FDV2RLMnk2X01FWEdiYUJwYjl4Z01NeGE0NkRMa29Tbkx4aVlfcUNJWmZFd3dPR2NjTzlSTjBKeGt0RGY?oc=5",
           "cat": "Macro"
         }
       ]
@@ -61,57 +61,57 @@
       "url": "https://polymarket.com/event/will-the-denver-broncos-win-the-2027-nfl-league-championship",
       "yes": 4,
       "change24h": -1,
-      "vol24h": 32906,
+      "vol24h": 33280,
       "headlines": [
         {
-          "title": "Draymond Green Available to Face Denver - NBA News | Fantasy Basketball",
-          "source": "RotoBaller",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNMXhEU05KT3A4akdpSThMenVqMjhmbFVfRl9zY0JqQVU0dWRTUk52Z1JsUmRsN09CNWJYV0Y0UG01YkJ4eHl1X3dUbDhsMlFuNGhubjhyQ3ZxaHFjVmlaTTR0Nm1HcUxGRlFyby1jekNlQmlfN1Z0VmJIMEZlUWhKYWZ6bTJERnNadFp4cDBIZw?oc=5",
-          "cat": "NBA"
-        },
-        {
-          "title": "Bills’ DJ Moore updates fans on leg injury after beating Broncos",
-          "source": "Yahoo Sports",
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxONDJMbmNOV3M3S2t0UHNPelZqdThSdlpiV1l1QUNxWU03UmY1MExiZkFrbkRERmw3bWlwN0hDSmJTTU1qZGhwbjU5VVl1eG1qTkh5S3A1dkNPRG1BM0VKOEJlWjVNR2p4eGVmOWlRUlF1THdBUVVkdWNSZHVKR0RsWS1RTUtfc2c?oc=5",
+          "title": "The Bills switched things up in Denver. Will it set the stage for a happy ending?",
+          "source": "The New York Times",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNTFhrUzMtZHBhc1RFeDZTdkxJMmVCc1pFdjlNaHpHMGxqd2JRUzRteXdEUFdBTEl2RWlfRlhtWk5Dck1sSXIxVjVQVUFvVDJReWkxc05WcE81cTdlTDFyREVyZXJUUEk5Wm44OG1LV0JreTh4UC00VC04R2ZEdTNpclFxSEFva0xPN3FsWVNydi0?oc=5",
           "cat": "NFL"
         }
       ]
     },
     {
-      "question": "Will there be no change in Fed interest rates after the January 2027 meeting?",
+      "question": "Will there be no change in Fed interest rates after the March 2027 meeting?",
       "topic": "Macro",
-      "url": "https://polymarket.com/event/will-there-be-no-change-in-fed-interest-rates-after-the-january-2027-meeting-20260729233815505",
-      "yes": 11,
+      "url": "https://polymarket.com/event/will-there-be-no-change-in-fed-interest-rates-after-the-march-2027-meeting",
+      "yes": 33,
       "change24h": -1,
-      "vol24h": 24541,
+      "vol24h": 5643,
       "headlines": [
         {
-          "title": "Donald Trump Just Told the Fed, \"There Is No Inflation,\" but Economists Have Linked 2 of the 3 Biggest Inflation Drivers to the President",
-          "source": "Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPTEFfcTd2Nk1nTlJITHRCS01lWk4zVEo5b0JVOXJMcll6T3MxNjRDc3RHU2c5cFQ2NzJ6WDg1LXZIZ3dzTGlHZ2VfaWIyNG1HT0Z0SHJjRGFiV2poY1ZwQ1ljSzMtUVBtZUJ3VWxOOVBGTmI2cjhGS1h5SG9oNDN2V0dVMXNXdE9mdXdCMmFiR3dJMFhCcEE?oc=5",
+          "title": "Persistent inflation keeps Fed on track for further rate hikes in 2027",
+          "source": "Anadolu Ajansı",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPRThoSUdGbHJhUlRJOTFURnRJQTJEVUk1WTRhT2pIV2VNRnkxZGZYWGdLZ2xVajRJNHBnQTJJTVJkcUZlLTFWcFdWS0MxVERnS0E1dnctZUhJSnZrZHB1ODRad0FqZmRtVjhPZWJ1SUlYN1FKOFpKQ2VNUnFRZlVONFpJbjdoM3hmWU1WUVJlM0hvel83TmI1Tk1GUjktdmJRV0NVR25iS2ExSnM?oc=5",
           "cat": "Macro"
         },
         {
-          "title": "Is the Fed Fighting Inflation in the Wrong Economy? Bank of America’s Credit Charts Raise an Uncomfortable Question",
-          "source": "The Dark Side Of The Boom",
-          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQZDhaSDk4VnQxMzRQUEpPUV90eVhJSHJ0UWlQUGJ3cEFjdDFDQmxUQXdNOE1Ha2xQWDJOcW1UaF9JZEh2T0dzM1lNOEtudGN5X2EyQWVGOXJVdndKekJWcXVaN2owWEJzM1NHWlJ2Uk5ZaTBqaTBXcGhPekV5Yk9WdFVn?oc=5",
+          "title": "PCE Inflation Comes In Hotter Than Expected For November — Economist Warns Fed Could ‘Slow The Economy Unnecessarily’",
+          "source": "Stocktwits",
+          "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQT1ZzZ19fTDNXanNKdE5BRUVFNDltaG1mVktaWUhwd2tPSEdPaEI3Z1R5NktaVTJnNnNCVkhEUmVHbGJ0YS1QYmU5b0JkNzd6QUpzckZjR0xER01jQ1JCeVV4Ri0yOXdGUEM4Zi1ONlN5VzNqc0JGWGM3ZXJ5eDMtTkVPc3dfQzQ5ZkFtWGtWRTRTX2FBZHRxOUFadE93dVNDeHEwMUMyMDczQVpBUG1QNjd0M2pod2hFZ2NYeE1sbFZ4U09NT3lhOEhTQ2FDV2RLMnk2X01FWEdiYUJwYjl4Z01NeGE0NkRMa29Tbkx4aVlfcUNJWmZFd3dPR2NjTzlSTjBKeGt0RGY?oc=5",
           "cat": "Macro"
         }
       ]
     },
     {
-      "question": "Will the Green Bay Packers win the 2027 NFL league championship?",
-      "topic": "NFL",
-      "url": "https://polymarket.com/event/will-the-green-bay-packers-win-the-2027-nfl-league-championship",
+      "question": "Will the Fed decrease interest rates by 25 bps after the January 2027 meeting?",
+      "topic": "Macro",
+      "url": "https://polymarket.com/event/will-the-fed-decrease-interest-rates-by-25-bps-after-the-january-2027-meeting-20260729233815504",
       "yes": 0,
       "change24h": 0,
-      "vol24h": 80078,
+      "vol24h": 60426,
       "headlines": [
         {
-          "title": "Draymond Green Available to Face Denver - NBA News | Fantasy Basketball",
-          "source": "RotoBaller",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNMXhEU05KT3A4akdpSThMenVqMjhmbFVfRl9zY0JqQVU0dWRTUk52Z1JsUmRsN09CNWJYV0Y0UG01YkJ4eHl1X3dUbDhsMlFuNGhubjhyQ3ZxaHFjVmlaTTR0Nm1HcUxGRlFyby1jekNlQmlfN1Z0VmJIMEZlUWhKYWZ6bTJERnNadFp4cDBIZw?oc=5",
-          "cat": "NBA"
+          "title": "Persistent inflation keeps Fed on track for further rate hikes in 2027",
+          "source": "Anadolu Ajansı",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPRThoSUdGbHJhUlRJOTFURnRJQTJEVUk1WTRhT2pIV2VNRnkxZGZYWGdLZ2xVajRJNHBnQTJJTVJkcUZlLTFWcFdWS0MxVERnS0E1dnctZUhJSnZrZHB1ODRad0FqZmRtVjhPZWJ1SUlYN1FKOFpKQ2VNUnFRZlVONFpJbjdoM3hmWU1WUVJlM0hvel83TmI1Tk1GUjktdmJRV0NVR25iS2ExSnM?oc=5",
+          "cat": "Macro"
+        },
+        {
+          "title": "PCE Inflation Comes In Hotter Than Expected For November — Economist Warns Fed Could ‘Slow The Economy Unnecessarily’",
+          "source": "Stocktwits",
+          "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQT1ZzZ19fTDNXanNKdE5BRUVFNDltaG1mVktaWUhwd2tPSEdPaEI3Z1R5NktaVTJnNnNCVkhEUmVHbGJ0YS1QYmU5b0JkNzd6QUpzckZjR0xER01jQ1JCeVV4Ri0yOXdGUEM4Zi1ONlN5VzNqc0JGWGM3ZXJ5eDMtTkVPc3dfQzQ5ZkFtWGtWRTRTX2FBZHRxOUFadE93dVNDeHEwMUMyMDczQVpBUG1QNjd0M2pod2hFZ2NYeE1sbFZ4U09NT3lhOEhTQ2FDV2RLMnk2X01FWEdiYUJwYjl4Z01NeGE0NkRMa29Tbkx4aVlfcUNJWmZFd3dPR2NjTzlSTjBKeGt0RGY?oc=5",
+          "cat": "Macro"
         }
       ]
     },
@@ -121,19 +121,13 @@
       "url": "https://polymarket.com/event/will-denver-nuggets-win-the-2027-nba-finals",
       "yes": 3,
       "change24h": 0,
-      "vol24h": 7531,
+      "vol24h": 17228,
       "headlines": [
         {
-          "title": "Warriors coach Steve Kerr expects Stephen Curry to play Christmas night game against Nuggets",
-          "source": "San Francisco Chronicle",
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPeXNWbkU5VWR2RUNPdFpJTTJpVklKU1J4WVRfX2NZNWxSVF9XeXA5SldfRzJIVmhfRkZqVFZCWUVHSEJnNUF2Tkpzcnh3R3NuSDZyLXBLbkd0Wk5tekRBRHhROTVMb2lfdlZFeFkzUmpYUVhCX09mRG5UelJDYldBb1EwSGJsQ2JEcDQ2T3F4WHZvMjNoa1BxY2pqM0JBN1FfWHAwVmlB?oc=5",
-          "cat": "NBA"
-        },
-        {
-          "title": "Draymond Green Available to Face Denver - NBA News | Fantasy Basketball",
-          "source": "RotoBaller",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNMXhEU05KT3A4akdpSThMenVqMjhmbFVfRl9zY0JqQVU0dWRTUk52Z1JsUmRsN09CNWJYV0Y0UG01YkJ4eHl1X3dUbDhsMlFuNGhubjhyQ3ZxaHFjVmlaTTR0Nm1HcUxGRlFyby1jekNlQmlfN1Z0VmJIMEZlUWhKYWZ6bTJERnNadFp4cDBIZw?oc=5",
-          "cat": "NBA"
+          "title": "The Bills switched things up in Denver. Will it set the stage for a happy ending?",
+          "source": "The New York Times",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNTFhrUzMtZHBhc1RFeDZTdkxJMmVCc1pFdjlNaHpHMGxqd2JRUzRteXdEUFdBTEl2RWlfRlhtWk5Dck1sSXIxVjVQVUFvVDJReWkxc05WcE81cTdlTDFyREVyZXJUUEk5Wm44OG1LV0JreTh4UC00VC04R2ZEdTNpclFxSEFva0xPN3FsWVNydi0?oc=5",
+          "cat": "NFL"
         }
       ]
     },
@@ -147,12 +141,6 @@
       "headlines": [
         {
           "title": "Biotech Stocks Facing FDA Decision In January 2027",
-          "source": "RTTNews",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPMHJXUnh3eDNmLUxULXFqbE1FcmV5TWRlYzQyU1o3emlTWFJTS3dKQUxEWEVkVFZHTXJIRk5ZbE8tNTRxQU5HQmdBSE5uMVBYTnhhZHQxZ25ZYzJPM2pZUXBxb3JDOW5kRFNWZHdRbThlTHMtZmlYeEFuZTlVM29MMmlDOHZGa2swNk9UTURrTF9HNWJQN0xoNzh3?oc=5",
-          "cat": "Biotech markets"
-        },
-        {
-          "title": "Biotech Stocks Facing FDA Decision In January 2027",
           "source": "Nasdaq",
           "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNOE9KMHU4VEh4ZzBwWFNPV2tlQWtHeTBvVUU3dWFWSTIzT2ZyUlF2UVUtWDhZbHRYdFRtdkV6OFMwRnhRZ1hSeUZpWmN4elBWOWpSN09rSzl4SkNnZGdtdGFrcHhaNkJObTJTbnlvN0NLcW52Ui1CdmxIelNaYjQxbDVDVHlaUQ?oc=5",
           "cat": "Biotech markets"
@@ -162,75 +150,75 @@
   ],
   "moversOnly": [
     {
-      "question": "Will Bitcoin dip to $48,000 December 21-27?",
-      "topic": "Markets",
-      "url": "https://polymarket.com/event/will-bitcoin-dip-to-48k-december-21-27-2026",
-      "yes": 39,
-      "change24h": -13,
-      "vol24h": 42120,
-      "headlines": []
-    },
-    {
-      "question": "Will the price of Bitcoin be above $48,000 on December 27?",
-      "topic": "Markets",
-      "url": "https://polymarket.com/event/bitcoin-above-48k-on-december-27-2026",
-      "yes": 88,
-      "change24h": 8,
-      "vol24h": 12488,
-      "headlines": []
-    },
-    {
-      "question": "Will Josh Allen win the 2026 NFL MVP?",
-      "topic": "NFL",
-      "url": "https://polymarket.com/event/will-josh-allen-win-the-2026-nfl-mvp",
-      "yes": 17,
-      "change24h": 8,
-      "vol24h": 10693,
-      "headlines": []
-    },
-    {
-      "question": "Will Ethereum dip to $1,500 in December?",
-      "topic": "Markets",
-      "url": "https://polymarket.com/event/will-ethereum-dip-to-1500-in-december-2026-from-december-23",
-      "yes": 54,
-      "change24h": -7,
-      "vol24h": 8916,
-      "headlines": []
-    },
-    {
-      "question": "Will Bitcoin dip to $46,000 December 21-27?",
-      "topic": "Markets",
-      "url": "https://polymarket.com/event/will-bitcoin-dip-to-46k-december-21-27-2026",
-      "yes": 8,
-      "change24h": -5,
-      "vol24h": 23199,
-      "headlines": []
-    },
-    {
-      "question": "Will Ethereum dip to $1,400 in December?",
-      "topic": "Markets",
-      "url": "https://polymarket.com/event/will-ethereum-dip-to-1400-in-december-2026-from-december-17",
-      "yes": 16,
-      "change24h": -5,
-      "vol24h": 5643,
-      "headlines": []
-    },
-    {
       "question": "Will Bitcoin reach $52,000 December 21-27?",
       "topic": "Markets",
       "url": "https://polymarket.com/event/will-bitcoin-reach-52k-december-21-27-2026",
-      "yes": 20,
-      "change24h": -4,
-      "vol24h": 91057,
+      "yes": 14,
+      "change24h": -28,
+      "vol24h": 66204,
       "headlines": []
     },
     {
-      "question": "Will Cooper Flagg win the 2026-27 NBA MVP?",
-      "topic": "NBA",
-      "url": "https://polymarket.com/event/will-cooper-flagg-win-the-2026-27-nba-mvp",
+      "question": "Will Bitcoin reach $52,500 in December?",
+      "topic": "Markets",
+      "url": "https://polymarket.com/event/will-bitcoin-reach-52pt5k-in-december-2026",
+      "yes": 36,
+      "change24h": -17,
+      "vol24h": 98864,
+      "headlines": []
+    },
+    {
+      "question": "Will Ethereum reach $1,700 December 21-27?",
+      "topic": "Markets",
+      "url": "https://polymarket.com/event/will-ethereum-reach-1700-december-21-27-2026",
       "yes": 5,
-      "change24h": 4,
-      "vol24h": 7932,
+      "change24h": -17,
+      "vol24h": 14065,
+      "headlines": []
+    },
+    {
+      "question": "Will Bitcoin dip to $47,500 in December?",
+      "topic": "Markets",
+      "url": "https://polymarket.com/event/will-bitcoin-dip-to-47pt5k-in-december-2026-from-december-24",
+      "yes": 61,
+      "change24h": 15,
+      "vol24h": 34356,
+      "headlines": []
+    },
+    {
+      "question": "Will Bitcoin dip to $48,000 December 21-27?",
+      "topic": "Markets",
+      "url": "https://polymarket.com/event/will-bitcoin-dip-to-48k-december-21-27-2026",
+      "yes": 41,
+      "change24h": 14,
+      "vol24h": 52942,
+      "headlines": []
+    },
+    {
+      "question": "Will the price of Bitcoin be above $52,000 on December 28?",
+      "topic": "Markets",
+      "url": "https://polymarket.com/event/bitcoin-above-52k-on-december-28-2026",
+      "yes": 9,
+      "change24h": -13,
+      "vol24h": 7603,
+      "headlines": []
+    },
+    {
+      "question": "Will Bitcoin reach $54,000 December 21-27?",
+      "topic": "Markets",
+      "url": "https://polymarket.com/event/will-bitcoin-reach-54k-december-21-27-2026",
+      "yes": 2,
+      "change24h": -11,
+      "vol24h": 38967,
+      "headlines": []
+    },
+    {
+      "question": "Will Bitcoin reach $55,000 in December?",
+      "topic": "Markets",
+      "url": "https://polymarket.com/event/will-bitcoin-reach-55k-in-december-2026",
+      "yes": 13,
+      "change24h": -10,
+      "vol24h": 49346,
       "headlines": []
     }
   ]
