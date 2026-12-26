@@ -1,78 +1,100 @@
 {
-  "updated": "2026-12-25T22:16:13.546Z",
+  "updated": "2026-12-26T03:38:32.504Z",
   "withNews": [
+    {
+      "question": "Will the Green Bay Packers make the 2027 NFL Playoffs?",
+      "topic": "NFL",
+      "url": "https://polymarket.com/event/will-the-green-bay-packers-make-the-2027-nfl-playoffs",
+      "yes": 5,
+      "change24h": -13,
+      "vol24h": 5961,
+      "headlines": [
+        {
+          "title": "Draymond Green Available to Face Denver - NBA News | Fantasy Basketball",
+          "source": "RotoBaller",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNMXhEU05KT3A4akdpSThMenVqMjhmbFVfRl9zY0JqQVU0dWRTUk52Z1JsUmRsN09CNWJYV0Y0UG01YkJ4eHl1X3dUbDhsMlFuNGhubjhyQ3ZxaHFjVmlaTTR0Nm1HcUxGRlFyby1jekNlQmlfN1Z0VmJIMEZlUWhKYWZ6bTJERnNadFp4cDBIZw?oc=5",
+          "cat": "NBA"
+        }
+      ]
+    },
+    {
+      "question": "Will no Fed rate cuts happen in 2027?",
+      "topic": "Macro",
+      "url": "https://polymarket.com/event/will-no-fed-rate-cuts-happen-in-2027",
+      "yes": 51,
+      "change24h": 3,
+      "vol24h": 12709,
+      "headlines": [
+        {
+          "title": "Donald Trump Just Told the Fed, \"There Is No Inflation,\" but Economists Have Linked 2 of the 3 Biggest Inflation Drivers to the President",
+          "source": "Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPTEFfcTd2Nk1nTlJITHRCS01lWk4zVEo5b0JVOXJMcll6T3MxNjRDc3RHU2c5cFQ2NzJ6WDg1LXZIZ3dzTGlHZ2VfaWIyNG1HT0Z0SHJjRGFiV2poY1ZwQ1ljSzMtUVBtZUJ3VWxOOVBGTmI2cjhGS1h5SG9oNDN2V0dVMXNXdE9mdXdCMmFiR3dJMFhCcEE?oc=5",
+          "cat": "Macro"
+        },
+        {
+          "title": "Is the Fed Fighting Inflation in the Wrong Economy? Bank of America’s Credit Charts Raise an Uncomfortable Question",
+          "source": "The Dark Side Of The Boom",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQZDhaSDk4VnQxMzRQUEpPUV90eVhJSHJ0UWlQUGJ3cEFjdDFDQmxUQXdNOE1Ha2xQWDJOcW1UaF9JZEh2T0dzM1lNOEtudGN5X2EyQWVGOXJVdndKekJWcXVaN2owWEJzM1NHWlJ2Uk5ZaTBqaTBXcGhPekV5Yk9WdFVn?oc=5",
+          "cat": "Macro"
+        }
+      ]
+    },
+    {
+      "question": "Will South Korea's SA Unemployment Rate increase between November and December 2026?",
+      "topic": "Macro",
+      "url": "https://polymarket.com/event/will-south-koreas-sa-unemployment-rate-increase-between-november-and-december-2026",
+      "yes": 87,
+      "change24h": 3,
+      "vol24h": 7147,
+      "headlines": [
+        {
+          "title": "Price Increases Kept Pressure on U.S. Consumers in November",
+          "source": "The New York Times",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPUks2MUdwS1hjR093eUFUNDFLdnNmZmtiT0FmZ1ZfaWltS05NVWtvRm9tZk1tQlc3M0ZrcUVRSEEtTEUzZEZLLW4xeFVRRndrSmhtZEc4d1M0VmlqaE5wbndQLWJTa3lDUC02VmZ4aFJ4OV9TdGNBal9CVTZ2TjJsSzhDU3ZRR0dTVTJlY1F3?oc=5",
+          "cat": "Macro"
+        }
+      ]
+    },
+    {
+      "question": "Will the Denver Broncos win the 2027 NFL league championship?",
+      "topic": "NFL",
+      "url": "https://polymarket.com/event/will-the-denver-broncos-win-the-2027-nfl-league-championship",
+      "yes": 4,
+      "change24h": -1,
+      "vol24h": 32906,
+      "headlines": [
+        {
+          "title": "Draymond Green Available to Face Denver - NBA News | Fantasy Basketball",
+          "source": "RotoBaller",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNMXhEU05KT3A4akdpSThMenVqMjhmbFVfRl9zY0JqQVU0dWRTUk52Z1JsUmRsN09CNWJYV0Y0UG01YkJ4eHl1X3dUbDhsMlFuNGhubjhyQ3ZxaHFjVmlaTTR0Nm1HcUxGRlFyby1jekNlQmlfN1Z0VmJIMEZlUWhKYWZ6bTJERnNadFp4cDBIZw?oc=5",
+          "cat": "NBA"
+        },
+        {
+          "title": "Bills’ DJ Moore updates fans on leg injury after beating Broncos",
+          "source": "Yahoo Sports",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxONDJMbmNOV3M3S2t0UHNPelZqdThSdlpiV1l1QUNxWU03UmY1MExiZkFrbkRERmw3bWlwN0hDSmJTTU1qZGhwbjU5VVl1eG1qTkh5S3A1dkNPRG1BM0VKOEJlWjVNR2p4eGVmOWlRUlF1THdBUVVkdWNSZHVKR0RsWS1RTUtfc2c?oc=5",
+          "cat": "NFL"
+        }
+      ]
+    },
     {
       "question": "Will there be no change in Fed interest rates after the January 2027 meeting?",
       "topic": "Macro",
       "url": "https://polymarket.com/event/will-there-be-no-change-in-fed-interest-rates-after-the-january-2027-meeting-20260729233815505",
       "yes": 11,
       "change24h": -1,
-      "vol24h": 10911,
+      "vol24h": 24541,
       "headlines": [
-        {
-          "title": "Trump drags Fed into affordability debate, argues rate hikes are another form of inflation",
-          "source": "Washington Times",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxONTVSLV9WYXU4UHRqYTh2c1lwTFpJeFZLWUMtemR1QlN0UVp1RmpGRmJyanFkZHFjT1lHY2tMUnFSeUwxVE56em5BUXYxNUNnUFNkSXRRQ2RycWpnLVh4SnFzeGtSNVhfb2ppbGg2dVcyNFZEd0lDQndQd3FmdWhVMmt2YWxxSE8ycHF5QW9qWnhpRVRnVXMxNHhxcHV4VlBNNFlEVHRZOEgxZzIwcURxaklBa3g3UTlZ?oc=5",
-          "cat": "Macro"
-        },
         {
           "title": "Donald Trump Just Told the Fed, \"There Is No Inflation,\" but Economists Have Linked 2 of the 3 Biggest Inflation Drivers to the President",
           "source": "Yahoo Finance",
           "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPTEFfcTd2Nk1nTlJITHRCS01lWk4zVEo5b0JVOXJMcll6T3MxNjRDc3RHU2c5cFQ2NzJ6WDg1LXZIZ3dzTGlHZ2VfaWIyNG1HT0Z0SHJjRGFiV2poY1ZwQ1ljSzMtUVBtZUJ3VWxOOVBGTmI2cjhGS1h5SG9oNDN2V0dVMXNXdE9mdXdCMmFiR3dJMFhCcEE?oc=5",
           "cat": "Macro"
-        }
-      ]
-    },
-    {
-      "question": "Will the Chicago Bears win the 2027 NFL league championship?",
-      "topic": "NFL",
-      "url": "https://polymarket.com/event/will-the-chicago-bears-win-the-2027-nfl-league-championship",
-      "yes": 9,
-      "change24h": 1,
-      "vol24h": 8448,
-      "headlines": [
-        {
-          "title": "Christmas tripleheader: What We Learned from Packers-Bears, Bills-Broncos, Rams-Seahawks",
-          "source": "NFL.com",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQRWxST25rS2J2V1dVWEMyYU1YMlNHajFKb0QyMGw3SEhyMF9TeWVaYVRTSkFmZ1lDUTRDY0U4N2hKZ0Z6QjFBaDVHOE0zWWlJeTNBR0ppRXdJLU9XQkREc3liaENsWlc2cEFnb1FXWlh6aGxYTi1RMjlBYmxwM0ctRmliTTlaeDRobkQxYm51SXYyWHRQS2g4eWFkaTc3eHFBanJPN3ZnMWsxSjZJZ0Y0?oc=5",
-          "cat": "NFL"
-        }
-      ]
-    },
-    {
-      "question": "Will the Green Bay Packers make the 2027 NFL Playoffs?",
-      "topic": "NFL",
-      "url": "https://polymarket.com/event/will-the-green-bay-packers-make-the-2027-nfl-playoffs",
-      "yes": 5,
-      "change24h": 1,
-      "vol24h": 5576,
-      "headlines": [
-        {
-          "title": "Christmas tripleheader: What We Learned from Packers-Bears, Bills-Broncos, Rams-Seahawks",
-          "source": "NFL.com",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQRWxST25rS2J2V1dVWEMyYU1YMlNHajFKb0QyMGw3SEhyMF9TeWVaYVRTSkFmZ1lDUTRDY0U4N2hKZ0Z6QjFBaDVHOE0zWWlJeTNBR0ppRXdJLU9XQkREc3liaENsWlc2cEFnb1FXWlh6aGxYTi1RMjlBYmxwM0ctRmliTTlaeDRobkQxYm51SXYyWHRQS2g4eWFkaTc3eHFBanJPN3ZnMWsxSjZJZ0Y0?oc=5",
-          "cat": "NFL"
-        }
-      ]
-    },
-    {
-      "question": "Will the Fed decrease interest rates by 25 bps after the January 2027 meeting?",
-      "topic": "Macro",
-      "url": "https://polymarket.com/event/will-the-fed-decrease-interest-rates-by-25-bps-after-the-january-2027-meeting-20260729233815504",
-      "yes": 0,
-      "change24h": 0,
-      "vol24h": 94868,
-      "headlines": [
-        {
-          "title": "Trump drags Fed into affordability debate, argues rate hikes are another form of inflation",
-          "source": "Washington Times",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxONTVSLV9WYXU4UHRqYTh2c1lwTFpJeFZLWUMtemR1QlN0UVp1RmpGRmJyanFkZHFjT1lHY2tMUnFSeUwxVE56em5BUXYxNUNnUFNkSXRRQ2RycWpnLVh4SnFzeGtSNVhfb2ppbGg2dVcyNFZEd0lDQndQd3FmdWhVMmt2YWxxSE8ycHF5QW9qWnhpRVRnVXMxNHhxcHV4VlBNNFlEVHRZOEgxZzIwcURxaklBa3g3UTlZ?oc=5",
-          "cat": "Macro"
         },
         {
-          "title": "Donald Trump Just Told the Fed, \"There Is No Inflation,\" but Economists Have Linked 2 of the 3 Biggest Inflation Drivers to the President",
-          "source": "Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPTEFfcTd2Nk1nTlJITHRCS01lWk4zVEo5b0JVOXJMcll6T3MxNjRDc3RHU2c5cFQ2NzJ6WDg1LXZIZ3dzTGlHZ2VfaWIyNG1HT0Z0SHJjRGFiV2poY1ZwQ1ljSzMtUVBtZUJ3VWxOOVBGTmI2cjhGS1h5SG9oNDN2V0dVMXNXdE9mdXdCMmFiR3dJMFhCcEE?oc=5",
+          "title": "Is the Fed Fighting Inflation in the Wrong Economy? Bank of America’s Credit Charts Raise an Uncomfortable Question",
+          "source": "The Dark Side Of The Boom",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQZDhaSDk4VnQxMzRQUEpPUV90eVhJSHJ0UWlQUGJ3cEFjdDFDQmxUQXdNOE1Ha2xQWDJOcW1UaF9JZEh2T0dzM1lNOEtudGN5X2EyQWVGOXJVdndKekJWcXVaN2owWEJzM1NHWlJ2Uk5ZaTBqaTBXcGhPekV5Yk9WdFVn?oc=5",
           "cat": "Macro"
         }
       ]
@@ -83,51 +105,57 @@
       "url": "https://polymarket.com/event/will-the-green-bay-packers-win-the-2027-nfl-league-championship",
       "yes": 0,
       "change24h": 0,
-      "vol24h": 79528,
+      "vol24h": 80078,
       "headlines": [
         {
-          "title": "Christmas tripleheader: What We Learned from Packers-Bears, Bills-Broncos, Rams-Seahawks",
-          "source": "NFL.com",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQRWxST25rS2J2V1dVWEMyYU1YMlNHajFKb0QyMGw3SEhyMF9TeWVaYVRTSkFmZ1lDUTRDY0U4N2hKZ0Z6QjFBaDVHOE0zWWlJeTNBR0ppRXdJLU9XQkREc3liaENsWlc2cEFnb1FXWlh6aGxYTi1RMjlBYmxwM0ctRmliTTlaeDRobkQxYm51SXYyWHRQS2g4eWFkaTc3eHFBanJPN3ZnMWsxSjZJZ0Y0?oc=5",
-          "cat": "NFL"
+          "title": "Draymond Green Available to Face Denver - NBA News | Fantasy Basketball",
+          "source": "RotoBaller",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNMXhEU05KT3A4akdpSThMenVqMjhmbFVfRl9zY0JqQVU0dWRTUk52Z1JsUmRsN09CNWJYV0Y0UG01YkJ4eHl1X3dUbDhsMlFuNGhubjhyQ3ZxaHFjVmlaTTR0Nm1HcUxGRlFyby1jekNlQmlfN1Z0VmJIMEZlUWhKYWZ6bTJERnNadFp4cDBIZw?oc=5",
+          "cat": "NBA"
         }
       ]
     },
     {
-      "question": "Will the Fed increase interest rates by 25 bps after the January 2027 meeting?",
-      "topic": "Macro",
-      "url": "https://polymarket.com/event/will-the-fed-increase-interest-rates-by-25-bps-after-the-january-2027-meeting-20260729233815506",
-      "yes": 89,
+      "question": "Will Denver Nuggets win the 2027 NBA Finals?",
+      "topic": "NBA",
+      "url": "https://polymarket.com/event/will-denver-nuggets-win-the-2027-nba-finals",
+      "yes": 3,
       "change24h": 0,
-      "vol24h": 53087,
+      "vol24h": 7531,
       "headlines": [
         {
-          "title": "Trump drags Fed into affordability debate, argues rate hikes are another form of inflation",
-          "source": "Washington Times",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxONTVSLV9WYXU4UHRqYTh2c1lwTFpJeFZLWUMtemR1QlN0UVp1RmpGRmJyanFkZHFjT1lHY2tMUnFSeUwxVE56em5BUXYxNUNnUFNkSXRRQ2RycWpnLVh4SnFzeGtSNVhfb2ppbGg2dVcyNFZEd0lDQndQd3FmdWhVMmt2YWxxSE8ycHF5QW9qWnhpRVRnVXMxNHhxcHV4VlBNNFlEVHRZOEgxZzIwcURxaklBa3g3UTlZ?oc=5",
-          "cat": "Macro"
+          "title": "Warriors coach Steve Kerr expects Stephen Curry to play Christmas night game against Nuggets",
+          "source": "San Francisco Chronicle",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPeXNWbkU5VWR2RUNPdFpJTTJpVklKU1J4WVRfX2NZNWxSVF9XeXA5SldfRzJIVmhfRkZqVFZCWUVHSEJnNUF2Tkpzcnh3R3NuSDZyLXBLbkd0Wk5tekRBRHhROTVMb2lfdlZFeFkzUmpYUVhCX09mRG5UelJDYldBb1EwSGJsQ2JEcDQ2T3F4WHZvMjNoa1BxY2pqM0JBN1FfWHAwVmlB?oc=5",
+          "cat": "NBA"
         },
         {
-          "title": "Donald Trump Just Told the Fed, \"There Is No Inflation,\" but Economists Have Linked 2 of the 3 Biggest Inflation Drivers to the President",
-          "source": "Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPTEFfcTd2Nk1nTlJITHRCS01lWk4zVEo5b0JVOXJMcll6T3MxNjRDc3RHU2c5cFQ2NzJ6WDg1LXZIZ3dzTGlHZ2VfaWIyNG1HT0Z0SHJjRGFiV2poY1ZwQ1ljSzMtUVBtZUJ3VWxOOVBGTmI2cjhGS1h5SG9oNDN2V0dVMXNXdE9mdXdCMmFiR3dJMFhCcEE?oc=5",
-          "cat": "Macro"
+          "title": "Draymond Green Available to Face Denver - NBA News | Fantasy Basketball",
+          "source": "RotoBaller",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNMXhEU05KT3A4akdpSThMenVqMjhmbFVfRl9zY0JqQVU0dWRTUk52Z1JsUmRsN09CNWJYV0Y0UG01YkJ4eHl1X3dUbDhsMlFuNGhubjhyQ3ZxaHFjVmlaTTR0Nm1HcUxGRlFyby1jekNlQmlfN1Z0VmJIMEZlUWhKYWZ6bTJERnNadFp4cDBIZw?oc=5",
+          "cat": "NBA"
         }
       ]
     },
     {
-      "question": "Will Miami Heat win the 2027 NBA Finals?",
-      "topic": "NBA",
-      "url": "https://polymarket.com/event/will-miami-heat-win-the-2027-nba-finals",
-      "yes": 4,
+      "question": "Will the price of Bitcoin be above $40,000 on January 1?",
+      "topic": "Markets",
+      "url": "https://polymarket.com/event/bitcoin-above-40k-on-january-1-2027",
+      "yes": 97,
       "change24h": 0,
-      "vol24h": 16378,
+      "vol24h": 5555,
       "headlines": [
         {
-          "title": "Celtics throttle Heat by 46 points for the NBA's biggest Christmas blowout since 1960",
-          "source": "Yahoo Sports",
-          "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPVFp6UE14YV9wWU1mdG9OaXFza3ZHRksyWGt2UFkyRlRhV1IzWUo0bjhlTjl4Zm9TVDFTcTRPRmhOM0VRekJib3NNcU1JTVNoQWUzOFZrM3c5MzNzN3lEVDJRbVV2Z1h4Z0YyWmxVUk1saDlIWVFITDRWSjFuajlHdWtRT2l2YldGQlRFR2JCeHVsTjBBS1IzTDF5ZHdhQU81Rk5EWG5NMzBBaWtseDJHVXE0ODc0dms1NS1OeWZhNUlRQ0N4bVh5R2ttbGRXVlZjWU5hSnlFdjE3MXBlM01icXpPSXI?oc=5",
-          "cat": "NBA"
+          "title": "Biotech Stocks Facing FDA Decision In January 2027",
+          "source": "RTTNews",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPMHJXUnh3eDNmLUxULXFqbE1FcmV5TWRlYzQyU1o3emlTWFJTS3dKQUxEWEVkVFZHTXJIRk5ZbE8tNTRxQU5HQmdBSE5uMVBYTnhhZHQxZ25ZYzJPM2pZUXBxb3JDOW5kRFNWZHdRbThlTHMtZmlYeEFuZTlVM29MMmlDOHZGa2swNk9UTURrTF9HNWJQN0xoNzh3?oc=5",
+          "cat": "Biotech markets"
+        },
+        {
+          "title": "Biotech Stocks Facing FDA Decision In January 2027",
+          "source": "Nasdaq",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNOE9KMHU4VEh4ZzBwWFNPV2tlQWtHeTBvVUU3dWFWSTIzT2ZyUlF2UVUtWDhZbHRYdFRtdkV6OFMwRnhRZ1hSeUZpWmN4elBWOWpSN09rSzl4SkNnZGdtdGFrcHhaNkJObTJTbnlvN0NLcW52Ui1CdmxIelNaYjQxbDVDVHlaUQ?oc=5",
+          "cat": "Biotech markets"
         }
       ]
     }
@@ -137,72 +165,72 @@
       "question": "Will Bitcoin dip to $48,000 December 21-27?",
       "topic": "Markets",
       "url": "https://polymarket.com/event/will-bitcoin-dip-to-48k-december-21-27-2026",
-      "yes": 25,
-      "change24h": -29,
-      "vol24h": 28111,
-      "headlines": []
-    },
-    {
-      "question": "Will Ethereum dip to $1,500 in December?",
-      "topic": "Markets",
-      "url": "https://polymarket.com/event/will-ethereum-dip-to-1500-in-december-2026-from-december-23",
-      "yes": 40,
-      "change24h": -23,
-      "vol24h": 9080,
-      "headlines": []
-    },
-    {
-      "question": "Will Bitcoin dip to $47,500 in December?",
-      "topic": "Markets",
-      "url": "https://polymarket.com/event/will-bitcoin-dip-to-47pt5k-in-december-2026-from-december-24",
-      "yes": 46,
-      "change24h": -18,
-      "vol24h": 49891,
-      "headlines": []
-    },
-    {
-      "question": "Will the price of Bitcoin be above $50,000 on December 27?",
-      "topic": "Markets",
-      "url": "https://polymarket.com/event/bitcoin-above-50k-on-december-27-2026",
-      "yes": 54,
-      "change24h": 16,
-      "vol24h": 8988,
+      "yes": 39,
+      "change24h": -13,
+      "vol24h": 42120,
       "headlines": []
     },
     {
       "question": "Will the price of Bitcoin be above $48,000 on December 27?",
       "topic": "Markets",
       "url": "https://polymarket.com/event/bitcoin-above-48k-on-december-27-2026",
-      "yes": 94,
-      "change24h": 15,
-      "vol24h": 12112,
+      "yes": 88,
+      "change24h": 8,
+      "vol24h": 12488,
+      "headlines": []
+    },
+    {
+      "question": "Will Josh Allen win the 2026 NFL MVP?",
+      "topic": "NFL",
+      "url": "https://polymarket.com/event/will-josh-allen-win-the-2026-nfl-mvp",
+      "yes": 17,
+      "change24h": 8,
+      "vol24h": 10693,
+      "headlines": []
+    },
+    {
+      "question": "Will Ethereum dip to $1,500 in December?",
+      "topic": "Markets",
+      "url": "https://polymarket.com/event/will-ethereum-dip-to-1500-in-december-2026-from-december-23",
+      "yes": 54,
+      "change24h": -7,
+      "vol24h": 8916,
       "headlines": []
     },
     {
       "question": "Will Bitcoin dip to $46,000 December 21-27?",
       "topic": "Markets",
       "url": "https://polymarket.com/event/will-bitcoin-dip-to-46k-december-21-27-2026",
-      "yes": 5,
-      "change24h": -11,
-      "vol24h": 19675,
-      "headlines": []
-    },
-    {
-      "question": "Will the price of Bitcoin be above $50,000 on December 29?",
-      "topic": "Markets",
-      "url": "https://polymarket.com/event/bitcoin-above-50k-on-december-29-2026",
-      "yes": 51,
-      "change24h": 10,
-      "vol24h": 6183,
+      "yes": 8,
+      "change24h": -5,
+      "vol24h": 23199,
       "headlines": []
     },
     {
       "question": "Will Ethereum dip to $1,400 in December?",
       "topic": "Markets",
       "url": "https://polymarket.com/event/will-ethereum-dip-to-1400-in-december-2026-from-december-17",
-      "yes": 12,
-      "change24h": -10,
-      "vol24h": 5601,
+      "yes": 16,
+      "change24h": -5,
+      "vol24h": 5643,
+      "headlines": []
+    },
+    {
+      "question": "Will Bitcoin reach $52,000 December 21-27?",
+      "topic": "Markets",
+      "url": "https://polymarket.com/event/will-bitcoin-reach-52k-december-21-27-2026",
+      "yes": 20,
+      "change24h": -4,
+      "vol24h": 91057,
+      "headlines": []
+    },
+    {
+      "question": "Will Cooper Flagg win the 2026-27 NBA MVP?",
+      "topic": "NBA",
+      "url": "https://polymarket.com/event/will-cooper-flagg-win-the-2026-27-nba-mvp",
+      "yes": 5,
+      "change24h": 4,
+      "vol24h": 7932,
       "headlines": []
     }
   ]
