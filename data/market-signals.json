@@ -1,29 +1,13 @@
 {
-  "updated": "2026-12-27T12:15:07.689Z",
+  "updated": "2026-12-27T21:38:37.069Z",
   "withNews": [
     {
-      "question": "Will there be no change in Fed interest rates after the March 2027 meeting?",
+      "question": "Will the Fed increase interest rates by 25 bps after the March 2027 meeting?",
       "topic": "Macro",
-      "url": "https://polymarket.com/event/will-there-be-no-change-in-fed-interest-rates-after-the-march-2027-meeting",
-      "yes": 35,
-      "change24h": 2,
-      "vol24h": 10573,
-      "headlines": [
-        {
-          "title": "US Fed minutes in focus as Wall Street weighs another rate hike in January 2027",
-          "source": "The Business Times",
-          "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQaWN6QkF0NmNtV0xGMVRPbUtVczlCYXQxLXppNWx3dkl6TTlHVTI5QnIxN0N3UWlsR3VNajNLdDVyMElLQTF4bkphcGdKXzZKQWZPRWppdFJ6cTgyTlR6RmlyU3RVME5Fekg3MEN4Q291ZnlwTzFWdWlpRV9iVW42MDNGakJ5R1hyd05YSk9YVjJKRzJxMWFEZl9tQkZ2WVJsbmZVTDd5ZFdkbjkybnc2Vk5PVGNUNWhGcWtpemY5YXppdDlBTi1xUFJPRm5Nd2x1dGFNX24zVUdyWEN1cnVKcWF3?oc=5",
-          "cat": "Macro"
-        }
-      ]
-    },
-    {
-      "question": "Will the Fed increase interest rates by 25 bps after the January 2027 meeting?",
-      "topic": "Macro",
-      "url": "https://polymarket.com/event/will-the-fed-increase-interest-rates-by-25-bps-after-the-january-2027-meeting-20260729233815506",
-      "yes": 90,
-      "change24h": 0,
-      "vol24h": 105127,
+      "url": "https://polymarket.com/event/will-the-fed-increase-interest-rates-by-25-bps-after-the-march-2027-meeting",
+      "yes": 63,
+      "change24h": 1,
+      "vol24h": 13129,
       "headlines": [
         {
           "title": "US Fed minutes in focus as Wall Street weighs another rate hike in January 2027",
@@ -32,10 +16,48 @@
           "cat": "Macro"
         },
         {
-          "title": "Biotech Stocks Facing FDA Decision In January 2027",
-          "source": "RTTNews",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQRmtZZXVhVzdCZzZSekZ3bEhRUmhSMXp3dFJBbHlxZjZ2SGltMU5GVWk4eFNTWVpJTThKSW5XbDRGdWtIOWVSSlhpTFV4R3ViZlZSM1F6UDhVNXo2VlMxQVRvRVpJeDI1M1NrR2JKMUNvNlQwbFUxX3ljR3hvN3lyeU5KZVBCTWt1RV8tUEVUUlc?oc=5",
-          "cat": "Biotech markets"
+          "title": "2027 Market Outlook: Fed, SpaceX, Anthropic Could Take S&P 500 Down 18% (NYSEARCA:IWM)",
+          "source": "Seeking Alpha",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQZEh4T2JySGFONk1fY0tkSDdqQkRBaG1mcV9nS2JKNWw0NFlFUk9LczB4RVJocXA1bzN2bVZodnc0WkN6WVlZOVhaQ2xjSGtmd3VIdjBjbnF0WW1YRUlxMHdPd2NDMG5GMHN3NV9ySDlJMmx0SkhTVGJTY3BnOVZGb1k2eHg0RWlLT2p3aGR6NVE3b01aZlhIVXUtNHhRTmxDN2lXRy1FRXJGelhVU19FRWd1UmNfZ0dOMFEwWA?oc=5",
+          "cat": "Markets"
+        }
+      ]
+    },
+    {
+      "question": "Will the Kansas City Chiefs win the 2027 NFL league championship?",
+      "topic": "NFL",
+      "url": "https://polymarket.com/event/will-the-kansas-city-chiefs-win-the-2027-nfl-league-championship",
+      "yes": 6,
+      "change24h": 1,
+      "vol24h": 12864,
+      "headlines": [
+        {
+          "title": "Man City Reach Verbal Deal for Girona's Holmes Zamorano",
+          "source": "RG.org",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQMHdLYm9BTkduRmoyTFBkZHlGZmZWbVd6ejRQY0xCQ2pYZzJ2NGJ5OUc4aEtLNXctcE9VQm00RldqQlViTy1ua21hN2xEOFFISm1Pd1VwUjVhVVd1Y1laZnBGOG1DWjNiYzFpUUQ5eFU0cG5jczlSYjJXQzdUYW5sM3pKaThWTVdXS1VfdnI3S0d5c1Fzbkt2R3d5TQ?oc=5",
+          "cat": "World Cup"
+        }
+      ]
+    },
+    {
+      "question": "Will the Fed increase interest rates by 25 bps after the January 2027 meeting?",
+      "topic": "Macro",
+      "url": "https://polymarket.com/event/will-the-fed-increase-interest-rates-by-25-bps-after-the-january-2027-meeting-20260729233815506",
+      "yes": 91,
+      "change24h": 0,
+      "vol24h": 278155,
+      "headlines": [
+        {
+          "title": "US Fed minutes in focus as Wall Street weighs another rate hike in January 2027",
+          "source": "The Business Times",
+          "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQaWN6QkF0NmNtV0xGMVRPbUtVczlCYXQxLXppNWx3dkl6TTlHVTI5QnIxN0N3UWlsR3VNajNLdDVyMElLQTF4bkphcGdKXzZKQWZPRWppdFJ6cTgyTlR6RmlyU3RVME5Fekg3MEN4Q291ZnlwTzFWdWlpRV9iVW42MDNGakJ5R1hyd05YSk9YVjJKRzJxMWFEZl9tQkZ2WVJsbmZVTDd5ZFdkbjkybnc2Vk5PVGNUNWhGcWtpemY5YXppdDlBTi1xUFJPRm5Nd2x1dGFNX24zVUdyWEN1cnVKcWF3?oc=5",
+          "cat": "Macro"
+        },
+        {
+          "title": "2027 Market Outlook: Fed, SpaceX, Anthropic Could Take S&P 500 Down 18% (NYSEARCA:IWM)",
+          "source": "Seeking Alpha",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQZEh4T2JySGFONk1fY0tkSDdqQkRBaG1mcV9nS2JKNWw0NFlFUk9LczB4RVJocXA1bzN2bVZodnc0WkN6WVlZOVhaQ2xjSGtmd3VIdjBjbnF0WW1YRUlxMHdPd2NDMG5GMHN3NV9ySDlJMmx0SkhTVGJTY3BnOVZGb1k2eHg0RWlLT2p3aGR6NVE3b01aZlhIVXUtNHhRTmxDN2lXRy1FRXJGelhVU19FRWd1UmNfZ0dOMFEwWA?oc=5",
+          "cat": "Markets"
         }
       ]
     },
@@ -45,7 +67,7 @@
       "url": "https://polymarket.com/event/will-the-fed-decrease-interest-rates-by-25-bps-after-the-january-2027-meeting-20260729233815504",
       "yes": 0,
       "change24h": 0,
-      "vol24h": 94842,
+      "vol24h": 275717,
       "headlines": [
         {
           "title": "US Fed minutes in focus as Wall Street weighs another rate hike in January 2027",
@@ -54,32 +76,26 @@
           "cat": "Macro"
         },
         {
-          "title": "Biotech Stocks Facing FDA Decision In January 2027",
-          "source": "RTTNews",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQRmtZZXVhVzdCZzZSekZ3bEhRUmhSMXp3dFJBbHlxZjZ2SGltMU5GVWk4eFNTWVpJTThKSW5XbDRGdWtIOWVSSlhpTFV4R3ViZlZSM1F6UDhVNXo2VlMxQVRvRVpJeDI1M1NrR2JKMUNvNlQwbFUxX3ljR3hvN3lyeU5KZVBCTWt1RV8tUEVUUlc?oc=5",
-          "cat": "Biotech markets"
+          "title": "2027 Market Outlook: Fed, SpaceX, Anthropic Could Take S&P 500 Down 18% (NYSEARCA:IWM)",
+          "source": "Seeking Alpha",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQZEh4T2JySGFONk1fY0tkSDdqQkRBaG1mcV9nS2JKNWw0NFlFUk9LczB4RVJocXA1bzN2bVZodnc0WkN6WVlZOVhaQ2xjSGtmd3VIdjBjbnF0WW1YRUlxMHdPd2NDMG5GMHN3NV9ySDlJMmx0SkhTVGJTY3BnOVZGb1k2eHg0RWlLT2p3aGR6NVE3b01aZlhIVXUtNHhRTmxDN2lXRy1FRXJGelhVU19FRWd1UmNfZ0dOMFEwWA?oc=5",
+          "cat": "Markets"
         }
       ]
     },
     {
-      "question": "Will Tesla be the largest company by market cap end of January 2027?",
-      "topic": "Markets",
-      "url": "https://polymarket.com/event/will-tesla-be-the-largest-company-in-the-world-by-market-cap-on-january-31-2027",
-      "yes": 0,
+      "question": "Will the New England Patriots win the 2027 NFL league championship?",
+      "topic": "NFL",
+      "url": "https://polymarket.com/event/will-the-new-england-patriots-win-the-2027-nfl-league-championship",
+      "yes": 1,
       "change24h": 0,
-      "vol24h": 5426,
+      "vol24h": 11101,
       "headlines": [
         {
-          "title": "US Fed minutes in focus as Wall Street weighs another rate hike in January 2027",
-          "source": "The Business Times",
-          "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQaWN6QkF0NmNtV0xGMVRPbUtVczlCYXQxLXppNWx3dkl6TTlHVTI5QnIxN0N3UWlsR3VNajNLdDVyMElLQTF4bkphcGdKXzZKQWZPRWppdFJ6cTgyTlR6RmlyU3RVME5Fekg3MEN4Q291ZnlwTzFWdWlpRV9iVW42MDNGakJ5R1hyd05YSk9YVjJKRzJxMWFEZl9tQkZ2WVJsbmZVTDd5ZFdkbjkybnc2Vk5PVGNUNWhGcWtpemY5YXppdDlBTi1xUFJPRm5Nd2x1dGFNX24zVUdyWEN1cnVKcWF3?oc=5",
-          "cat": "Macro"
-        },
-        {
-          "title": "Biotech Stocks Facing FDA Decision In January 2027",
-          "source": "RTTNews",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQRmtZZXVhVzdCZzZSekZ3bEhRUmhSMXp3dFJBbHlxZjZ2SGltMU5GVWk4eFNTWVpJTThKSW5XbDRGdWtIOWVSSlhpTFV4R3ViZlZSM1F6UDhVNXo2VlMxQVRvRVpJeDI1M1NrR2JKMUNvNlQwbFUxX3ljR3hvN3lyeU5KZVBCTWt1RV8tUEVUUlc?oc=5",
-          "cat": "Biotech markets"
+          "title": "Jets-Patriots Game Recap | Green & White Shut Out Patriots, 34-0",
+          "source": "New York Jets",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE4zcjVOMEdldFBFZ0ZaRmZPTHRKTXh4cXRtTWZrckxTbUxiQUEzamtYTlR6TjdreG1SdjdWaGlCNlJFSENjV3hWNEwweFFsczN4ellNTWJHMV9ReC1VVXdPMUNnOWltX1ZQZFpBUEZ1Z3VFXzlWc0V6Qmltc2s?oc=5",
+          "cat": "NFL"
         }
       ]
     }
@@ -89,18 +105,18 @@
       "question": "Will Bitcoin dip to $47,500 in December?",
       "topic": "Markets",
       "url": "https://polymarket.com/event/will-bitcoin-dip-to-47pt5k-in-december-2026-from-december-24",
-      "yes": 47,
-      "change24h": -15,
-      "vol24h": 21868,
+      "yes": 50,
+      "change24h": -13,
+      "vol24h": 37168,
       "headlines": []
     },
     {
-      "question": "Will Bitcoin reach $52,500 in December?",
+      "question": "Will Ethereum dip to $1,500 in December?",
       "topic": "Markets",
-      "url": "https://polymarket.com/event/will-bitcoin-reach-52pt5k-in-december-2026",
-      "yes": 45,
-      "change24h": 9,
-      "vol24h": 24702,
+      "url": "https://polymarket.com/event/will-ethereum-dip-to-1500-in-december-2026-from-december-23",
+      "yes": 39,
+      "change24h": -12,
+      "vol24h": 6957,
       "headlines": []
     },
     {
@@ -109,34 +125,16 @@
       "url": "https://polymarket.com/event/will-bitcoin-dip-to-45k-in-december-2026-from-december-23",
       "yes": 16,
       "change24h": -8,
-      "vol24h": 12954,
+      "vol24h": 18825,
       "headlines": []
     },
     {
-      "question": "Will Bitcoin reach $55,000 in December?",
+      "question": "Will the price of Bitcoin be above $50,000 on December 29?",
       "topic": "Markets",
-      "url": "https://polymarket.com/event/will-bitcoin-reach-55k-in-december-2026",
-      "yes": 17,
+      "url": "https://polymarket.com/event/bitcoin-above-50k-on-december-29-2026",
+      "yes": 41,
       "change24h": 4,
-      "vol24h": 20782,
-      "headlines": []
-    },
-    {
-      "question": "Will Bitcoin reach $55,000 by December 31, 2026?",
-      "topic": "Markets",
-      "url": "https://polymarket.com/event/will-bitcoin-reach-55000-by-december-31-2026-from-december-9",
-      "yes": 16,
-      "change24h": 4,
-      "vol24h": 20088,
-      "headlines": []
-    },
-    {
-      "question": "Will Ethereum reach $1,800 in December?",
-      "topic": "Markets",
-      "url": "https://polymarket.com/event/will-ethereum-reach-1800-in-december-2026",
-      "yes": 13,
-      "change24h": 4,
-      "vol24h": 7174,
+      "vol24h": 12423,
       "headlines": []
     }
   ]
