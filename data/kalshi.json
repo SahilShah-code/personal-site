@@ -1,18 +1,17 @@
 {
-  "updated": "2026-12-27 06:51 UTC",
-  "net_return_pct": -42,
-  "realized_return_pct": -42,
+  "updated": "2026-12-27 14:14 UTC",
+  "net_return_pct": -67.3,
+  "realized_return_pct": -67.3,
   "unrealized_return_pct": 0,
-  "win_rate_pct": 33.3,
-  "settled_total": 6,
+  "win_rate_pct": 20,
+  "settled_total": 5,
   "curve": [
     0,
-    98.5,
-    0.7,
-    28,
-    10,
-    -29.5,
-    -42
+    -100,
+    -7.8,
+    -26,
+    -58.7,
+    -67.3
   ],
   "active": [],
   "settled": [
@@ -50,13 +49,6 @@
       "result": "no",
       "date": "2026-11-08",
       "return_pct": -100
-    },
-    {
-      "title": "Utah wins",
-      "ticker": "KXNCAAFGAME-26NOV07BYUUTAH-UTAH",
-      "result": "yes",
-      "date": "2026-11-07",
-      "return_pct": 98.5
     }
   ]
 }
