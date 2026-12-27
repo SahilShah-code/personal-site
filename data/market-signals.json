@@ -1,142 +1,143 @@
 {
-  "updated": "2026-12-27T03:07:52.057Z",
+  "updated": "2026-12-27T12:15:07.689Z",
   "withNews": [
-    {
-      "question": "Will Bitcoin reach $52,500 in December?",
-      "topic": "Markets",
-      "url": "https://polymarket.com/event/will-bitcoin-reach-52pt5k-in-december-2026",
-      "yes": 35,
-      "change24h": -6,
-      "vol24h": 49696,
-      "headlines": [
-        {
-          "title": "Stocks Have Plunged in December. Here's What Long-Term Investors Should Do Next.",
-          "source": "Nasdaq",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOSm9XUXhBS3prWkF3YXRfdE9RM05FQkVJajNzdXlyUVJDdUQ3VmZhSjJmOHhaeTBrQkw5OHRZUXljcXFObFBNZW9acTBPcTY1cVhEbG9qclJBeG9WLTZVNzRyQUpudnZkdm5sYWJ6T3lncFVIUFRLNXhZNVFZNGVXZmNlN0JhUTRIU003UDlBQ3FCS1ZuLU9NS2dUWjh3Tnkxc0lkb1pLT2dMUQ?oc=5",
-          "cat": "Markets"
-        }
-      ]
-    },
-    {
-      "question": "Will Bitcoin reach $55,000 in December?",
-      "topic": "Markets",
-      "url": "https://polymarket.com/event/will-bitcoin-reach-55k-in-december-2026",
-      "yes": 12,
-      "change24h": -5,
-      "vol24h": 34373,
-      "headlines": [
-        {
-          "title": "Stocks Have Plunged in December. Here's What Long-Term Investors Should Do Next.",
-          "source": "Nasdaq",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOSm9XUXhBS3prWkF3YXRfdE9RM05FQkVJajNzdXlyUVJDdUQ3VmZhSjJmOHhaeTBrQkw5OHRZUXljcXFObFBNZW9acTBPcTY1cVhEbG9qclJBeG9WLTZVNzRyQUpudnZkdm5sYWJ6T3lncFVIUFRLNXhZNVFZNGVXZmNlN0JhUTRIU003UDlBQ3FCS1ZuLU9NS2dUWjh3Tnkxc0lkb1pLT2dMUQ?oc=5",
-          "cat": "Markets"
-        }
-      ]
-    },
-    {
-      "question": "Will Bitcoin reach $55,000 by December 31, 2026?",
-      "topic": "Markets",
-      "url": "https://polymarket.com/event/will-bitcoin-reach-55000-by-december-31-2026-from-december-9",
-      "yes": 12,
-      "change24h": -5,
-      "vol24h": 27081,
-      "headlines": [
-        {
-          "title": "Stocks Have Plunged in December. Here's What Long-Term Investors Should Do Next.",
-          "source": "Nasdaq",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOSm9XUXhBS3prWkF3YXRfdE9RM05FQkVJajNzdXlyUVJDdUQ3VmZhSjJmOHhaeTBrQkw5OHRZUXljcXFObFBNZW9acTBPcTY1cVhEbG9qclJBeG9WLTZVNzRyQUpudnZkdm5sYWJ6T3lncFVIUFRLNXhZNVFZNGVXZmNlN0JhUTRIU003UDlBQ3FCS1ZuLU9NS2dUWjh3Tnkxc0lkb1pLT2dMUQ?oc=5",
-          "cat": "Markets"
-        }
-      ]
-    },
-    {
-      "question": "Will no Fed rate cuts happen in 2027?",
-      "topic": "Macro",
-      "url": "https://polymarket.com/event/will-no-fed-rate-cuts-happen-in-2027",
-      "yes": 47,
-      "change24h": -4,
-      "vol24h": 25983,
-      "headlines": [
-        {
-          "title": "Persistent inflation keeps Fed on track for further rate hikes in 2027",
-          "source": "Anadolu Ajansı",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPa0Z4ZjZpVHpSRkh0VHlsdlVFeE5USU9hUnh1U0ZjMG5sMjE5enRORDhpc1hVMk9nekZoT09IZ1JqMWlMNW53RHpRVmowMEVRdjFNVUd4OW9BR1BlalQ1cWsxdmI1NTNsaHB2UktNbktxSkxHOTFGeWtCamRnemlNSTJFd09mZ2Q4SXBDYmVXbFdya0hmX3hyZVBVc3R2TmI3VndMOFJsdXlpOGIyaDhMZQ?oc=5",
-          "cat": "Macro"
-        },
-        {
-          "title": "PCE Inflation Comes In Hotter Than Expected For November — Economist Warns Fed Could ‘Slow The Economy Unnecessarily’",
-          "source": "Stocktwits",
-          "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQT1ZzZ19fTDNXanNKdE5BRUVFNDltaG1mVktaWUhwd2tPSEdPaEI3Z1R5NktaVTJnNnNCVkhEUmVHbGJ0YS1QYmU5b0JkNzd6QUpzckZjR0xER01jQ1JCeVV4Ri0yOXdGUEM4Zi1ONlN5VzNqc0JGWGM3ZXJ5eDMtTkVPc3dfQzQ5ZkFtWGtWRTRTX2FBZHRxOUFadE93dVNDeHEwMUMyMDczQVpBUG1QNjd0M2pod2hFZ2NYeE1sbFZ4U09NT3lhOEhTQ2FDV2RLMnk2X01FWEdiYUJwYjl4Z01NeGE0NkRMa29Tbkx4aVlfcUNJWmZFd3dPR2NjTzlSTjBKeGt0RGY?oc=5",
-          "cat": "Macro"
-        }
-      ]
-    },
     {
       "question": "Will there be no change in Fed interest rates after the March 2027 meeting?",
       "topic": "Macro",
       "url": "https://polymarket.com/event/will-there-be-no-change-in-fed-interest-rates-after-the-march-2027-meeting",
       "yes": 35,
-      "change24h": 3,
-      "vol24h": 10011,
+      "change24h": 2,
+      "vol24h": 10573,
       "headlines": [
         {
-          "title": "Persistent inflation keeps Fed on track for further rate hikes in 2027",
-          "source": "Anadolu Ajansı",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPa0Z4ZjZpVHpSRkh0VHlsdlVFeE5USU9hUnh1U0ZjMG5sMjE5enRORDhpc1hVMk9nekZoT09IZ1JqMWlMNW53RHpRVmowMEVRdjFNVUd4OW9BR1BlalQ1cWsxdmI1NTNsaHB2UktNbktxSkxHOTFGeWtCamRnemlNSTJFd09mZ2Q4SXBDYmVXbFdya0hmX3hyZVBVc3R2TmI3VndMOFJsdXlpOGIyaDhMZQ?oc=5",
-          "cat": "Macro"
-        },
-        {
-          "title": "PCE Inflation Comes In Hotter Than Expected For November — Economist Warns Fed Could ‘Slow The Economy Unnecessarily’",
-          "source": "Stocktwits",
-          "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQT1ZzZ19fTDNXanNKdE5BRUVFNDltaG1mVktaWUhwd2tPSEdPaEI3Z1R5NktaVTJnNnNCVkhEUmVHbGJ0YS1QYmU5b0JkNzd6QUpzckZjR0xER01jQ1JCeVV4Ri0yOXdGUEM4Zi1ONlN5VzNqc0JGWGM3ZXJ5eDMtTkVPc3dfQzQ5ZkFtWGtWRTRTX2FBZHRxOUFadE93dVNDeHEwMUMyMDczQVpBUG1QNjd0M2pod2hFZ2NYeE1sbFZ4U09NT3lhOEhTQ2FDV2RLMnk2X01FWEdiYUJwYjl4Z01NeGE0NkRMa29Tbkx4aVlfcUNJWmZFd3dPR2NjTzlSTjBKeGt0RGY?oc=5",
+          "title": "US Fed minutes in focus as Wall Street weighs another rate hike in January 2027",
+          "source": "The Business Times",
+          "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQaWN6QkF0NmNtV0xGMVRPbUtVczlCYXQxLXppNWx3dkl6TTlHVTI5QnIxN0N3UWlsR3VNajNLdDVyMElLQTF4bkphcGdKXzZKQWZPRWppdFJ6cTgyTlR6RmlyU3RVME5Fekg3MEN4Q291ZnlwTzFWdWlpRV9iVW42MDNGakJ5R1hyd05YSk9YVjJKRzJxMWFEZl9tQkZ2WVJsbmZVTDd5ZFdkbjkybnc2Vk5PVGNUNWhGcWtpemY5YXppdDlBTi1xUFJPRm5Nd2x1dGFNX24zVUdyWEN1cnVKcWF3?oc=5",
           "cat": "Macro"
         }
       ]
     },
     {
-      "question": "Will there be no change in Fed interest rates after the January 2027 meeting?",
+      "question": "Will the Fed increase interest rates by 25 bps after the January 2027 meeting?",
       "topic": "Macro",
-      "url": "https://polymarket.com/event/will-there-be-no-change-in-fed-interest-rates-after-the-january-2027-meeting-20260729233815505",
-      "yes": 11,
+      "url": "https://polymarket.com/event/will-the-fed-increase-interest-rates-by-25-bps-after-the-january-2027-meeting-20260729233815506",
+      "yes": 90,
       "change24h": 0,
-      "vol24h": 90820,
+      "vol24h": 105127,
       "headlines": [
         {
-          "title": "Persistent inflation keeps Fed on track for further rate hikes in 2027",
-          "source": "Anadolu Ajansı",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPa0Z4ZjZpVHpSRkh0VHlsdlVFeE5USU9hUnh1U0ZjMG5sMjE5enRORDhpc1hVMk9nekZoT09IZ1JqMWlMNW53RHpRVmowMEVRdjFNVUd4OW9BR1BlalQ1cWsxdmI1NTNsaHB2UktNbktxSkxHOTFGeWtCamRnemlNSTJFd09mZ2Q4SXBDYmVXbFdya0hmX3hyZVBVc3R2TmI3VndMOFJsdXlpOGIyaDhMZQ?oc=5",
+          "title": "US Fed minutes in focus as Wall Street weighs another rate hike in January 2027",
+          "source": "The Business Times",
+          "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQaWN6QkF0NmNtV0xGMVRPbUtVczlCYXQxLXppNWx3dkl6TTlHVTI5QnIxN0N3UWlsR3VNajNLdDVyMElLQTF4bkphcGdKXzZKQWZPRWppdFJ6cTgyTlR6RmlyU3RVME5Fekg3MEN4Q291ZnlwTzFWdWlpRV9iVW42MDNGakJ5R1hyd05YSk9YVjJKRzJxMWFEZl9tQkZ2WVJsbmZVTDd5ZFdkbjkybnc2Vk5PVGNUNWhGcWtpemY5YXppdDlBTi1xUFJPRm5Nd2x1dGFNX24zVUdyWEN1cnVKcWF3?oc=5",
           "cat": "Macro"
         },
         {
-          "title": "PCE Inflation Comes In Hotter Than Expected For November — Economist Warns Fed Could ‘Slow The Economy Unnecessarily’",
-          "source": "Stocktwits",
-          "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQT1ZzZ19fTDNXanNKdE5BRUVFNDltaG1mVktaWUhwd2tPSEdPaEI3Z1R5NktaVTJnNnNCVkhEUmVHbGJ0YS1QYmU5b0JkNzd6QUpzckZjR0xER01jQ1JCeVV4Ri0yOXdGUEM4Zi1ONlN5VzNqc0JGWGM3ZXJ5eDMtTkVPc3dfQzQ5ZkFtWGtWRTRTX2FBZHRxOUFadE93dVNDeHEwMUMyMDczQVpBUG1QNjd0M2pod2hFZ2NYeE1sbFZ4U09NT3lhOEhTQ2FDV2RLMnk2X01FWEdiYUJwYjl4Z01NeGE0NkRMa29Tbkx4aVlfcUNJWmZFd3dPR2NjTzlSTjBKeGt0RGY?oc=5",
-          "cat": "Macro"
+          "title": "Biotech Stocks Facing FDA Decision In January 2027",
+          "source": "RTTNews",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQRmtZZXVhVzdCZzZSekZ3bEhRUmhSMXp3dFJBbHlxZjZ2SGltMU5GVWk4eFNTWVpJTThKSW5XbDRGdWtIOWVSSlhpTFV4R3ViZlZSM1F6UDhVNXo2VlMxQVRvRVpJeDI1M1NrR2JKMUNvNlQwbFUxX3ljR3hvN3lyeU5KZVBCTWt1RV8tUEVUUlc?oc=5",
+          "cat": "Biotech markets"
         }
       ]
     },
     {
-      "question": "Will the Cincinnati Bengals win the 2027 NFL league championship?",
-      "topic": "NFL",
-      "url": "https://polymarket.com/event/will-the-cincinnati-bengals-win-the-2027-nfl-league-championship",
-      "yes": 4,
+      "question": "Will the Fed decrease interest rates by 25 bps after the January 2027 meeting?",
+      "topic": "Macro",
+      "url": "https://polymarket.com/event/will-the-fed-decrease-interest-rates-by-25-bps-after-the-january-2027-meeting-20260729233815504",
+      "yes": 0,
       "change24h": 0,
-      "vol24h": 5693,
+      "vol24h": 94842,
       "headlines": [
         {
-          "title": "Here's what the Bengals need to clinch the AFC North title",
-          "source": "Yahoo Sports",
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQVmJJMS12RFF0SlB5MGxYMExzaXdpUno2WjJyMVJDUGhOYk1TZkJCTGRPT0k2dlRKbkhiSXRRR2RMQXJjV0pxTmN4OFV5TWlHSFhWRGtZc3UyOHctYlhveTV5SnFPM2VUUXplMi1tSGxqbFVVZlhoNGFFT2NNYWZJMjR4U2lZdEJfLUdZ?oc=5",
-          "cat": "NFL"
+          "title": "US Fed minutes in focus as Wall Street weighs another rate hike in January 2027",
+          "source": "The Business Times",
+          "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQaWN6QkF0NmNtV0xGMVRPbUtVczlCYXQxLXppNWx3dkl6TTlHVTI5QnIxN0N3UWlsR3VNajNLdDVyMElLQTF4bkphcGdKXzZKQWZPRWppdFJ6cTgyTlR6RmlyU3RVME5Fekg3MEN4Q291ZnlwTzFWdWlpRV9iVW42MDNGakJ5R1hyd05YSk9YVjJKRzJxMWFEZl9tQkZ2WVJsbmZVTDd5ZFdkbjkybnc2Vk5PVGNUNWhGcWtpemY5YXppdDlBTi1xUFJPRm5Nd2x1dGFNX24zVUdyWEN1cnVKcWF3?oc=5",
+          "cat": "Macro"
         },
         {
-          "title": "Samaje Perine’s big day, Anthony Richardson’s second-half meltdown power Bengals past Colts - The Athletic",
-          "source": "The New York Times",
-          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPcjRvaEhXb3JXQzVzcEhiSDUzWFBzVWJPWU16Y19pNG9FWmhHcDQwZWUxSUtnLS10R01SVEtNZjlkT3psRlc2MnV3ZXFWMlg2eUZWaUN1UmNMQ1VRTTJocDd6VnVRS1FjYUoxM1R5eC1ZNWxZYnltU1AxdUltYVFHOXlhZ0t0QUFmdjl5NjNqSVAyVTQ?oc=5",
-          "cat": "NFL"
+          "title": "Biotech Stocks Facing FDA Decision In January 2027",
+          "source": "RTTNews",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQRmtZZXVhVzdCZzZSekZ3bEhRUmhSMXp3dFJBbHlxZjZ2SGltMU5GVWk4eFNTWVpJTThKSW5XbDRGdWtIOWVSSlhpTFV4R3ViZlZSM1F6UDhVNXo2VlMxQVRvRVpJeDI1M1NrR2JKMUNvNlQwbFUxX3ljR3hvN3lyeU5KZVBCTWt1RV8tUEVUUlc?oc=5",
+          "cat": "Biotech markets"
+        }
+      ]
+    },
+    {
+      "question": "Will Tesla be the largest company by market cap end of January 2027?",
+      "topic": "Markets",
+      "url": "https://polymarket.com/event/will-tesla-be-the-largest-company-in-the-world-by-market-cap-on-january-31-2027",
+      "yes": 0,
+      "change24h": 0,
+      "vol24h": 5426,
+      "headlines": [
+        {
+          "title": "US Fed minutes in focus as Wall Street weighs another rate hike in January 2027",
+          "source": "The Business Times",
+          "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQaWN6QkF0NmNtV0xGMVRPbUtVczlCYXQxLXppNWx3dkl6TTlHVTI5QnIxN0N3UWlsR3VNajNLdDVyMElLQTF4bkphcGdKXzZKQWZPRWppdFJ6cTgyTlR6RmlyU3RVME5Fekg3MEN4Q291ZnlwTzFWdWlpRV9iVW42MDNGakJ5R1hyd05YSk9YVjJKRzJxMWFEZl9tQkZ2WVJsbmZVTDd5ZFdkbjkybnc2Vk5PVGNUNWhGcWtpemY5YXppdDlBTi1xUFJPRm5Nd2x1dGFNX24zVUdyWEN1cnVKcWF3?oc=5",
+          "cat": "Macro"
+        },
+        {
+          "title": "Biotech Stocks Facing FDA Decision In January 2027",
+          "source": "RTTNews",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQRmtZZXVhVzdCZzZSekZ3bEhRUmhSMXp3dFJBbHlxZjZ2SGltMU5GVWk4eFNTWVpJTThKSW5XbDRGdWtIOWVSSlhpTFV4R3ViZlZSM1F6UDhVNXo2VlMxQVRvRVpJeDI1M1NrR2JKMUNvNlQwbFUxX3ljR3hvN3lyeU5KZVBCTWt1RV8tUEVUUlc?oc=5",
+          "cat": "Biotech markets"
         }
       ]
     }
   ],
-  "moversOnly": []
+  "moversOnly": [
+    {
+      "question": "Will Bitcoin dip to $47,500 in December?",
+      "topic": "Markets",
+      "url": "https://polymarket.com/event/will-bitcoin-dip-to-47pt5k-in-december-2026-from-december-24",
+      "yes": 47,
+      "change24h": -15,
+      "vol24h": 21868,
+      "headlines": []
+    },
+    {
+      "question": "Will Bitcoin reach $52,500 in December?",
+      "topic": "Markets",
+      "url": "https://polymarket.com/event/will-bitcoin-reach-52pt5k-in-december-2026",
+      "yes": 45,
+      "change24h": 9,
+      "vol24h": 24702,
+      "headlines": []
+    },
+    {
+      "question": "Will Bitcoin dip to $45,000 in December?",
+      "topic": "Markets",
+      "url": "https://polymarket.com/event/will-bitcoin-dip-to-45k-in-december-2026-from-december-23",
+      "yes": 16,
+      "change24h": -8,
+      "vol24h": 12954,
+      "headlines": []
+    },
+    {
+      "question": "Will Bitcoin reach $55,000 in December?",
+      "topic": "Markets",
+      "url": "https://polymarket.com/event/will-bitcoin-reach-55k-in-december-2026",
+      "yes": 17,
+      "change24h": 4,
+      "vol24h": 20782,
+      "headlines": []
+    },
+    {
+      "question": "Will Bitcoin reach $55,000 by December 31, 2026?",
+      "topic": "Markets",
+      "url": "https://polymarket.com/event/will-bitcoin-reach-55000-by-december-31-2026-from-december-9",
+      "yes": 16,
+      "change24h": 4,
+      "vol24h": 20088,
+      "headlines": []
+    },
+    {
+      "question": "Will Ethereum reach $1,800 in December?",
+      "topic": "Markets",
+      "url": "https://polymarket.com/event/will-ethereum-reach-1800-in-december-2026",
+      "yes": 13,
+      "change24h": 4,
+      "vol24h": 7174,
+      "headlines": []
+    }
+  ]
 }
