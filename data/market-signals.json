@@ -1,41 +1,95 @@
 {
-  "updated": "2026-12-27T21:38:37.069Z",
+  "updated": "2026-12-28T03:41:06.458Z",
   "withNews": [
     {
-      "question": "Will the Fed increase interest rates by 25 bps after the March 2027 meeting?",
-      "topic": "Macro",
-      "url": "https://polymarket.com/event/will-the-fed-increase-interest-rates-by-25-bps-after-the-march-2027-meeting",
-      "yes": 63,
-      "change24h": 1,
-      "vol24h": 13129,
+      "question": "Will Bitcoin reach $52,500 in December?",
+      "topic": "Markets",
+      "url": "https://polymarket.com/event/will-bitcoin-reach-52pt5k-in-december-2026",
+      "yes": 19,
+      "change24h": -17,
+      "vol24h": 68970,
       "headlines": [
         {
-          "title": "US Fed minutes in focus as Wall Street weighs another rate hike in January 2027",
-          "source": "The Business Times",
-          "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQaWN6QkF0NmNtV0xGMVRPbUtVczlCYXQxLXppNWx3dkl6TTlHVTI5QnIxN0N3UWlsR3VNajNLdDVyMElLQTF4bkphcGdKXzZKQWZPRWppdFJ6cTgyTlR6RmlyU3RVME5Fekg3MEN4Q291ZnlwTzFWdWlpRV9iVW42MDNGakJ5R1hyd05YSk9YVjJKRzJxMWFEZl9tQkZ2WVJsbmZVTDd5ZFdkbjkybnc2Vk5PVGNUNWhGcWtpemY5YXppdDlBTi1xUFJPRm5Nd2x1dGFNX24zVUdyWEN1cnVKcWF3?oc=5",
-          "cat": "Macro"
-        },
-        {
-          "title": "2027 Market Outlook: Fed, SpaceX, Anthropic Could Take S&P 500 Down 18% (NYSEARCA:IWM)",
-          "source": "Seeking Alpha",
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQZEh4T2JySGFONk1fY0tkSDdqQkRBaG1mcV9nS2JKNWw0NFlFUk9LczB4RVJocXA1bzN2bVZodnc0WkN6WVlZOVhaQ2xjSGtmd3VIdjBjbnF0WW1YRUlxMHdPd2NDMG5GMHN3NV9ySDlJMmx0SkhTVGJTY3BnOVZGb1k2eHg0RWlLT2p3aGR6NVE3b01aZlhIVXUtNHhRTmxDN2lXRy1FRXJGelhVU19FRWd1UmNfZ0dOMFEwWA?oc=5",
+          "title": "Asian Stocks Set for Cautious Start, Bitcoin Gains: Markets Wrap",
+          "source": "Bloomberg.com",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNR0htWE4zaGJ0V292a1pHTktOZG9zUXlHMEFqVmZMSlRIRTZ4Y2FBYUd4dllBWnJuWnFKXzdydGlRdldqVlhreTNWd1J2OVUxRzFoLWlxeHFHNTN1WEpaNTEtVmtOcDFBTHBzX0c2eWFhbU01RlpMeEd0My15b1pGVmpLb2VrRW0tUlROUDVLRnU1VFhyUlpsM0JaUEp5cHFFelNMbTFEUlFTTXpGLVFBTFhpYw?oc=5",
           "cat": "Markets"
         }
       ]
     },
     {
-      "question": "Will the Kansas City Chiefs win the 2027 NFL league championship?",
-      "topic": "NFL",
-      "url": "https://polymarket.com/event/will-the-kansas-city-chiefs-win-the-2027-nfl-league-championship",
-      "yes": 6,
-      "change24h": 1,
-      "vol24h": 12864,
+      "question": "Will the price of Bitcoin be above $50,000 on December 29?",
+      "topic": "Markets",
+      "url": "https://polymarket.com/event/bitcoin-above-50k-on-december-29-2026",
+      "yes": 21,
+      "change24h": -16,
+      "vol24h": 19246,
       "headlines": [
         {
-          "title": "Man City Reach Verbal Deal for Girona's Holmes Zamorano",
-          "source": "RG.org",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQMHdLYm9BTkduRmoyTFBkZHlGZmZWbVd6ejRQY0xCQ2pYZzJ2NGJ5OUc4aEtLNXctcE9VQm00RldqQlViTy1ua21hN2xEOFFISm1Pd1VwUjVhVVd1Y1laZnBGOG1DWjNiYzFpUUQ5eFU0cG5jczlSYjJXQzdUYW5sM3pKaThWTVdXS1VfdnI3S0d5c1Fzbkt2R3d5TQ?oc=5",
-          "cat": "World Cup"
+          "title": "Asian Stocks Set for Cautious Start, Bitcoin Gains: Markets Wrap",
+          "source": "Bloomberg.com",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNR0htWE4zaGJ0V292a1pHTktOZG9zUXlHMEFqVmZMSlRIRTZ4Y2FBYUd4dllBWnJuWnFKXzdydGlRdldqVlhreTNWd1J2OVUxRzFoLWlxeHFHNTN1WEpaNTEtVmtOcDFBTHBzX0c2eWFhbU01RlpMeEd0My15b1pGVmpLb2VrRW0tUlROUDVLRnU1VFhyUlpsM0JaUEp5cHFFelNMbTFEUlFTTXpGLVFBTFhpYw?oc=5",
+          "cat": "Markets"
+        }
+      ]
+    },
+    {
+      "question": "Will Bitcoin dip to $47,500 in December?",
+      "topic": "Markets",
+      "url": "https://polymarket.com/event/will-bitcoin-dip-to-47pt5k-in-december-2026-from-december-24",
+      "yes": 73,
+      "change24h": 13,
+      "vol24h": 46618,
+      "headlines": [
+        {
+          "title": "Asian Stocks Set for Cautious Start, Bitcoin Gains: Markets Wrap",
+          "source": "Bloomberg.com",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNR0htWE4zaGJ0V292a1pHTktOZG9zUXlHMEFqVmZMSlRIRTZ4Y2FBYUd4dllBWnJuWnFKXzdydGlRdldqVlhreTNWd1J2OVUxRzFoLWlxeHFHNTN1WEpaNTEtVmtOcDFBTHBzX0c2eWFhbU01RlpMeEd0My15b1pGVmpLb2VrRW0tUlROUDVLRnU1VFhyUlpsM0JaUEp5cHFFelNMbTFEUlFTTXpGLVFBTFhpYw?oc=5",
+          "cat": "Markets"
+        }
+      ]
+    },
+    {
+      "question": "Will Josh Allen win the 2026 NFL MVP?",
+      "topic": "NFL",
+      "url": "https://polymarket.com/event/will-josh-allen-win-the-2026-nfl-mvp",
+      "yes": 25,
+      "change24h": 13,
+      "vol24h": 8333,
+      "headlines": [
+        {
+          "title": "Donovan Mitchell has hilarious reaction to Jarrett Allen wearing Chuck Taylors during game",
+          "source": "Yahoo Sports",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQVVV5bHA3aTVVY3BvSGJwcWNjRmpSRk5ZTXJ3ZTg1Z0VJaUZmdGlTSktFaVhyMG9hWW1kaV8zclZSZ3p0ckh3X2diUl90dDFseXZNRmJCRjVPdy1Ebmc5LV8tVU5YRTFBUS1ZMm9WS1RPSzhDOTVpMWh3akw1WDk2YjRSUGxqUUhBbFAzakdhbktuVzBrSGFLWW5IZVY?oc=5",
+          "cat": "NBA"
+        },
+        {
+          "title": "Jarrett Allen turns back the clock with Chuck Taylor All Stars",
+          "source": "ESPN",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxObmFuY3Zta3JlbUVmeHExR2ItMUJ4WjBJLVFaYmdEZ3RHcUx3UE45R0xYVGU0OGRUcWJXY01rOXgzZnZuajhXWFJhRDVCQ0FseF8xakhWdG5lVnMwbF9yY0M3NUdKWENnblRRTXdoZm4xUmZXd1IzSW1qS1haZm54YUVkY2VteG5CQVo1dzdzNjRMQkt6b3dDMjhB?oc=5",
+          "cat": "NBA"
+        }
+      ]
+    },
+    {
+      "question": "Will there be no change in Fed interest rates after the March 2027 meeting?",
+      "topic": "Macro",
+      "url": "https://polymarket.com/event/will-there-be-no-change-in-fed-interest-rates-after-the-march-2027-meeting",
+      "yes": 34,
+      "change24h": -1,
+      "vol24h": 8710,
+      "headlines": [
+        {
+          "title": "Gold slips as Fed rate-hike bets dampen appeal",
+          "source": "The Economic Times",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOakJ4N0Y1RHlpejJrb3pkY21sRHVyWExMX0V5d1ZvZDVuVWFUaS1kc1J4dGVWbndyTEIzTnIxRXJNOVpNMWJvM1N1OVNlSUl0VmJKR0lIeERLLXlCZnFEcm5IUExlUmdWU0lXZDNpb2Z3VExFTTJWc3g4R3RkNHNRVkZScHNYVXBHRlBkVnlvR2syMy1Kbk1WNDRkeGp2WDA0VS0yMlBWbFRaclotMHN0Um9RSnJZRDBhU0lXQXlLeHFwM03SAcgBQVVfeXFMUEIyNkVXNWFGUXRGVExCaDgxUEEtd2pTYmh5VlFlbzh1bTlTdDlnRWgtMHFoZ1lIN2hpT2xuaVBMdkd4X21CTUNmX0E1a25RLVBXZG5DX25HM0xoSkEzaUxWTHEwMzlVc2VGTml2c0huNlZhS0dXRlJtdWNmR1pyMlpPajI1UlZsbG9oeDNsRGkxLVNBRHdDS2pOVThTWkNqTnRKczJ6N3FuU3VmRGJjM3UxUjFIVlBFbWNiZnZrUmktT2hGdHZtOW4?oc=5",
+          "cat": "Macro"
+        },
+        {
+          "title": "Gold slips as Fed rate-hike bets dampen appeal",
+          "source": "NST Online",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNdjhuRmlnTG43NXVCLWd0aWJCSUxhQ3RyUkFrcWJUU2RUcjFxeFluTU1jVnVmRmUtMFVlVTdQcGhoZV9hUHJxSUlGb1NJdk42QVFZV291aGFITVdqSzIwZU13bU53T1EwZFhaZXoyS3VrMmQzNWlfT3AzaXVwdWlxamlIRDIyRXJTeHQtLWRNSDJBcEdRd0ZZTEUtTUNlZktK0gGmAUFVX3lxTE9GOWtGX0cwZFMtcVR3NVQzdGNJSnRNTGRuU053Wl9DeEFQTTEzbnVOcnVIUGZnOW9rX2ZHcWZRd3pyTDhPOGdNeXVKSU9DRUg1UWt5QXk1allYMTB6Y3Nvc0hSQ0pfa0JTRXMzUUFCNEFqWmxLNnpiZUJnTTNwN1pTTk9STUk1VUM4Uk9TX2lFSXBzMFBGZmdhY2llMDRad1BqWG9yVHc?oc=5",
+          "cat": "Macro"
         }
       ]
     },
@@ -43,98 +97,157 @@
       "question": "Will the Fed increase interest rates by 25 bps after the January 2027 meeting?",
       "topic": "Macro",
       "url": "https://polymarket.com/event/will-the-fed-increase-interest-rates-by-25-bps-after-the-january-2027-meeting-20260729233815506",
-      "yes": 91,
+      "yes": 90,
       "change24h": 0,
-      "vol24h": 278155,
+      "vol24h": 459300,
       "headlines": [
         {
-          "title": "US Fed minutes in focus as Wall Street weighs another rate hike in January 2027",
-          "source": "The Business Times",
-          "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQaWN6QkF0NmNtV0xGMVRPbUtVczlCYXQxLXppNWx3dkl6TTlHVTI5QnIxN0N3UWlsR3VNajNLdDVyMElLQTF4bkphcGdKXzZKQWZPRWppdFJ6cTgyTlR6RmlyU3RVME5Fekg3MEN4Q291ZnlwTzFWdWlpRV9iVW42MDNGakJ5R1hyd05YSk9YVjJKRzJxMWFEZl9tQkZ2WVJsbmZVTDd5ZFdkbjkybnc2Vk5PVGNUNWhGcWtpemY5YXppdDlBTi1xUFJPRm5Nd2x1dGFNX24zVUdyWEN1cnVKcWF3?oc=5",
+          "title": "Gold slips as Fed rate-hike bets dampen appeal",
+          "source": "The Economic Times",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOakJ4N0Y1RHlpejJrb3pkY21sRHVyWExMX0V5d1ZvZDVuVWFUaS1kc1J4dGVWbndyTEIzTnIxRXJNOVpNMWJvM1N1OVNlSUl0VmJKR0lIeERLLXlCZnFEcm5IUExlUmdWU0lXZDNpb2Z3VExFTTJWc3g4R3RkNHNRVkZScHNYVXBHRlBkVnlvR2syMy1Kbk1WNDRkeGp2WDA0VS0yMlBWbFRaclotMHN0Um9RSnJZRDBhU0lXQXlLeHFwM03SAcgBQVVfeXFMUEIyNkVXNWFGUXRGVExCaDgxUEEtd2pTYmh5VlFlbzh1bTlTdDlnRWgtMHFoZ1lIN2hpT2xuaVBMdkd4X21CTUNmX0E1a25RLVBXZG5DX25HM0xoSkEzaUxWTHEwMzlVc2VGTml2c0huNlZhS0dXRlJtdWNmR1pyMlpPajI1UlZsbG9oeDNsRGkxLVNBRHdDS2pOVThTWkNqTnRKczJ6N3FuU3VmRGJjM3UxUjFIVlBFbWNiZnZrUmktT2hGdHZtOW4?oc=5",
           "cat": "Macro"
         },
         {
-          "title": "2027 Market Outlook: Fed, SpaceX, Anthropic Could Take S&P 500 Down 18% (NYSEARCA:IWM)",
-          "source": "Seeking Alpha",
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQZEh4T2JySGFONk1fY0tkSDdqQkRBaG1mcV9nS2JKNWw0NFlFUk9LczB4RVJocXA1bzN2bVZodnc0WkN6WVlZOVhaQ2xjSGtmd3VIdjBjbnF0WW1YRUlxMHdPd2NDMG5GMHN3NV9ySDlJMmx0SkhTVGJTY3BnOVZGb1k2eHg0RWlLT2p3aGR6NVE3b01aZlhIVXUtNHhRTmxDN2lXRy1FRXJGelhVU19FRWd1UmNfZ0dOMFEwWA?oc=5",
-          "cat": "Markets"
+          "title": "Gold slips as Fed rate-hike bets dampen appeal",
+          "source": "NST Online",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNdjhuRmlnTG43NXVCLWd0aWJCSUxhQ3RyUkFrcWJUU2RUcjFxeFluTU1jVnVmRmUtMFVlVTdQcGhoZV9hUHJxSUlGb1NJdk42QVFZV291aGFITVdqSzIwZU13bU53T1EwZFhaZXoyS3VrMmQzNWlfT3AzaXVwdWlxamlIRDIyRXJTeHQtLWRNSDJBcEdRd0ZZTEUtTUNlZktK0gGmAUFVX3lxTE9GOWtGX0cwZFMtcVR3NVQzdGNJSnRNTGRuU053Wl9DeEFQTTEzbnVOcnVIUGZnOW9rX2ZHcWZRd3pyTDhPOGdNeXVKSU9DRUg1UWt5QXk1allYMTB6Y3Nvc0hSQ0pfa0JTRXMzUUFCNEFqWmxLNnpiZUJnTTNwN1pTTk9STUk1VUM4Uk9TX2lFSXBzMFBGZmdhY2llMDRad1BqWG9yVHc?oc=5",
+          "cat": "Macro"
         }
       ]
     },
     {
-      "question": "Will the Fed decrease interest rates by 25 bps after the January 2027 meeting?",
+      "question": "Will 10 Fed rate cuts happen in 2026?",
       "topic": "Macro",
-      "url": "https://polymarket.com/event/will-the-fed-decrease-interest-rates-by-25-bps-after-the-january-2027-meeting-20260729233815504",
+      "url": "https://polymarket.com/event/will-10-fed-rate-cuts-happen-in-2026",
       "yes": 0,
       "change24h": 0,
-      "vol24h": 275717,
+      "vol24h": 438691,
       "headlines": [
         {
-          "title": "US Fed minutes in focus as Wall Street weighs another rate hike in January 2027",
-          "source": "The Business Times",
-          "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQaWN6QkF0NmNtV0xGMVRPbUtVczlCYXQxLXppNWx3dkl6TTlHVTI5QnIxN0N3UWlsR3VNajNLdDVyMElLQTF4bkphcGdKXzZKQWZPRWppdFJ6cTgyTlR6RmlyU3RVME5Fekg3MEN4Q291ZnlwTzFWdWlpRV9iVW42MDNGakJ5R1hyd05YSk9YVjJKRzJxMWFEZl9tQkZ2WVJsbmZVTDd5ZFdkbjkybnc2Vk5PVGNUNWhGcWtpemY5YXppdDlBTi1xUFJPRm5Nd2x1dGFNX24zVUdyWEN1cnVKcWF3?oc=5",
+          "title": "Gold slips as Fed rate-hike bets dampen appeal",
+          "source": "The Economic Times",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOakJ4N0Y1RHlpejJrb3pkY21sRHVyWExMX0V5d1ZvZDVuVWFUaS1kc1J4dGVWbndyTEIzTnIxRXJNOVpNMWJvM1N1OVNlSUl0VmJKR0lIeERLLXlCZnFEcm5IUExlUmdWU0lXZDNpb2Z3VExFTTJWc3g4R3RkNHNRVkZScHNYVXBHRlBkVnlvR2syMy1Kbk1WNDRkeGp2WDA0VS0yMlBWbFRaclotMHN0Um9RSnJZRDBhU0lXQXlLeHFwM03SAcgBQVVfeXFMUEIyNkVXNWFGUXRGVExCaDgxUEEtd2pTYmh5VlFlbzh1bTlTdDlnRWgtMHFoZ1lIN2hpT2xuaVBMdkd4X21CTUNmX0E1a25RLVBXZG5DX25HM0xoSkEzaUxWTHEwMzlVc2VGTml2c0huNlZhS0dXRlJtdWNmR1pyMlpPajI1UlZsbG9oeDNsRGkxLVNBRHdDS2pOVThTWkNqTnRKczJ6N3FuU3VmRGJjM3UxUjFIVlBFbWNiZnZrUmktT2hGdHZtOW4?oc=5",
           "cat": "Macro"
         },
         {
-          "title": "2027 Market Outlook: Fed, SpaceX, Anthropic Could Take S&P 500 Down 18% (NYSEARCA:IWM)",
-          "source": "Seeking Alpha",
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQZEh4T2JySGFONk1fY0tkSDdqQkRBaG1mcV9nS2JKNWw0NFlFUk9LczB4RVJocXA1bzN2bVZodnc0WkN6WVlZOVhaQ2xjSGtmd3VIdjBjbnF0WW1YRUlxMHdPd2NDMG5GMHN3NV9ySDlJMmx0SkhTVGJTY3BnOVZGb1k2eHg0RWlLT2p3aGR6NVE3b01aZlhIVXUtNHhRTmxDN2lXRy1FRXJGelhVU19FRWd1UmNfZ0dOMFEwWA?oc=5",
-          "cat": "Markets"
+          "title": "Gold slips as Fed rate-hike bets dampen appeal",
+          "source": "NST Online",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNdjhuRmlnTG43NXVCLWd0aWJCSUxhQ3RyUkFrcWJUU2RUcjFxeFluTU1jVnVmRmUtMFVlVTdQcGhoZV9hUHJxSUlGb1NJdk42QVFZV291aGFITVdqSzIwZU13bU53T1EwZFhaZXoyS3VrMmQzNWlfT3AzaXVwdWlxamlIRDIyRXJTeHQtLWRNSDJBcEdRd0ZZTEUtTUNlZktK0gGmAUFVX3lxTE9GOWtGX0cwZFMtcVR3NVQzdGNJSnRNTGRuU053Wl9DeEFQTTEzbnVOcnVIUGZnOW9rX2ZHcWZRd3pyTDhPOGdNeXVKSU9DRUg1UWt5QXk1allYMTB6Y3Nvc0hSQ0pfa0JTRXMzUUFCNEFqWmxLNnpiZUJnTTNwN1pTTk9STUk1VUM4Uk9TX2lFSXBzMFBGZmdhY2llMDRad1BqWG9yVHc?oc=5",
+          "cat": "Macro"
         }
       ]
     },
     {
-      "question": "Will the New England Patriots win the 2027 NFL league championship?",
-      "topic": "NFL",
-      "url": "https://polymarket.com/event/will-the-new-england-patriots-win-the-2027-nfl-league-championship",
+      "question": "Will Portland Trail Blazers win the 2027 NBA Finals?",
+      "topic": "NBA",
+      "url": "https://polymarket.com/event/will-portland-trail-blazers-win-the-2027-nba-finals",
       "yes": 1,
       "change24h": 0,
-      "vol24h": 11101,
+      "vol24h": 63809,
       "headlines": [
         {
-          "title": "Jets-Patriots Game Recap | Green & White Shut Out Patriots, 34-0",
-          "source": "New York Jets",
-          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE4zcjVOMEdldFBFZ0ZaRmZPTHRKTXh4cXRtTWZrckxTbUxiQUEzamtYTlR6TjdreG1SdjdWaGlCNlJFSENjV3hWNEwweFFsczN4ellNTWJHMV9ReC1VVXdPMUNnOWltX1ZQZFpBUEZ1Z3VFXzlWc0V6Qmltc2s?oc=5",
-          "cat": "NFL"
+          "title": "Reed and Thompson lead short-handed Pistons to 104-97 win over slumping Trail Blazers",
+          "source": "New Haven Register",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQMmp1WElWWWtZVFVhVlIwb1V2bWdGU3pQSG1QX1RGVEZMTThSaVl4ekU3WGd2OVBSeC16QWRiUTlkRXRVei1NeU0yMmxCRVh0WHBwekJybnU5eUVuR3lUSFpyNXhQWFZPR0xFX3U5bWlYdWNaVkpkZFZTY243UDFjcTBDd1ZUTnBQU0c3b1YzTENCbGtmcEkxaHNOdE9FZGNwNkE?oc=5",
+          "cat": "NBA"
+        }
+      ]
+    },
+    {
+      "question": "Will Denver Nuggets win the 2027 NBA Finals?",
+      "topic": "NBA",
+      "url": "https://polymarket.com/event/will-denver-nuggets-win-the-2027-nba-finals",
+      "yes": 3,
+      "change24h": 0,
+      "vol24h": 8678,
+      "headlines": [
+        {
+          "title": "Jamal Murray, Nikola Jokic dominate Pacers as Nuggets win fourth straight",
+          "source": "The Denver Post",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPLTBYTTZ0alU1RHBJakdtSUhtVEtDZmZ5aUNKcjlmWVZVZkEtZGprc3RUSXlfdnRZYWVqZU1OSTV0a1BiV0F5VXE2TDIwdUtHTi1TVi14X0wyeVNxX0RxejZUQUJZLW9JeG1DdXpaWktXQ0xxTFNDaURteXg0SHFMU2lxLTdRS1cwTzBkNVlB?oc=5",
+          "cat": "NBA"
+        }
+      ]
+    },
+    {
+      "question": "Will Detroit Pistons win the 2027 NBA Finals?",
+      "topic": "NBA",
+      "url": "https://polymarket.com/event/will-detroit-pistons-win-the-2027-nba-finals",
+      "yes": 4,
+      "change24h": 0,
+      "vol24h": 7266,
+      "headlines": [
+        {
+          "title": "Reed and Thompson lead short-handed Pistons to 104-97 win over slumping Trail Blazers",
+          "source": "New Haven Register",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQMmp1WElWWWtZVFVhVlIwb1V2bWdGU3pQSG1QX1RGVEZMTThSaVl4ekU3WGd2OVBSeC16QWRiUTlkRXRVei1NeU0yMmxCRVh0WHBwekJybnU5eUVuR3lUSFpyNXhQWFZPR0xFX3U5bWlYdWNaVkpkZFZTY243UDFjcTBDd1ZUTnBQU0c3b1YzTENCbGtmcEkxaHNOdE9FZGNwNkE?oc=5",
+          "cat": "NBA"
         }
       ]
     }
   ],
   "moversOnly": [
     {
-      "question": "Will Bitcoin dip to $47,500 in December?",
-      "topic": "Markets",
-      "url": "https://polymarket.com/event/will-bitcoin-dip-to-47pt5k-in-december-2026-from-december-24",
-      "yes": 50,
-      "change24h": -13,
-      "vol24h": 37168,
+      "question": "Will Brock Purdy win the 2026 NFL MVP?",
+      "topic": "NFL",
+      "url": "https://polymarket.com/event/will-brock-purdy-win-the-2026-nfl-mvp",
+      "yes": 64,
+      "change24h": -16,
+      "vol24h": 10026,
       "headlines": []
     },
     {
       "question": "Will Ethereum dip to $1,500 in December?",
       "topic": "Markets",
       "url": "https://polymarket.com/event/will-ethereum-dip-to-1500-in-december-2026-from-december-23",
-      "yes": 39,
-      "change24h": -12,
-      "vol24h": 6957,
+      "yes": 53,
+      "change24h": 7,
+      "vol24h": 7144,
       "headlines": []
     },
     {
-      "question": "Will Bitcoin dip to $45,000 in December?",
+      "question": "Will Ethereum reach $1,750 by December 31, 2026?",
       "topic": "Markets",
-      "url": "https://polymarket.com/event/will-bitcoin-dip-to-45k-in-december-2026-from-december-23",
-      "yes": 16,
-      "change24h": -8,
-      "vol24h": 18825,
+      "url": "https://polymarket.com/event/will-ethereum-reach-1750-by-december-31-2026-from-december-9",
+      "yes": 8,
+      "change24h": -6,
+      "vol24h": 9869,
       "headlines": []
     },
     {
-      "question": "Will the price of Bitcoin be above $50,000 on December 29?",
-      "topic": "Markets",
-      "url": "https://polymarket.com/event/bitcoin-above-50k-on-december-29-2026",
-      "yes": 41,
+      "question": "Will the Fed's upper bound reach 5.0% or higher in 2027?",
+      "topic": "Macro",
+      "url": "https://polymarket.com/event/will-the-feds-upper-bound-reach-5pt0-or-higher-in-2027",
+      "yes": 24,
+      "change24h": -5,
+      "vol24h": 7772,
+      "headlines": []
+    },
+    {
+      "question": "Will the Kansas City Chiefs win the 2027 NFL league championship?",
+      "topic": "NFL",
+      "url": "https://polymarket.com/event/will-the-kansas-city-chiefs-win-the-2027-nfl-league-championship",
+      "yes": 9,
       "change24h": 4,
-      "vol24h": 12423,
+      "vol24h": 11817,
+      "headlines": []
+    },
+    {
+      "question": "Will Ethereum reach $1,800 in December?",
+      "topic": "Markets",
+      "url": "https://polymarket.com/event/will-ethereum-reach-1800-in-december-2026",
+      "yes": 5,
+      "change24h": -4,
+      "vol24h": 10472,
+      "headlines": []
+    },
+    {
+      "question": "Will Jaxson Smith-Njigba win the 2026 NFL MVP?",
+      "topic": "NFL",
+      "url": "https://polymarket.com/event/will-jaxson-smith-njigba-win-the-2026-nfl-mvp",
+      "yes": 8,
+      "change24h": 4,
+      "vol24h": 8519,
       "headlines": []
     }
   ]
