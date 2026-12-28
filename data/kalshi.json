@@ -1,17 +1,16 @@
 {
-  "updated": "2026-12-28 02:39 UTC",
-  "net_return_pct": -67.3,
-  "realized_return_pct": -67.3,
+  "updated": "2026-12-28 10:24 UTC",
+  "net_return_pct": -60.4,
+  "realized_return_pct": -60.4,
   "unrealized_return_pct": 0,
-  "win_rate_pct": 20,
-  "settled_total": 5,
+  "win_rate_pct": 25,
+  "settled_total": 4,
   "curve": [
     0,
-    -100,
-    -7.8,
-    -26,
-    -58.7,
-    -67.3
+    81.9,
+    22.4,
+    -46.9,
+    -60.4
   ],
   "active": [],
   "settled": [
@@ -42,13 +41,6 @@
       "result": "yes",
       "date": "2026-11-12",
       "return_pct": 81.9
-    },
-    {
-      "title": "Miami (FL) wins",
-      "ticker": "KXNCAAFGAME-26NOV07MIAND-MIA",
-      "result": "no",
-      "date": "2026-11-08",
-      "return_pct": -100
     }
   ]
 }
