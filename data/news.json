@@ -1,52 +1,89 @@
 {
-  "updated": "2026-12-28T03:41:04.864Z",
+  "updated": "2026-12-28T14:58:24.391Z",
   "categories": [
     {
       "key": "nba",
       "label": "NBA",
       "items": [
         {
-          "title": "Jamal Murray, Nikola Jokic dominate Pacers as Nuggets win fourth straight",
-          "source": "The Denver Post",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPLTBYTTZ0alU1RHBJakdtSUhtVEtDZmZ5aUNKcjlmWVZVZkEtZGprc3RUSXlfdnRZYWVqZU1OSTV0a1BiV0F5VXE2TDIwdUtHTi1TVi14X0wyeVNxX0RxejZUQUJZLW9JeG1DdXpaWktXQ0xxTFNDaURteXg0SHFMU2lxLTdRS1cwTzBkNVlB?oc=5",
-          "ts": 1798428817000
-        },
-        {
-          "title": "Tyler Herro scores 13 points in return to starting lineup for Bucks against the Magic",
-          "source": "New Haven Register",
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQbzlXTUxURUQ3MnZxc0NXODNycFVlZkp3NXJmQWtWWHUwbWZxTlN4bGN1cDZpd3BGNlQtSzlpVHBLd053eFJIenpVSkFNVjBPU3FtQlpwQldtVnpMN3FPd2ozdktBRWtTdTNhcEUzdFdDSV9mZmhNdUg2OUJuYlJ4emFXTVBBVV9JaUlXMWVmd25acjVqVURkTjM1bXNncmVmM1NYUEx3?oc=5",
-          "ts": 1798428535000
-        },
-        {
-          "title": "Reed and Thompson lead short-handed Pistons to 104-97 win over slumping Trail Blazers",
-          "source": "New Haven Register",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQMmp1WElWWWtZVFVhVlIwb1V2bWdGU3pQSG1QX1RGVEZMTThSaVl4ekU3WGd2OVBSeC16QWRiUTlkRXRVei1NeU0yMmxCRVh0WHBwekJybnU5eUVuR3lUSFpyNXhQWFZPR0xFX3U5bWlYdWNaVkpkZFZTY243UDFjcTBDd1ZUTnBQU0c3b1YzTENCbGtmcEkxaHNOdE9FZGNwNkE?oc=5",
-          "ts": 1798428150000
-        },
-        {
-          "title": "Donovan Mitchell has hilarious reaction to Jarrett Allen wearing Chuck Taylors during game",
+          "title": "The Playlist: Fantasy basketball waiver-wire adds and schedule breakdown for Week 10",
           "source": "Yahoo Sports",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQVVV5bHA3aTVVY3BvSGJwcWNjRmpSRk5ZTXJ3ZTg1Z0VJaUZmdGlTSktFaVhyMG9hWW1kaV8zclZSZ3p0ckh3X2diUl90dDFseXZNRmJCRjVPdy1Ebmc5LV8tVU5YRTFBUS1ZMm9WS1RPSzhDOTVpMWh3akw1WDk2YjRSUGxqUUhBbFAzakdhbktuVzBrSGFLWW5IZVY?oc=5",
-          "ts": 1798427640000
+          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQb0VndDRpYlg4Y3dGd1d3YUlpbVZ4NDh0TzBCamlJRy1VR0ZhLW9LanlYRUtmZjRrT1kzMVBkdUp0d2ptMkVsbi03NzUtVTRDR21CT0I5empxVnlLMEQ3bE9yYVFQb3RobUtla0dSUS10TXNjOWZqQ1hGN3dtMW5yXzB6V0ZiYVhmbDZQdjhrSjhvSktjR09OLW93bk1XVkxqSHNxTFRmckpUUHZTTVQxMnE2cVlNcVRaUVFLTE5kbDhvdFdqMU55bDl2d0tpek5EbWZjRTFB?oc=5",
+          "ts": 1798469713000
         },
         {
-          "title": "Jarrett Allen turns back the clock with Chuck Taylor All Stars",
-          "source": "ESPN",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxObmFuY3Zta3JlbUVmeHExR2ItMUJ4WjBJLVFaYmdEZ3RHcUx3UE45R0xYVGU0OGRUcWJXY01rOXgzZnZuajhXWFJhRDVCQ0FseF8xakhWdG5lVnMwbF9yY0M3NUdKWENnblRRTXdoZm4xUmZXd1IzSW1qS1haZm54YUVkY2VteG5CQVo1dzdzNjRMQkt6b3dDMjhB?oc=5",
-          "ts": 1798426620000
+          "title": "3 players rising up NBA draft boards after Week 8 in college basketball",
+          "source": "The Big Lead",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQdnBBS2QwbUM3VGtzbWhxeE1xRHpkZUJMWDFmd0wzdHBLSlowY0FqejVNRnkyeVA1YnBJWmhuWHhYSXZXVkhTRXl5SXhldjhKeTM0NjB0aXJTUVRJTTIza1A1dEpwSmI0Z2JvQURiYURqRlJDM1RYNGxOOTZxS1FiWlB2MV95WkVBV1Z6RnhLeC1yMVVoV3prcGhIS2FDVTZZaFJKZXZ4TUk?oc=5",
+          "ts": 1798468870000
         },
         {
-          "title": "Dylan Harper lifts Wemby-less Spurs past Hawks",
-          "source": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOVl9CRXEzZXQ4UjlYQ3JaQTJQN0lxNHJQR3pybGwwV2xvVVhwLTFET1B5aHVUcTRSVkotcGZGNFRkbEJSb2RrWVZRMzFrMGRkQWtxVF91UlpGOEJzSWQxRUI5Z3RtZWktX05CbS04UzB4RV9VYW03alltaHFwUkZLQlAxRkc2bVhiMlRVcWo0eG5HTDM3QmRqRTdqckJJcmJWU0hCa2Ridks?oc=5",
-          "ts": 1798426540000
+          "title": "\"Greatest upset in NBA history?\" - Skip Bayless stunned by shorthanded Thunder's demolition of the Rockets",
+          "source": "Basketball Network",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPODVrbEM5cXR4Um1hUVdoekNqU19FaGd0UEhScWlKdzQwQi1GTER1U0hGekRDLWM4aFZibUI2bUp6SkVQYlJXMWNQVWd2anVQV2l5a2FJRHNBRXFwUXp0VmpqOXgwbG45cGJDQWpoWkk5anpDZTAyaXFaOE52UWk2d200bHpzV0R5dzhYRjVOSEptY0NXQTZ0QjNSWjhza3FWUGR3SjUwUEpCV2tRMFFnUWt2RmtkV1E?oc=5",
+          "ts": 1798468174000
+        },
+        {
+          "title": "Blazers’ struggles continue in 104-97 loss to short-handed Pistons to 104-97",
+          "source": "Oregon Public Broadcasting - OPB",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOSTM2NElrWm1XcnRsWnFUOGZOenVlbWRUZG5GLUFMWmFmMmxfS2Rvb1RJeElFVHRoWnhQYTJEUXdnbEJUOF9vM1RCbm93cE1wMVNueVlCcmZoMzRpNzVWQjRybFlnbVJQLXpfem5SS1FjeEh2UFdqS2NVc2piUHBuY3VZaUZfZ0lZTGpZR3NvRVJ2OF9QTV9ramZ4ekI1bE41dnNNdmpCUm5BaFFjUXV1dHdpUDQ4cDBCb3dnWThrN0NmY0k?oc=5",
+          "ts": 1798467687000
+        },
+        {
+          "title": "De'Anthony Melton Ruled Out Again on Monday - NBA News | Fantasy Basketball",
+          "source": "RotoBaller",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNUk5tWlM4UVdNX3c2ejZBVWdHLURad1d0TVJtLXdIVkIwbEtpT2x6MUlhcUN6bjZGYW03bUt5QVZEajVVWHRYX1pod1hRTzAzU3gxMWlKTjZYX0Vvb2N5NGljdUlmNmpad1lGcWZmSWFqT0NFZ01sMkRGUkt5Qzc4TFhFS0FuVm1CbmhZRUVEX0ZFTFE?oc=5",
+          "ts": 1798467496000
+        },
+        {
+          "title": "\"We can't control who they call up\" – Erik Spoelstra on teams hunting Klay Thompson on defense",
+          "source": "Basketball Network",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNcWxNV1JBNS1uZlc3SFd1Mk0zM0NDNHotajV5aUp0UjVkel92a2Y2dzhPcEdtdUVPel9RZkFzUVlsLThKOEgyMWIzanhSa0x1TGRRczI4QzF1WkdnellKUUc2eURlY3kyemVQbllvdy1vSklBVjY1cFFzM2dTN1g1X1Iza0o0ZGhqV3hCMDRrc0JyaDVXdWZTSFdOWmw2NlUxNzNQZg?oc=5",
+          "ts": 1798467300000
         }
       ]
     },
     {
       "key": "nfl",
       "label": "NFL",
-      "items": []
+      "items": [
+        {
+          "title": "Giants vs. Lions: Where to watch 'Monday Night Football'",
+          "source": "ESPN",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPbUl1YkZ5dDQ2X0MyUmQxSTAwWDllaGVFUkU3M0VfbEpNQXNJLVNQUjdheWJGeWxzaGZoVXNpU19qSXlDZUdldTRyaFZRZG5DcGs1Q0FxNVU3UElsN2xvQVRLaDFLdnlFbkd3UHQxWERjRU9TYTFENFp0aDhYQThHQVhaRHJVa2pmdmdkYmVxTkJZVVAwSUpLeGdmM3M?oc=5",
+          "ts": 1798469400000
+        },
+        {
+          "title": "Best bets for Monday Night Football NFL Week 16",
+          "source": "Yahoo Sports",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOVzdaY2xYV2JhZ3dHM3hleS1HU1JGaXRuTU5INFV3Zm9FcHRjUjBVS1podmNkcFlkVHVuYWhGbm5FcUNrb1JpblFVMkE5UF9DOHM4WEJ6clA3a002dGlwZVM1SnM4blhBRjdYTk9nTG8wTC15WlJpSnB1MUE2SG9qOHNWWjNiNGxxaW9vX0lVdEo0QQ?oc=5",
+          "ts": 1798468200000
+        },
+        {
+          "title": "Dawgs in the NFL: D’Andre Swift ties franchise record in key Chicago win",
+          "source": "DawgNation",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPdDNBc3ZYSmpUQjltS2FKN3RFMmtSbG95SFRKaU4wQ09LZFFfTmN0UlVFcEVKeW5aLVpwQWE2X0c1azRoSlBMVm9oZi1mb19DM09WdERsRHN2a1R4OEY3QU92TE94Rm1LN0dxQ1ZVVU5FV1EweHRMbTc3TE0zc0NvTzdRWFU2cmRUXzFyVWlDUHBjNEFtc3BZZnhGMHhIdFE1d0c2THlNcHBGQ3ZjcEZ6N3lMeC1fbmlZZ0dyaE43am51dw?oc=5",
+          "ts": 1798468059000
+        },
+        {
+          "title": "Dan Campbell raves about Cam Skattebo: ‘He’ll run you over’",
+          "source": "Yahoo Sports",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNQ0JWVWhtdWRqc1ZVV1g5VlA1SW85X3JuendQdUV0aDY1a05aU1M2Qk4xTkYxZWwzVmxDTXJsNWcwcmdad1BwUjQtamYxT2xrdTJQeDVJYXJQNnRxbHpELWFCNl9GOWI2OFptN1dSOXJrMXV1eFhDd0U5RmxId29XUllFVGMtUDJvSEdqRw?oc=5",
+          "ts": 1798468046000
+        },
+        {
+          "title": "Michigan State football linebacker declares for 2027 NFL Draft",
+          "source": "Yahoo Sports",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNVzhya0RWUjJHUGEtWTNid3dNR2hNazZwaFlRMUNlb2tMcTFfeWNELWJkd200Z2hUTU1tZUdwa2Y0VVNITm4zRDJEZTlnZTRwMGw2aExZZnNBZjVrR0JGTkRpbGVrOTctM2hLeEZNbTdnTVRPcndoVHFmd2Y2M0JyUDhvSG91N1lrMk9zUVgzZVg0VV9tMVZWcEdjYTg?oc=5",
+          "ts": 1798467827000
+        },
+        {
+          "title": "There Are Two Playoff Slots Left in the NFL. Nobody Wants Them, Apparently.",
+          "source": "WSJ",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQZC1vX2Z0eTJUbGc3X1B1anZpM1N0QU1tMUxVUmx5bXpoTVcxRGRRaDMxemFRQ0JabzY4TGpRdmxtdm1pNWRTUUNLQzZIa0sycHd0cnA3WVBxV0Fmd18zcjVJaFpRNHJZdHNIMnI2Rm84UV96alRveDh4Y2RJY0NuelhKYXpDZVVpRlE?oc=5",
+          "ts": 1798467780000
+        }
+      ]
     },
     {
       "key": "tennis",
@@ -95,40 +132,40 @@
       "label": "World Cup",
       "items": [
         {
-          "title": "Brazil’s soccer-loving girls watch closely and dream big as Women’s World Cup draw approaches",
-          "source": "WV News",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQc2Rad3lyS2xOR0RWUXFBRGJKQWkyTDNsQkJGQlh6Z3l2SHRkRXJwNFZGanlGSmdBUVFSWGJkLTZfSDFoTjJDMmVsZEtja0NtRGVicGljbTJUVWZRVndvLTd6VktTejNrc0tibEhDaGlsUVcxMGYtMU9UR25HN2JPMWt1VEcyZldNUXJDUzF0aW9LWTg1d21BNFRYSU14S3lZNWw3YmhGbHlNQTFa?oc=5",
-          "ts": 1798428067000
+          "title": "Netflix’s World Cup TV deal sparks political debate — but how will impact soccer fans?",
+          "source": "Page Six",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQSi13dlNENjJTVFNKNDVCVXNCYW5uRDBWYWs4UEFOUnFOUmRQTjhFVTFKQktnb2ktek4yV0U3OFNQaTJDMm1wdnB1ZzNNRFM1S291T3FuZndCV0dKeFhFaUh4MHVtSmsxTEh3M215czNMQ3VQcXJCUDMxTHRLMmJWamNkOGhUSDlRempnTWVuLXVGOUlIMEszMWQwWktud3lycHp5WExDMnBvUzBpdjdQcGdjcnkteno5bDJWX1g3M0dndw?oc=5",
+          "ts": 1798469100000
         },
         {
-          "title": "Barcelona working on new and improved contracts for Spain U17 World Cup stars Jordi Pesquer, Sergi Mayans and Ïu Martínez",
-          "source": "Yahoo Sports",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPOE5LMUdoTzV5T2hiOUE3YWZ1WndTbE1sM2ttMEpzY3gyb1dmYlRmZFBzNmdRMGljSXUxb0JjeDBxU1lfY1cxMnpKLVpub3lrM3VXTllBVnB6QVhjeDRPZDVOekFPbTNQdjl3UlF6d2tfdTlDalZwazZnc3FYd3UyMnlwb3JPUG1PVHNxRWM4Ukc0NnFKeHUxcEFQdDZESGNTMW5FNkJQaDhnQQ?oc=5",
-          "ts": 1798405200000
+          "title": "The top men’s international goalscorers of 2026",
+          "source": "FIFA",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNdGFYYUFrUm5xekJEZWE0dzNvbF9aV0ZBV05VVXlYM2hTUmZ6Zzk3RTRQTXAxdGdIaFpoUi1IZnVYVmNPUnFJZk15TTczNXdOUWtLQm5iYWNyWkZQVnZ2anZtOXk1QU1NZHZ4MDFjQXByMy1NRHJOT1NIdW8xT1czdERLaXpaVm1D?oc=5",
+          "ts": 1798467287000
         },
         {
-          "title": "Nike & CPFM to Celebrate USWNT for the Women's World Cup 2027",
-          "source": "House of Heat°",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1IS1JWaWNaTkJoaTB2dVJYa1kxZUFSWHhqeXNHbXZLSnRIanhxMGRXeThrZlFwOEZsYzItU2VMVTdYX0dNc25JY3NONkJRRld1REIyYko4cGM1c3o4TDNzYno5c05pR182c0FGdg?oc=5",
-          "ts": 1798404418000
+          "title": "GFA receives $5m from FIFA after Ghana's 2026 World Cup campaign; pays $1m to Sports Fund",
+          "source": "GhanaWeb",
+          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPMUVaajZrbVFlLUlhaVFpUmg5dGJvZVo2eUJhXzlMTm90bm04cG55Wm54aG5TX20tbVc3YUVBd191TTQ4UmFjMTB4UGdTY1FfNWNpQ2lHb1Zsd21uWkoxbFU0M0tnbGltczZMekV4aDF3aHp6RERxZ3hKUHJ2ZGhuUGlpQzZyVkxGMWhhcTdtT0hJME5UcVk4NXdYN3oxOW5paXdnRXFvcDlrbzJGNHp3Y3lqdUYxcGlIYVVnMWd6a1d4a0dyQThJMUE4UUZUdWJ4RXR3NGRhVFdJUVhBbjZyeQ?oc=5",
+          "ts": 1798465495000
         },
         {
-          "title": "Bild exposes how dysfunction, indecision, bad communication killed Germany’s World Cup hopes",
-          "source": "Bavarian Football Works",
-          "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQZnE1U2FwQVRPUDZQYWlXcmVIb0xFVlFnMHBiQlVTZUk5ZVZMT1IwSWNnMGxDOVVEcjNnVWVNeHV5NUFyRzNkQXMyYVJlSkhYN1ctV196WklxTnp6ODNVQnZDYUdCZ1JsNHpMZ05DOHNiOGV5SVMtdHJDWTg5cGdQdEhDS19jT0NTRzBmdEtlSS0xQ3JHbF9mSndDY3Rud0ctRGxQNGZzcmMwWlpvMUxvUzd1cWFTcXVLTU5ZSmZ1MVBJaUJEWHFCZ1BsdHUwWTdiQVppazBRZ1BYNE1sWll6Umtmd29qVFN2d29ZRktTaXZQd0ZlZ0E?oc=5",
-          "ts": 1798404300000
+          "title": "From the World Cup to Dolly Parton, see the top trending Google searches that defined 2026.",
+          "source": "Facebook",
+          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOeXZtMzFhSVBsMWtXNXVaTGRVVFFjaU1pTXMwcG1rS1JmTHJTOGV2M2FreXhDaWJISkJVTzRwejJrZG9ra0JucUp1YmpCYTZSR2RYQkozZFRfNUtZeS1NOXZuekdQdTgwMGpOY1Z4aVluOTFxWVdqamFKc00xVUJjZndFTGxUVi0zdFZfNk10Q3ZDQWNBNS1UVktKMnQtRng5SkxSSjBYRTY3cHhBeGlUcVdiaDd0N3FSc0VBaUY1MFhaakJBUDhnYW1qdFEtX3pHV0t3TGFjQlFFZw?oc=5",
+          "ts": 1798465314000
         },
         {
-          "title": "A scandal-absorbing Gianni Infantino is the athlete of the year",
-          "source": "The Globe and Mail",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPVGFkRW9DazAySDRMSS1pQ1FIS0k0dU5ZRGNXeUxfdWFkd0FyanZOUnlnMUhKWHFGNk04cFV5UnRGY1VTMnhFaEpMVHlQUzRlLWhzTXdPSF9xdHExX0FxY2MyeG5UTzdvTTF4Zkk2cGlqZWI4TlNqVXpnZE9vN0VGRlB5UGgzMTY2OHltMWdRNk82TzUyNlU3R3VOemRkVm1OUDdQOXRSblNSUQ?oc=5",
-          "ts": 1798403859000
+          "title": "'A terrible organisation' - Eric Cantona ready to deliver iconic flying kick to Gianni Infantino in explosive FIFA and Donald Trump rant",
+          "source": "Yahoo",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQSWdiSGh3dEFJT1h4eDRFaTl4UGFQdU4yR2RPTF84YUxhM0V0S3RuZkJNZHB5NUJraFllYUc1QjA0X0xhOHVLRmNWZ3RJdmNwY0dQZXFwYmhqblNQVnpRWEo1SFZwNnBRMEVTZ0dXTnBmb0daN292TlpBRjVWRURtSmVsRFNuWnZ0RzZNNDY1SU9DZw?oc=5",
+          "ts": 1798464766000
         },
         {
-          "title": "2026 FIFA World Cup: Players to Watch | Top Stars, Football, International Teams, Young Rookies, & Facts",
-          "source": "Britannica",
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9jbEp0RXlNTFo0SHB5VzUyOFc5bHhVZURfVkw0bzc0LXVXZGJiQmZkTlR2ZldxLXJ1QVBqMjYwTXpvU2lCN3BNX1BFSkV4dE1nT3NvQzAwa2Rmd1RHNzR0M3g5a2ptTW9wOXVMd1F5ekZTNEU?oc=5",
-          "ts": 1798401502000
+          "title": "'I'm built for pressure moments' - USWNT rising star Michelle Cooper on finding joy in the journey, winning an NWSL title and chasing her World Cup dream",
+          "source": "Goal.com",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxONGdIa2tjVWRBMlpWT0tsNXBseFU4TmVnU0g0R0Y5WFFhMkgxeFZyUEZreUU3Y09MV1Z5WnlNczRSMG9ETUJTSDZ1NHNSRjRoQXEzNjJBbTZETVppSG9DTU1wUFVKQXBQWUh0b01EVjloOGFfNXpvQlJWV0gxd3c4eGludTlDWXhRb0ZONmJsUHV1Vy10UncxU014dVVTUjBZTHQ5S003eEJiRVNFOHpN?oc=5",
+          "ts": 1798463730000
         }
       ]
     },
@@ -137,40 +174,40 @@
       "label": "Macro",
       "items": [
         {
-          "title": "The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates",
-          "source": "CNBC",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5QRUViWUEzVTJnVnZJbFVTOVJ3RFVYRkJENEFWNDcwMjBUT3VMN1h0NUl1QWo5MExEcDg1T1VWenVQcndoMk5kNjdhVEtfUFZLN0ZBWG10Y1RVWFRWd2tINzlZbVRJVDFoZV9MYmtzblZHcmlvV1BB0gF8QVVfeXFMTTZjQWJxVmN5X0U3cXduNFJRbE5QQ2F6X1BXcVdEVWR4YVlsQzlVUld3dENJY2EzN2xQSVpwU0cwUzdyYlo2Wjhpc2VrVHBVZ2pjYUw4TWlXM3JONV9yQkVJaHVkNEhRNl9uVmFzQ3RFc0I3NXdhS3RyTU9YYg?oc=5",
-          "ts": 1798424880000
+          "title": "Short Week Will Offer Insight Into Fed Moves as Trump Makes Limited Strike on Cuba | National News | U.S. News",
+          "source": "U.S. News & World Report",
+          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNWWRDeTBia2xoeGZuVlZRV19LOWV2UkVXUndQZkNyRnNjMGtjRWxaTzMtTm1JQjhuTHN6YUZFZk9HRzZ0YktWNDdkTS1XRTNFM2lsQll1Znk4Ry15cHpPM01iVHJDV2k3d204WXkzTGJVV0UxNFFZczRFYXBpZF80LThWLVd3SXZTNWZNR3RsWmszdFdwVVZTclVRYTNnTWpESURUZ0dNcG5nMXdNUDlST25aSXZaRnRyRkpBRGt4SG5aMG9LRG5PRGc4WmNNYVM0aTlOZXFrM2syRkw0?oc=5",
+          "ts": 1798466760000
         },
         {
-          "title": "Gold slips as Fed rate-hike bets dampen appeal",
-          "source": "The Economic Times",
-          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOakJ4N0Y1RHlpejJrb3pkY21sRHVyWExMX0V5d1ZvZDVuVWFUaS1kc1J4dGVWbndyTEIzTnIxRXJNOVpNMWJvM1N1OVNlSUl0VmJKR0lIeERLLXlCZnFEcm5IUExlUmdWU0lXZDNpb2Z3VExFTTJWc3g4R3RkNHNRVkZScHNYVXBHRlBkVnlvR2syMy1Kbk1WNDRkeGp2WDA0VS0yMlBWbFRaclotMHN0Um9RSnJZRDBhU0lXQXlLeHFwM03SAcgBQVVfeXFMUEIyNkVXNWFGUXRGVExCaDgxUEEtd2pTYmh5VlFlbzh1bTlTdDlnRWgtMHFoZ1lIN2hpT2xuaVBMdkd4X21CTUNmX0E1a25RLVBXZG5DX25HM0xoSkEzaUxWTHEwMzlVc2VGTml2c0huNlZhS0dXRlJtdWNmR1pyMlpPajI1UlZsbG9oeDNsRGkxLVNBRHdDS2pOVThTWkNqTnRKczJ6N3FuU3VmRGJjM3UxUjFIVlBFbWNiZnZrUmktT2hGdHZtOW4?oc=5",
-          "ts": 1798423911000
-        },
-        {
-          "title": "Gold slips as Fed rate-hike bets dampen appeal",
-          "source": "NST Online",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNdjhuRmlnTG43NXVCLWd0aWJCSUxhQ3RyUkFrcWJUU2RUcjFxeFluTU1jVnVmRmUtMFVlVTdQcGhoZV9hUHJxSUlGb1NJdk42QVFZV291aGFITVdqSzIwZU13bU53T1EwZFhaZXoyS3VrMmQzNWlfT3AzaXVwdWlxamlIRDIyRXJTeHQtLWRNSDJBcEdRd0ZZTEUtTUNlZktK0gGmAUFVX3lxTE9GOWtGX0cwZFMtcVR3NVQzdGNJSnRNTGRuU053Wl9DeEFQTTEzbnVOcnVIUGZnOW9rX2ZHcWZRd3pyTDhPOGdNeXVKSU9DRUg1UWt5QXk1allYMTB6Y3Nvc0hSQ0pfa0JTRXMzUUFCNEFqWmxLNnpiZUJnTTNwN1pTTk9STUk1VUM4Uk9TX2lFSXBzMFBGZmdhY2llMDRad1BqWG9yVHc?oc=5",
-          "ts": 1798418434000
-        },
-        {
-          "title": "Trump Calls Federal Reserve America’s ‘Most Dangerous Enemy’",
+          "title": "Economists Raise 2027 Inflation, Interest Rate Fears Ahead of New Year",
           "source": "Newsweek",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOTGlDQkFwZllQblVIMHJIUU80dllhSE9fTGxKVndYaG4tNDFvOTY2S2M0X3p0ZWxKRWFpSlFWUDBudnVNZmxvM3VJb3NrMkxOOHJhSTdzczNEcDItMGJxNVViaVVJbG1CbTR5cGVYRlA3ZllIdU01dFdIMWl3ZnRQOUFmNnVJcE1DUi0zZW56a1didDNWZElJ?oc=5",
-          "ts": 1798416060000
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQSmdYanNNdWhWMHFSSWpHOWdxc05uNm4wTTZjY0htYTRuQUR1X19Oai1PUk8tVWpueDkzZWlfcGtWRk9qUVFuaTZzdk83SEFGc3Fkb2ljY1NPNlNfOWNBb2RxU09HX3NoZDF1ZmZpTFB5QnJRSndqeHJOUlZwQkNES3l0T1huZHlXM3JuUGgxM1FfX1pSdUpDTmVBZmhhemVaTzdFTUV3?oc=5",
+          "ts": 1798454940000
         },
         {
-          "title": "Feeling hopeful but uneasy about 2027 | Expert Opinion",
-          "source": "Inquirer.com",
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPbndVUW5UU2VxWU9CN21KZ0FZb0VLX1BQdXlKWERjSHd1cjdoNndPMS1lVVFFSk5USUFZbjJzc2lpX2NCNDhiTlpTdGFCeDJzNWh1ay1EZHZVQlF0SEladkRNS0dZbkdTSGpMbEI4QU5iY3RMUEJoV2phZ3I0NXhLR2VEWTQ5VUpHcGtHXzVXWHdLNHBJV0E?oc=5",
-          "ts": 1798376460000
+          "title": "Trump Calls Federal Reserve America’s Biggest Enemy Over Rates",
+          "source": "cwibc.co.id",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE8xZUpSRnNjRlo4dzNLd094ejB5VDktaGpKckJvUkNQSE93dVF5ZzNKVkJkb1hiNUl3WG1PS2FWUUFhOWJoREFOTEdnZzJUWThtWXVzWUVUTThiRFdIUUh1eEFKT1JXR2lud2c?oc=5",
+          "ts": 1798453998000
         },
         {
-          "title": "2026: The year in inflation protection",
-          "source": "https://tipswatch.com/",
-          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFAzWkFoOUQwYnNKTFJXV2FjbEdYTTFJbEh1cG5XUzNfSnB6Wk9LTWlIbmQyamJXekdCTnhmendjM2tfcko5VUg2ZmF5cGRwWDM3b3NzamN2Tko0Z3JjNXNVNkxteTV4Sk9KZTgtel9rbGp4dEYtZ1JNWHhKTQ?oc=5",
-          "ts": 1798376400000
+          "title": "U.S. Economy to Expand at Slower Pace in 2027, Inflation to Keep Monetary Policy Restrictive, Says TruStage Forecast, But...",
+          "source": "Credit Union Daily",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNZzZ2VDcyOUVycnVZdWtONVVZMDk3RkNpWEp5SGI5WjlJVW5uMjlOTDVfNHNBLUFJX0ZoY1pzUmJ5M21zNE1kcDBXVkVETzNucE03bi10YXNlM1ZyejIxWnQ0dE51dloybzFXYlJqdXN6ZjJrc3R6ZElvR0tSeFBFZE9VUEVDVDQzb3A2ekFuY3VvNWdlbGc5YmU5dmZtM3JjMkVYTkdhOHZZSER4cGxDU2lhMjZyVEt5V2NYLVVGdmpRaTJlcm4wRFlKMmg3UQ?oc=5",
+          "ts": 1798450856000
+        },
+        {
+          "title": "Forget Trumpflation! Fed Chair Kevin Warsh and Wall Street Have a New Worry on the Inflation Front.",
+          "source": "Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPcEdRTG5UNGs0ckJqSVRDTDlWZ3kwN2RhZVRUckRJUGh2djlEQUh1N0pJd3dmMEI0aUpKT0ctalVEbThnQzdEdDdaRm9vd0luV2g1a2pWNjlfY2tZTFF3UmNHVExjYXNDTUdlYWxGUElRZmRQMVV4X2hJX3BwTjU3UU1POHpWNi1RVl9ZeE5zRWJOTDdmN0ktbndqbHFpQU5CQmc?oc=5",
+          "ts": 1798449962000
+        },
+        {
+          "title": "Forget Trumpflation! Fed Chair Kevin Warsh and Wall Street Have a New Worry on the Inflation Front.",
+          "source": "The Motley Fool",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNSFRJcUpIZk40ZU5rQlJaZm5wZDhrU3VKd1dzUks1a0dGQkQwem5FVmZmUFJOZ084Vk1UNjl1eEVsLWxfREtVcUtaZ1JaOG5tNWJKMUFCVl9PWFVhcEhRb05tREJQTEhtd0F6QzgySTRvUlNpdGFjcmtWNnZHblA4TEZ4V3E1MFcyM2p3ZDl3Uk9Zdm9WcUx5Q041X1dHNDNtT2RhTEJYYTFDa0Q1MXozMElWRWU0MUlsc1FjR0tKbl8tWC0tT1dNRVpHTDcyZk0?oc=5",
+          "ts": 1798448762000
         }
       ]
     },
@@ -179,47 +216,84 @@
       "label": "Markets",
       "items": [
         {
-          "title": "An Equal-Weight ETF Could Hedge Mega-Cap Risk When Investing in the S&P 500 Index (GSPC). Here's the Catch.",
-          "source": "The Motley Fool",
-          "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQV0lRakdBRkd2eDA1QzBjTHVaaXlvV3JoeXBSd0JhT19mMEZIbTVWZlZWUTBjUTNCX0Y3clVBN1VkTXEzb2pWMmQtZFE3WnJyamVVVzRVNFBrSTFBN1RXbGlJY0tmTXZkYi1HNERzbzZLckRtTU4tWU1nSVhvUGtWUE9zYkNhV0hQYjE1N0JRTlFaRk0wNHRMcVc0YVZ5WG9qSXR3bEN5ZnBHOFdZQ0h1VDBZUFZsN2VPeUFCbUlGU1NxWkZDbzFjSXA0Rl8wLWdXb2NZRUEzUnF3SlZJLWQ2MmpoaGg?oc=5",
-          "ts": 1798426440000
+          "title": "Berkshire Hathaway Will Crush the S&P 500 This Year—Warren Buffett's 4 Favorite Dividend Stocks Will Help",
+          "source": "24/7 Wall St.",
+          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQemFaOGwwejBWQXRNWkJMRkdBLVF0YWVnV2VjcnJnNEZSTjNydlZ6a3ZqYy1PZ2R3dmR0OEZhT04weDM5OFZTazhPeHJPWXAzNDMwM1BvMFRNUEtWZ0lybWNTazJFTm56WXYwdmM4NmxobXpaSHJpbmI5QkdFREtNNl9ZbC1adk9tV1dpR0xsU1FxbG9fbFNacjRnVmFDUFpLaGx5TnA1cDNwZmNXZWVFNUpZZ3NKSGhjZlFIblFIYXoxYktYTWFFNXB4dXVNbUNTOFRtTzlpS2wxdF93UE5TWQ?oc=5",
+          "ts": 1798469220000
         },
         {
-          "title": "Stock futures are slightly lower ahead of final trading week of 2026: Live updates",
-          "source": "CNBC",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1sNXB4djBvT1J1WDlVUGpjM3B0b0xYdC1HM0NNZ1NwWVN0eWxtaWU1d05jaktDcjZQWEJKYVdOTndMVmlZUUJIMUViM28yWXhwMnlNeElneXBJV2tfRms5MjgwWU1IaDRiUm1fVFRtX2Vja0Y3Vl9z0gF8QVVfeXFMUHVaN0xUNHpTU3dsMUR1NC16U3dja3JMNDN6OXktU20yMlMzS2lRNnB0c0ZicHQ1NXpLbF9lN0I4bTAyNVI4WEswaEN5bEpjd2ZfNlc2T0cxUW9DZ2k5TF9IbUkzcHJ1QkNUaG15bEtlRkZSNWx1clYzRDl0Mw?oc=5",
-          "ts": 1798425559000
+          "title": "US Stock Market Today: S&P 500, Dow In Red Amid Cuba Tensions, Nasdaq Slides On Chip Rout",
+          "source": "NDTV Profit",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNY3dRNXJJVE93akZXQ25WRFlMQ0lmN1RROTZzM1A5M09XdFhjaERQSEEtc0lKdGZFSDFSWHBDYzJ6Nk9ZZ2xrTDBoVUVKNXpDT2kzSUVOS2VfMVRiNThJaV8zdm1ZS1hnVndCbzkwVGVDX2hwTFNFOExnd094cmhOcEx3LUI2cXJ4MmEwOEVXN09YZVVlRDhrcUJIQXhJcGFiRDlMNXhxak1SRGNMODhOQkVKNy1TeHlRNGNUSWVuMmZtSnJzeXpkTE5n0gHSAUFVX3lxTFBjek0xNmZPR3JVOVdpWEU3eHlPZ0t3bHhGcUQ3cHBQbGZCNFlnc3NtOWdCQkdnWG51OXdNUlRGUEVPN1lBZkNhVmZqYTJNeDQ0eVJJZ25BbUFkdC1GNHpHOFZUelFGLWhteS1ueXVWNGN2ZzhnUGg0S1FPQ3hnWkNuQ3BiZlR2ZkZmeVhqVVI3VEpEVWNxa0NCbVFPY3k2ZjZYOTNUODU3SUtoV0hKdWhSSXptQUh6RXkza0ViWG5BLU56cER4eDJBN3RqeUswSENYZw?oc=5",
+          "ts": 1798468756000
         },
         {
-          "title": "Asian Stocks Set for Cautious Start, Bitcoin Gains: Markets Wrap",
-          "source": "Bloomberg.com",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNR0htWE4zaGJ0V292a1pHTktOZG9zUXlHMEFqVmZMSlRIRTZ4Y2FBYUd4dllBWnJuWnFKXzdydGlRdldqVlhreTNWd1J2OVUxRzFoLWlxeHFHNTN1WEpaNTEtVmtOcDFBTHBzX0c2eWFhbU01RlpMeEd0My15b1pGVmpLb2VrRW0tUlROUDVLRnU1VFhyUlpsM0JaUEp5cHFFelNMbTFEUlFTTXpGLVFBTFhpYw?oc=5",
-          "ts": 1798423080000
+          "title": "S&P 500 Equal Weight ETF RSP Nears Record Monthly Inflow - Invesco S&P 500 Equal Weight ETF (ARCA:RSP)",
+          "source": "Benzinga",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQai1nTmlXUmszWTZnME9ObVZIV1kwNFlGWnRkbWthbDIwbUUtQXVOdklaVEdpQllJbkR0R3gzVjBBaUx1RkVZQk9fS2RiVVpTMEVubGF3Q09nNVF6NHhuZ2QybHROMDJfVmFERzdOWENaaUlVdmpTWlA2RjhNNlRxS3Nhal9pQ0xJWG5Vck8wN1p2R1RXVWNfaFg1UEVtZklmQW1HbmpqNFBDMnRzTUZ0THd0bGttMzJPMWxFUk9oaw?oc=5",
+          "ts": 1798468429000
         },
         {
-          "title": "There Is 1 Big Obvious Risk Facing the Stock Market in 2027. But History Shows That the Biggest Risks Might Be Unimaginable.",
+          "title": "Stock Market Today: Dow, S&P 500, and Nasdaq in Focus at the Opening Bell",
+          "source": "AOL.com",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9JUWZkeThzb3FTSmo4bnFaOXZpN0M0aGc2YllRcHgwZGcwWWtnbjFIVTU4TWI1US1JV3Y3QWRiZDMxMnBiTGRocmhtbjdZSWxvaVpRdWlkUE9CdXpPQXdwa29iZE91WDJKNnlGYkhUQVRXa1RwMlYw?oc=5",
+          "ts": 1798468411000
+        },
+        {
+          "title": "Stock market today: Dow, S&P 500, Nasdaq slip following US strike on Cuba",
           "source": "Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOZzJtMEpTTW9xSDM0Vk5CSTF4OEhwMVJnbmhSdlF3RVFpTEVDLXVOZm1YMndhcFZvd1VPRk5MY0UzZExqeVo2QWU1WG55SmhZbE02X2RoZTdPYmY3Y0VIeG5fODJDOFZkMjN0dE9OTmtUVV9laDlYaU0yTGRMc1dkYk1haDQ0cEVGanpodllQR2QtRkQy?oc=5",
-          "ts": 1798414502000
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOTW40eXcxOEdQU3k3dnU0TUYwTWhxeW9VU25WdS1xTGx6RzBhNE5BNWM0cnNUNjVnRG1iSjh2Qy1SWE1ld0NGNTFhSjRkRFprYXdLYUJxRzNibGo0MVBKZHJPMjQ1UkJPdVZ5OHFfdWVDUFdRQWMyVkh3RUpiNlhuTW56MEZrMzBwazV4R3JUbmhGU1RVN2ZlVWRJR2hQcklVa0xURWU3bzNFYTdvdkI5Tnl4WHZaeTdHMnE5d3BR?oc=5",
+          "ts": 1798468388000
         },
         {
-          "title": "There Is 1 Big Obvious Risk Facing the Stock Market in 2027. But History Shows That the Biggest Risks Might Be Unimaginable.",
-          "source": "Nasdaq",
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQMFZJNkE1cS1qVWN3MFV3dGFXQWI0cDVwbVZqMEdQaEFvWDF2N2h2ckpLR1hvbGNhd3FBcGZFWHBRTV91ZUVGRDJ5RUV3c25WRnp5TXpKN0ZkTGZoaUVoNEY2T1kwOUJFRFlmUnJtbHhtcnB3RWVrT0xLTUZUcUhCbFJ3cEZJaFFKQmgtbTZEd1FNUkg4R25XVjYzdmhUYXJsWXRmakgycnpvTXl4WUczcUlDYTAwTUV4MVE?oc=5",
-          "ts": 1798414500000
-        },
-        {
-          "title": "S&P 500's Christmas Rally Shares One Uncomfortable Trait With 2008",
-          "source": "BeInCrypto",
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9LWlByY0NaN3RFZVo4VFB1QnFFZ3ZlRk56VV83UVZlRnlZT2E5ODJFX05qR3ozcEFkQ0FEb0wtX3QtZVFsNUk5X1dlRGN2ZGxaNVNTdXFNU1VydXJ6MHprbG5TR01mQjlM?oc=5",
-          "ts": 1798414200000
+          "title": "If the Stock Market Sinks in 2027, Here's the 1 Move I'm Making Without a Second Thought",
+          "source": "Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPRVRzdEtCTkcwZ01vbnItM2FEUkhmWmttbVhBYkdkd2Eya2w4RkZFN3o2am9MdzBiOFlwNWthRjB3Rno1a2x5eWFWYXNPQmZSSm13eW02Rk9nYWNVZ0NfS3paeTR1ZUY3M1EwM1lpQkxsRVk5ZHpab1dDcXZ4bTMxckozMmNRVDUteGU0QzExZzRDbGRUMUx3ajZn?oc=5",
+          "ts": 1798468321000
         }
       ]
     },
     {
       "key": "biotech",
       "label": "Biotech",
-      "items": []
+      "items": [
+        {
+          "title": "Why the US’ new clinical trial rules will not blunt China’s biotech edge",
+          "source": "South China Morning Post",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQOXhUM293aWg4M204V1BLMzh3UzlSamRyd1dGYW9iQzVyVnhRc1RfQTdURVVHbUdydkhpMUh6aUQzSDB0WmhjQVA4Q0I2OHI0enF6eUF0emFxUmtTenFZeURDX0FUNTBhMmN6X2owUzRlcXIzVmdkclFBOUg3WTVoaE84WTNGSGJDYXowUjZ3c3J1cDB6RW9oRVpCMTI1NWIzM1RwSEV4aktmX2VYaDNVMGc3eUhOcU12a1JBbURvUXhIeDZfMFhzRm1HUdIBywFBVV95cUxQVkRjWjNBdmJpUFpDTGVYbjdzc3R6M1VocWJvOU92T1llLURxVUE5S0ctOVIxYW9kX253U0pqZ3NNZEhFRThBcUNUdGF4VDZHV1lZdUEyaEZSaWc3aUdmOG5ZU2ZxTy1nZ2tpQmtQdV9DZmloUlFMUG1GQkZCQ3BjSzFEblBuejl2bmtZZFlJdVk3S0FRczlsbDJ0UGcwYW1HLWQ4blc5bG96ZjMxQkd1endyQ1NhdlRKeHZoZkozSEZ4eDZPNkQxeGpzaw?oc=5",
+          "ts": 1798005608000
+        },
+        {
+          "title": "Drug Development that Moves at the Speed of Change: A Future-Forward Perspective",
+          "source": "Fierce Biotech",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQLTZoZkk5Z1NZdFBPajBJWnk4MVVHYVZ3YU55SFozcTl2Z2FDN09wejYtanRqN3FtT2pscVdySmY0Z185T1RjQ1lJanJRUDJhMW5SNER4RUxYeENadFJVMmxzelRpcmIzekdyQnlBUEtJSzg2R0NIeW5YYlBxaVRWWGxENmIyZHl6REx6NHNkcVFMaFFDVGFIRDJ1c3hPaVBSWHBWYg?oc=5",
+          "ts": 1797235200000
+        },
+        {
+          "title": "CHA Biotech Selected for National New Drug Development Project for Recurrent Corneal Erosion Treatment",
+          "source": "뉴스1",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1kTXhBUFlJTTBqVDZReFBBMzcwZnJtLTI4T3VmZWJ2Y1V3cUdtci1Za2lsc29MTk5PaXpxNlVib3Z1TS1od1RscWNiT1VLLTI0ZnMwb19R?oc=5",
+          "ts": 1797235200000
+        },
+        {
+          "title": "China leads global clinical trials as drug development gap with US narrows",
+          "source": "Chosunbiz",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPSjVEVjNmNWJMWUVWb1lHUmJDQ1pfUzc0dk5QYjBsb05GdUQ4TmZiY19hQ0lidF9fUWhIbWo4Y3VMcTdIdkd4aVhCVkRRelZNZmhhMjd4OWg4RUlaeDZpeFVpX3QxbE91NjRUWV9JNm5COS1qQzA1NV8yeHI0cTV5UNIBlAFBVV95cUxQWkhsaXpMQl9WdUZGcHlyRTRWZjVOWjRVUnNLQVBjbHBqZG5IbTdIcENCQklKSzN4SU91a2xGMlp4eW41UG9lQlVySk5oQkhKNVhhejM3X3BGN1JJbjlENzhIRjJYbnk5ZjR0RDRsTFB0d1Fwa3NMSWN6Tmp4cm1HOFkxd1dlLXNFbEhCeVJ4cXlEb0ly?oc=5",
+          "ts": 1796976000000
+        },
+        {
+          "title": "China's biotech rise is changing the economics of drug development",
+          "source": "Drug Discovery News",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQVmtfdjVFRXFJNERvVi16R1dGS0w4dGNnbXJvWEFhVW9wUkFXZmlpUEJKQ0dfekhzM3JKaDgxNDR6aHRMVm5XN19kTlhnWmZ5NHEtVmpVLWstbkE1VlE3ZHZ0ZGIyVGcyTjd4aFczS01Db0pUeW9Cb21oVnVtaWNybkNySFpiQ01lQkFIeThiQndHbDdYSXp6TWpucDJ5RmhIODZoSklnbnlrQQ?oc=5",
+          "ts": 1796889600000
+        },
+        {
+          "title": "Chinese Biotech Restrictions Could Delay Access to the Medicines Americans Need",
+          "source": "The Well News",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNTEtEblhGYy05VkRwOG51R054UXF3YjBQaEFDSERzeHVBaDhUaGxsaVUyTWRxamtKNFBkeUNTaU5Gbk9Wa0xYamFkNXZmT080dThhTWFuVmNsc2w2VEdqLWJTbnV5X0JxWl96bTRUZENSbnlVUlVibE9aeDBPLV9oRjZWSjRmX0JWUlBrUUZMZDJNOFpacXBUZ21UOVRGQmlham5sdEJ1TVZaU0dBWFlJRUhJY0ZYZw?oc=5",
+          "ts": 1796830800000
+        }
+      ]
     },
     {
       "key": "biotechmkts",
@@ -227,8 +301,8 @@
       "items": [
         {
           "title": "Biotech Stocks Facing FDA Decision In January 2027",
-          "source": "Nasdaq",
-          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNOE9KMHU4VEh4ZzBwWFNPV2tlQWtHeTBvVUU3dWFWSTIzT2ZyUlF2UVUtWDhZbHRYdFRtdkV6OFMwRnhRZ1hSeUZpWmN4elBWOWpSN09rSzl4SkNnZGdtdGFrcHhaNkJObTJTbnlvN0NLcW52Ui1CdmxIelNaYjQxbDVDVHlaUQ?oc=5",
+          "source": "RTTNews",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQRmtZZXVhVzdCZzZSekZ3bEhRUmhSMXp3dFJBbHlxZjZ2SGltMU5GVWk4eFNTWVpJTThKSW5XbDRGdWtIOWVSSlhpTFV4R3ViZlZSM1F6UDhVNXo2VlMxQVRvRVpJeDI1M1NrR2JKMUNvNlQwbFUxX3ljR3hvN3lyeU5KZVBCTWt1RV8tUEVUUlc?oc=5",
           "ts": 1798100700000
         },
         {
