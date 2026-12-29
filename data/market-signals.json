@@ -1,51 +1,69 @@
 {
-  "updated": "2026-12-29T01:20:05.293Z",
+  "updated": "2026-12-29T14:06:51.249Z",
   "withNews": [
     {
-      "question": "Will Ethereum dip to $1,500 in December?",
+      "question": "Will Bitcoin reach $52,000 December 28-January 3?",
       "topic": "Markets",
-      "url": "https://polymarket.com/event/will-ethereum-dip-to-1500-in-december-2026-from-december-23",
-      "yes": 33,
-      "change24h": -14,
-      "vol24h": 28861,
+      "url": "https://polymarket.com/event/will-bitcoin-reach-52k-december-28-january-3-2027",
+      "yes": 27,
+      "change24h": -9,
+      "vol24h": 12551,
       "headlines": [
         {
-          "title": "Mavericks-Heat preview: If only Cooper Flagg could bottle his December",
-          "source": "NBA.com",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNNms3Vl96S2pLdDMyV3VGUnctNmJqcVRzWG51WXRndEMtSFJwUUJJbU1reWNXRTZ4aTcyZUdPMEJpN1h3dnlhaHZfcmMtVVByejdfcHdUcEh0ZmVPS3IyM05BZ3lpZDJzX2E2T242SDZiY3RmOWI4NHllUXE3ekVmcjBmRXZ5ME43Uy1TS2VFb0k3b1NkUWhlTnptS093NmNU?oc=5",
-          "cat": "NBA"
+          "title": "Odds of January Fed rate hike climb to 89% as inflation concerns persist",
+          "source": "Anadolu Ajansı",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQWmlhYmd2NzRnbklFRjdNOVhMZUVfUkpqaHRtelpPS0Fqc2ZYZ3FBTFRjYWNUMm9Dd0Fab0J4MGs2X0JTdlZncDhUT1VaMm9LZjRYWjBkTDk0WTN3U29GSWhyNnljbUR0NzFCdzhPUFZwT0VIVFhVampDd3VTMUZ1bjN2blFsS29CVFRWMTNNcjhyMWlodnZTbWczVmNTd2ZaMnhrVEpMVWRiWG05?oc=5",
+          "cat": "Macro"
+        },
+        {
+          "title": "Biotech Stocks Facing FDA Decision In January 2027",
+          "source": "RTTNews",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQRmtZZXVhVzdCZzZSekZ3bEhRUmhSMXp3dFJBbHlxZjZ2SGltMU5GVWk4eFNTWVpJTThKSW5XbDRGdWtIOWVSSlhpTFV4R3ViZlZSM1F6UDhVNXo2VlMxQVRvRVpJeDI1M1NrR2JKMUNvNlQwbFUxX3ljR3hvN3lyeU5KZVBCTWt1RV8tUEVUUlc?oc=5",
+          "cat": "Biotech markets"
         }
       ]
     },
     {
-      "question": "Will Bitcoin dip to $47,500 in December?",
+      "question": "Will Bitcoin reach $50,000 December 28-January 3?",
       "topic": "Markets",
-      "url": "https://polymarket.com/event/will-bitcoin-dip-to-47pt5k-in-december-2026-from-december-24",
-      "yes": 49,
-      "change24h": -11,
-      "vol24h": 95343,
-      "headlines": [
-        {
-          "title": "Mavericks-Heat preview: If only Cooper Flagg could bottle his December",
-          "source": "NBA.com",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNNms3Vl96S2pLdDMyV3VGUnctNmJqcVRzWG51WXRndEMtSFJwUUJJbU1reWNXRTZ4aTcyZUdPMEJpN1h3dnlhaHZfcmMtVVByejdfcHdUcEh0ZmVPS3IyM05BZ3lpZDJzX2E2T242SDZiY3RmOWI4NHllUXE3ekVmcjBmRXZ5ME43Uy1TS2VFb0k3b1NkUWhlTnptS093NmNU?oc=5",
-          "cat": "NBA"
-        }
-      ]
-    },
-    {
-      "question": "Will Bitcoin dip to $45,000 in December?",
-      "topic": "Markets",
-      "url": "https://polymarket.com/event/will-bitcoin-dip-to-45k-in-december-2026-from-december-23",
-      "yes": 13,
+      "url": "https://polymarket.com/event/will-bitcoin-reach-50k-december-28-january-3-2027",
+      "yes": 60,
       "change24h": -8,
-      "vol24h": 43486,
+      "vol24h": 20657,
       "headlines": [
         {
-          "title": "Mavericks-Heat preview: If only Cooper Flagg could bottle his December",
-          "source": "NBA.com",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNNms3Vl96S2pLdDMyV3VGUnctNmJqcVRzWG51WXRndEMtSFJwUUJJbU1reWNXRTZ4aTcyZUdPMEJpN1h3dnlhaHZfcmMtVVByejdfcHdUcEh0ZmVPS3IyM05BZ3lpZDJzX2E2T242SDZiY3RmOWI4NHllUXE3ekVmcjBmRXZ5ME43Uy1TS2VFb0k3b1NkUWhlTnptS093NmNU?oc=5",
-          "cat": "NBA"
+          "title": "Odds of January Fed rate hike climb to 89% as inflation concerns persist",
+          "source": "Anadolu Ajansı",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQWmlhYmd2NzRnbklFRjdNOVhMZUVfUkpqaHRtelpPS0Fqc2ZYZ3FBTFRjYWNUMm9Dd0Fab0J4MGs2X0JTdlZncDhUT1VaMm9LZjRYWjBkTDk0WTN3U29GSWhyNnljbUR0NzFCdzhPUFZwT0VIVFhVampDd3VTMUZ1bjN2blFsS29CVFRWMTNNcjhyMWlodnZTbWczVmNTd2ZaMnhrVEpMVWRiWG05?oc=5",
+          "cat": "Macro"
+        },
+        {
+          "title": "Biotech Stocks Facing FDA Decision In January 2027",
+          "source": "RTTNews",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQRmtZZXVhVzdCZzZSekZ3bEhRUmhSMXp3dFJBbHlxZjZ2SGltMU5GVWk4eFNTWVpJTThKSW5XbDRGdWtIOWVSSlhpTFV4R3ViZlZSM1F6UDhVNXo2VlMxQVRvRVpJeDI1M1NrR2JKMUNvNlQwbFUxX3ljR3hvN3lyeU5KZVBCTWt1RV8tUEVUUlc?oc=5",
+          "cat": "Biotech markets"
+        }
+      ]
+    },
+    {
+      "question": "Will Bitcoin dip to $44,000 December 28-January 3?",
+      "topic": "Markets",
+      "url": "https://polymarket.com/event/will-bitcoin-dip-to-44k-december-28-january-3-2027",
+      "yes": 20,
+      "change24h": -5,
+      "vol24h": 5562,
+      "headlines": [
+        {
+          "title": "Odds of January Fed rate hike climb to 89% as inflation concerns persist",
+          "source": "Anadolu Ajansı",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQWmlhYmd2NzRnbklFRjdNOVhMZUVfUkpqaHRtelpPS0Fqc2ZYZ3FBTFRjYWNUMm9Dd0Fab0J4MGs2X0JTdlZncDhUT1VaMm9LZjRYWjBkTDk0WTN3U29GSWhyNnljbUR0NzFCdzhPUFZwT0VIVFhVampDd3VTMUZ1bjN2blFsS29CVFRWMTNNcjhyMWlodnZTbWczVmNTd2ZaMnhrVEpMVWRiWG05?oc=5",
+          "cat": "Macro"
+        },
+        {
+          "title": "Biotech Stocks Facing FDA Decision In January 2027",
+          "source": "RTTNews",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQRmtZZXVhVzdCZzZSekZ3bEhRUmhSMXp3dFJBbHlxZjZ2SGltMU5GVWk4eFNTWVpJTThKSW5XbDRGdWtIOWVSSlhpTFV4R3ViZlZSM1F6UDhVNXo2VlMxQVRvRVpJeDI1M1NrR2JKMUNvNlQwbFUxX3ljR3hvN3lyeU5KZVBCTWt1RV8tUEVUUlc?oc=5",
+          "cat": "Biotech markets"
         }
       ]
     },
@@ -54,19 +72,19 @@
       "topic": "Macro",
       "url": "https://polymarket.com/event/will-the-fed-increase-interest-rates-by-25-bps-after-the-january-2027-meeting-20260729233815506",
       "yes": 87,
-      "change24h": -3,
-      "vol24h": 417967,
+      "change24h": -2,
+      "vol24h": 621772,
       "headlines": [
         {
-          "title": "Trump calls the Fed America’s biggest enemy. Here’s why — and why he can’t stop rate hikes.",
-          "source": "MarketWatch",
-          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOek15Y281VUZsSTBqMGRkZUk2Z2RnT3BURGtHejEwMnk5MkNCNnp1RllXSU5JZ01kX241ejhIWkhwZDdUVXJ1NW45WGZkcTA2VlBRQnZmeVdKYTNSXy1hT2N6RVhlakVDcUh1ekVHb2JJQ2N6UXNYaC1HMGwzalFwaHpCYzRUQ1VjUEZhdHNKUWtlemhoOHkzT242WmpBQ3NBcTRuNEFqUlNjeVEwYTl5RXFjakpyLTE1V19sT0VOTmk2TVFDTnc?oc=5",
+          "title": "US Economy in 2026: Energy Shock Lifted Inflation and the Fed Raised Rates Twice",
+          "source": "PrimeXBT",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQcUU2WEhDM0FTak9DcENXOHBtTGNTQktCTW14di04YXpRSEN4QllIOGsyMWFVV0FTZ0tIVEJrRFRxT2RqQ3F5U1RMMUZ4OWJaU1cyQUN1QkJTdXlWdFVkWW9ONS1wZEp6SlVfY3BIbTlfYmlFNmxPdGJFZTZnVXJDTVJSSDZMWmx5WjE1Rm5IME9GVFc1a05zV2s5REo1TWlSY3pZb0xPVkRkQQ?oc=5",
           "cat": "Macro"
         },
         {
-          "title": "President Donald Trump Just Labeled the Federal Reserve as the Country’s ‘Most Dangerous Enemy.’ But Fed Chair Kevin Warsh Has Bigger Problems to Deal With",
-          "source": "The Motley Fool",
-          "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxNRFpVSnB4bUFZaHlMNktVbFhWaHR6S3dCZHNuU0hiZ2s1QlpnZ05oYTFrRnlOOGpPVFFDMEs5RDF4RUFON3l4VlBleW5lTmJ1NHV6N0xyTW9HSldTbk5QX0RqTEwwMHJOaWRTQVNFX0VJTGUxUjBFTkVSbG5QRWlYajl0RzVNdUE3N0xtcE4tZVhhTVE0dlQ5SV9heXE1Mno0UnlHTEd2Ujc4aWR5Z3h6NW5SY1I1ME1WMlA5dENvM0pXcE1NcWFlVzQ5dEw2M29nRlVvcWZTZk5oN0Jabm1xZDkxQ1FrTWpLWjBoVG5vbG1yQXJvQ2h0S3VnOVZET1ZleEM2ZTVaTy1LVjNuWFRYWEJSR05RT3ZuYlpScWsxTE4?oc=5",
+          "title": "Odds of January Fed rate hike climb to 89% as inflation concerns persist",
+          "source": "Anadolu Ajansı",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQWmlhYmd2NzRnbklFRjdNOVhMZUVfUkpqaHRtelpPS0Fqc2ZYZ3FBTFRjYWNUMm9Dd0Fab0J4MGs2X0JTdlZncDhUT1VaMm9LZjRYWjBkTDk0WTN3U29GSWhyNnljbUR0NzFCdzhPUFZwT0VIVFhVampDd3VTMUZ1bjN2blFsS29CVFRWMTNNcjhyMWlodnZTbWczVmNTd2ZaMnhrVEpMVWRiWG05?oc=5",
           "cat": "Macro"
         }
       ]
@@ -75,59 +93,87 @@
       "question": "Will there be no change in Fed interest rates after the January 2027 meeting?",
       "topic": "Macro",
       "url": "https://polymarket.com/event/will-there-be-no-change-in-fed-interest-rates-after-the-january-2027-meeting-20260729233815505",
-      "yes": 12,
+      "yes": 13,
       "change24h": 2,
-      "vol24h": 682390,
+      "vol24h": 487499,
       "headlines": [
         {
-          "title": "Trump calls the Fed America’s biggest enemy. Here’s why — and why he can’t stop rate hikes.",
-          "source": "MarketWatch",
-          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOek15Y281VUZsSTBqMGRkZUk2Z2RnT3BURGtHejEwMnk5MkNCNnp1RllXSU5JZ01kX241ejhIWkhwZDdUVXJ1NW45WGZkcTA2VlBRQnZmeVdKYTNSXy1hT2N6RVhlakVDcUh1ekVHb2JJQ2N6UXNYaC1HMGwzalFwaHpCYzRUQ1VjUEZhdHNKUWtlemhoOHkzT242WmpBQ3NBcTRuNEFqUlNjeVEwYTl5RXFjakpyLTE1V19sT0VOTmk2TVFDTnc?oc=5",
+          "title": "US Economy in 2026: Energy Shock Lifted Inflation and the Fed Raised Rates Twice",
+          "source": "PrimeXBT",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQcUU2WEhDM0FTak9DcENXOHBtTGNTQktCTW14di04YXpRSEN4QllIOGsyMWFVV0FTZ0tIVEJrRFRxT2RqQ3F5U1RMMUZ4OWJaU1cyQUN1QkJTdXlWdFVkWW9ONS1wZEp6SlVfY3BIbTlfYmlFNmxPdGJFZTZnVXJDTVJSSDZMWmx5WjE1Rm5IME9GVFc1a05zV2s5REo1TWlSY3pZb0xPVkRkQQ?oc=5",
           "cat": "Macro"
         },
         {
-          "title": "President Donald Trump Just Labeled the Federal Reserve as the Country’s ‘Most Dangerous Enemy.’ But Fed Chair Kevin Warsh Has Bigger Problems to Deal With",
-          "source": "The Motley Fool",
-          "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxNRFpVSnB4bUFZaHlMNktVbFhWaHR6S3dCZHNuU0hiZ2s1QlpnZ05oYTFrRnlOOGpPVFFDMEs5RDF4RUFON3l4VlBleW5lTmJ1NHV6N0xyTW9HSldTbk5QX0RqTEwwMHJOaWRTQVNFX0VJTGUxUjBFTkVSbG5QRWlYajl0RzVNdUE3N0xtcE4tZVhhTVE0dlQ5SV9heXE1Mno0UnlHTEd2Ujc4aWR5Z3h6NW5SY1I1ME1WMlA5dENvM0pXcE1NcWFlVzQ5dEw2M29nRlVvcWZTZk5oN0Jabm1xZDkxQ1FrTWpLWjBoVG5vbG1yQXJvQ2h0S3VnOVZET1ZleEM2ZTVaTy1LVjNuWFRYWEJSR05RT3ZuYlpScWsxTE4?oc=5",
+          "title": "Odds of January Fed rate hike climb to 89% as inflation concerns persist",
+          "source": "Anadolu Ajansı",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQWmlhYmd2NzRnbklFRjdNOVhMZUVfUkpqaHRtelpPS0Fqc2ZYZ3FBTFRjYWNUMm9Dd0Fab0J4MGs2X0JTdlZncDhUT1VaMm9LZjRYWjBkTDk0WTN3U29GSWhyNnljbUR0NzFCdzhPUFZwT0VIVFhVampDd3VTMUZ1bjN2blFsS29CVFRWMTNNcjhyMWlodnZTbWczVmNTd2ZaMnhrVEpMVWRiWG05?oc=5",
           "cat": "Macro"
         }
       ]
     },
     {
-      "question": "Will the Fed increase interest rates by 25 bps after the March 2027 meeting?",
-      "topic": "Macro",
-      "url": "https://polymarket.com/event/will-the-fed-increase-interest-rates-by-25-bps-after-the-march-2027-meeting",
-      "yes": 63,
+      "question": "Will Jaxson Smith-Njigba win the 2026 NFL MVP?",
+      "topic": "NFL",
+      "url": "https://polymarket.com/event/will-jaxson-smith-njigba-win-the-2026-nfl-mvp",
+      "yes": 10,
       "change24h": 1,
-      "vol24h": 13526,
+      "vol24h": 22784,
       "headlines": [
         {
-          "title": "Trump calls the Fed America’s biggest enemy. Here’s why — and why he can’t stop rate hikes.",
-          "source": "MarketWatch",
-          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOek15Y281VUZsSTBqMGRkZUk2Z2RnT3BURGtHejEwMnk5MkNCNnp1RllXSU5JZ01kX241ejhIWkhwZDdUVXJ1NW45WGZkcTA2VlBRQnZmeVdKYTNSXy1hT2N6RVhlakVDcUh1ekVHb2JJQ2N6UXNYaC1HMGwzalFwaHpCYzRUQ1VjUEZhdHNKUWtlemhoOHkzT242WmpBQ3NBcTRuNEFqUlNjeVEwYTl5RXFjakpyLTE1V19sT0VOTmk2TVFDTnc?oc=5",
+          "title": "Jeremiah Smith answers Dave Portnoy’s ‘scared’ claim with a brutal reminder for Michigan fans",
+          "source": "Yahoo Sports",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxONjBZdmxKbHRDUy10cGNGSVI0bHM4ejJzQ1JWemhvYnZtM2tPYlM3Uk9PTk9fa2JlRUJndDhsTkdaVXVXMUh0dFItOVBEc05UUU9HUnA3SUJMOWNUTjFaUFd6UlVMdllFZ3RRaU03d19jOUZuWlIteEp2aVlFNjd3bms4eHRZTEJya0VxaXRuNWlIYjNPZkNUZjA4al9VdFhiSWVr?oc=5",
+          "cat": "NFL"
+        },
+        {
+          "title": "Dave Portnoy trolls Jeremiah Smith over NFL Draft, return to Ohio State decision",
+          "source": "Yahoo Sports",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNd1I3VXZtQ3djZ0RfaWpDZ3J6TF8zTGxHVXRha2NYVEwxeG1GWTFHVHlUc1NQbGZrdTNVVk1fcmJkUjNzNElPVllrRnQzUThhVVlSOUNhNVM3LTdpNkVBVDhrM2h6ek54aHdnb1BGeko3c3ZqLUI4d0lVX2FPeHhQc0NNWkd4WDViWDRJeWNPMDZFQVhtZFE0VUV2cEJlUzJkakE?oc=5",
+          "cat": "NFL"
+        }
+      ]
+    },
+    {
+      "question": "Will the Fed decrease interest rates by 50+ bps after the April 2027 meeting?",
+      "topic": "Macro",
+      "url": "https://polymarket.com/event/will-the-fed-decrease-interest-rates-by-50-bps-after-the-april-2027-meeting",
+      "yes": 2,
+      "change24h": 1,
+      "vol24h": 7222,
+      "headlines": [
+        {
+          "title": "US Economy in 2026: Energy Shock Lifted Inflation and the Fed Raised Rates Twice",
+          "source": "PrimeXBT",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQcUU2WEhDM0FTak9DcENXOHBtTGNTQktCTW14di04YXpRSEN4QllIOGsyMWFVV0FTZ0tIVEJrRFRxT2RqQ3F5U1RMMUZ4OWJaU1cyQUN1QkJTdXlWdFVkWW9ONS1wZEp6SlVfY3BIbTlfYmlFNmxPdGJFZTZnVXJDTVJSSDZMWmx5WjE1Rm5IME9GVFc1a05zV2s5REo1TWlSY3pZb0xPVkRkQQ?oc=5",
           "cat": "Macro"
         },
         {
-          "title": "President Donald Trump Just Labeled the Federal Reserve as the Country’s ‘Most Dangerous Enemy.’ But Fed Chair Kevin Warsh Has Bigger Problems to Deal With",
-          "source": "The Motley Fool",
-          "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxNRFpVSnB4bUFZaHlMNktVbFhWaHR6S3dCZHNuU0hiZ2s1QlpnZ05oYTFrRnlOOGpPVFFDMEs5RDF4RUFON3l4VlBleW5lTmJ1NHV6N0xyTW9HSldTbk5QX0RqTEwwMHJOaWRTQVNFX0VJTGUxUjBFTkVSbG5QRWlYajl0RzVNdUE3N0xtcE4tZVhhTVE0dlQ5SV9heXE1Mno0UnlHTEd2Ujc4aWR5Z3h6NW5SY1I1ME1WMlA5dENvM0pXcE1NcWFlVzQ5dEw2M29nRlVvcWZTZk5oN0Jabm1xZDkxQ1FrTWpLWjBoVG5vbG1yQXJvQ2h0S3VnOVZET1ZleEM2ZTVaTy1LVjNuWFRYWEJSR05RT3ZuYlpScWsxTE4?oc=5",
+          "title": "Odds of January Fed rate hike climb to 89% as inflation concerns persist",
+          "source": "Anadolu Ajansı",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQWmlhYmd2NzRnbklFRjdNOVhMZUVfUkpqaHRtelpPS0Fqc2ZYZ3FBTFRjYWNUMm9Dd0Fab0J4MGs2X0JTdlZncDhUT1VaMm9LZjRYWjBkTDk0WTN3U29GSWhyNnljbUR0NzFCdzhPUFZwT0VIVFhVampDd3VTMUZ1bjN2blFsS29CVFRWMTNNcjhyMWlodnZTbWczVmNTd2ZaMnhrVEpMVWRiWG05?oc=5",
           "cat": "Macro"
         }
       ]
     },
     {
-      "question": "Will Denver Nuggets win the 2027 NBA Finals?",
+      "question": "Will Golden State Warriors win the 2027 NBA Finals?",
       "topic": "NBA",
-      "url": "https://polymarket.com/event/will-denver-nuggets-win-the-2027-nba-finals",
-      "yes": 4,
+      "url": "https://polymarket.com/event/will-golden-state-warriors-win-the-2027-nba-finals",
+      "yes": 1,
       "change24h": 0,
-      "vol24h": 89250,
+      "vol24h": 35845,
       "headlines": [
         {
-          "title": "Nuggets play Timberwolves on back-to-back",
-          "source": "NBA.com",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBLNXNLV21SMkhMTGgwOHl6bHFTT3RCWVpVbDZxS1N4YkdsX2N2R0x3aUJmNXg3dlM5ZGpZcWxqbDhuZzV4T2d4OXU1NDcxUnNaQzhxTEpkQVZJMkpTNHJTUDlYZkRZMDZNOGhJN2VkU1FHOUIyQ3BycVl6WkhFNDg?oc=5",
+          "title": "Warriors’ Draymond Green opens up on putting more pressure on himself amid 15th season",
+          "source": "Yahoo Sports",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPRHNLYTBFUHNJa2d0d0FTSVVXNy1pOTFmck9RSGtGTWtEU2ZBQkdWY2VYVXZ2VDVsX0ZSY2NSdVYyRkZBUEpMekM5OTIxbWhKdEViVjJzNlI4Z1ZRN3FCcjBZMGVyYkJKZGlwOThDYWdjbC0xbTAwbkliNE1CM0JZOTh0UExDYkxiQmdXcFNiR1FsWFYt?oc=5",
           "cat": "NBA"
+        },
+        {
+          "title": "Dave Portnoy trolls Jeremiah Smith over NFL Draft, return to Ohio State decision",
+          "source": "Yahoo Sports",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNd1I3VXZtQ3djZ0RfaWpDZ3J6TF8zTGxHVXRha2NYVEwxeG1GWTFHVHlUc1NQbGZrdTNVVk1fcmJkUjNzNElPVllrRnQzUThhVVlSOUNhNVM3LTdpNkVBVDhrM2h6ek54aHdnb1BGeko3c3ZqLUI4d0lVX2FPeHhQc0NNWkd4WDViWDRJeWNPMDZFQVhtZFE0VUV2cEJlUzJkakE?oc=5",
+          "cat": "NFL"
         }
       ]
     },
@@ -137,50 +183,56 @@
       "url": "https://polymarket.com/event/will-the-detroit-lions-win-the-2027-nfl-league-championship",
       "yes": 5,
       "change24h": 0,
-      "vol24h": 27383,
+      "vol24h": 29039,
       "headlines": [
         {
-          "title": "Lions vs Giants live updates, score, highlights, TV channel, where to watch Monday Night Football",
-          "source": "USA Today",
-          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQSWN4VEFYOUdhbElIWnZLWHJPeFJYRjc5dk5xVUxvd3BRM0hEYjVZQ0tlT3M5bXZHSTBiNENtZXVRRmROM3pZRVJYOFdiMXNvRlRjQkdXVjE5cUViTDVwN1d1WXlNUlk2d3pHTDIyVm1pUTNqMUdDcFhDN21fY2ZuU1BGc0NzZVVXcTM4bnJnb3BrNXZnV2kzYUoxdmRLOTVGdzBhQXU5T1M2XzFjWFpmQW1iX2F6M1dwSkMtbFFFams0bEt6eHhHcA?oc=5",
+          "title": "Lions, Bears set for NFC North title clash; grading 24 college football coaching hires; NFL mock draft",
+          "source": "CBS Sports",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNTmk1ODRaX0E1cENQMHR6S3Zrc3VnYkVmaGlyTTYzamxVRHlDb2tuamVGX3JJeVlQVEJnSzBHdHdVSm5tc3hLLWFGbF94Vi1HQ2wwU2RqNzEzUnNTM1NBRkRhbXdoN1NyNzBNNTV4cmtvZ2QtRmxUR0xReUN5VGlNVGhuRDN6NVBiSFNKU3d1RmQ4WnhYR3RMbFMycjk3MnUzRXF3NFEzeWN3WTktNHIw?oc=5",
           "cat": "NFL"
         },
         {
-          "title": "Giants vs. Lions live updates, inactives, where to watch: Detroit, New York battle for NFC division leads with Amon-Ra St. Brown ruled active",
+          "title": "‘(Jim) Nantz & J.J. Watt Could Take Note,’ ‘Inexcusable Miss’ — NFL Fans React as Joe Buck, Troy Aikman Call Out Refs’ ‘No-Call’ in Giants-Lions",
           "source": "Yahoo Sports",
-          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPcTgwLU5oVHFzSU10dHdpallRa1pQcnJfM3p5NmhSOUtaTVNQR1hBYUl2bmNPOVJoSWx3RUw3Sm1QdXRlT1JLZkM3dGFSMHdVWWdWS0hpeUxsNnQwQWliLUNyb2Q4Y1UxX3c0OVhUclVCXzBSeTVLUE05OFJBcl9ubWxNUTZXdlpaTUNJZjlRU0tzeGNtV3NXQzMwUzZKaDR0dFhEQmtfd09HX2lyelBUZmxTcWEzbWJpUWJnTUw3cGRsaUl2NHc?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBQMGc4emdLbHRnS2wyMmx5NHNKTy1aRXNwRUQyQ1RtNGVhbmloMFI2MHpFdG5GSVVreGpUUS1ndzYxT0Nyd0dfRnJwWTYyQnJWcDVwTTZQaDYzRDIwTFVtZW5vTExhQWFhTFJSMmg0UWw2WWxkQkFZa1gwdw?oc=5",
           "cat": "NFL"
         }
       ]
     },
     {
-      "question": "Will Dallas Mavericks win the 2027 NBA Finals?",
+      "question": "Will San Antonio Spurs win the 2027 NBA Finals?",
       "topic": "NBA",
-      "url": "https://polymarket.com/event/will-dallas-mavericks-win-the-2027-nba-finals",
-      "yes": 1,
+      "url": "https://polymarket.com/event/will-san-antonio-spurs-win-the-2027-nba-finals",
+      "yes": 27,
       "change24h": 0,
-      "vol24h": 7968,
+      "vol24h": 12687,
       "headlines": [
         {
-          "title": "Mavericks-Heat preview: If only Cooper Flagg could bottle his December",
-          "source": "NBA.com",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNNms3Vl96S2pLdDMyV3VGUnctNmJqcVRzWG51WXRndEMtSFJwUUJJbU1reWNXRTZ4aTcyZUdPMEJpN1h3dnlhaHZfcmMtVVByejdfcHdUcEh0ZmVPS3IyM05BZ3lpZDJzX2E2T242SDZiY3RmOWI4NHllUXE3ekVmcjBmRXZ5ME43Uy1TS2VFb0k3b1NkUWhlTnptS093NmNU?oc=5",
+          "title": "Former NBA Player Raises Alarm on Spurs And Wembanyama",
+          "source": "Yahoo Sports",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQb3FjWkFaMzczMWJwU3NhQUdYSzAtVmFsaHBjR0JVQ3VCOUx0MW1zb1dNLTNJdFgyX1pRZmF1RVJDYjFLUDdURUtGUmR0cXhjQUI3ZjkyT0Q5czNlT3U1Q3pGMEY3R2pLOEJiM2JLSTN5MmR4dEhXejlCVlQ1SUphdHZZZ1U0QmE1cDE4?oc=5",
           "cat": "NBA"
+        },
+        {
+          "title": "Antonio Pierce on His NFL Journey & Life After Football",
+          "source": "Front Office Sports",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPZVJpMjhUVl96WHU5aHY2WHp1OGp5aU1wSGxQUFRWVWdoams0NE1Vc2hMeldDOTRMRFJyUjh0d25CYi1RZ21vSjJPc1JJY1RjSGJFb3Z2aG5nRnQtQzlOOV9ZdlBJN3dfUGdGb0lPWXJZQU5CXzMwQTdnSFpZU2NhQ3lNSnZPSkMxbnFSOVMzS1o5Yl9JdXc?oc=5",
+          "cat": "NFL"
         }
       ]
     },
     {
-      "question": "Will Detroit Pistons win the 2027 NBA Finals?",
-      "topic": "NBA",
-      "url": "https://polymarket.com/event/will-detroit-pistons-win-the-2027-nba-finals",
-      "yes": 4,
+      "question": "Will Washington Commanders win the 2027 NFL NFC Championship?",
+      "topic": "NFL",
+      "url": "https://polymarket.com/event/will-washington-commanders-win-the-2027-nfl-nfc-championship-484",
+      "yes": 0,
       "change24h": 0,
-      "vol24h": 7817,
+      "vol24h": 5691,
       "headlines": [
         {
-          "title": "Giants vs. Lions live updates, inactives, where to watch: Detroit, New York battle for NFC division leads with Amon-Ra St. Brown ruled active",
-          "source": "Yahoo Sports",
-          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPcTgwLU5oVHFzSU10dHdpallRa1pQcnJfM3p5NmhSOUtaTVNQR1hBYUl2bmNPOVJoSWx3RUw3Sm1QdXRlT1JLZkM3dGFSMHdVWWdWS0hpeUxsNnQwQWliLUNyb2Q4Y1UxX3c0OVhUclVCXzBSeTVLUE05OFJBcl9ubWxNUTZXdlpaTUNJZjlRU0tzeGNtV3NXQzMwUzZKaDR0dFhEQmtfd09HX2lyelBUZmxTcWEzbWJpUWJnTUw3cGRsaUl2NHc?oc=5",
+          "title": "Lions, Bears set for NFC North title clash; grading 24 college football coaching hires; NFL mock draft",
+          "source": "CBS Sports",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNTmk1ODRaX0E1cENQMHR6S3Zrc3VnYkVmaGlyTTYzamxVRHlDb2tuamVGX3JJeVlQVEJnSzBHdHdVSm5tc3hLLWFGbF94Vi1HQ2wwU2RqNzEzUnNTM1NBRkRhbXdoN1NyNzBNNTV4cmtvZ2QtRmxUR0xReUN5VGlNVGhuRDN6NVBiSFNKU3d1RmQ4WnhYR3RMbFMycjk3MnUzRXF3NFEzeWN3WTktNHIw?oc=5",
           "cat": "NFL"
         }
       ]
@@ -188,12 +240,48 @@
   ],
   "moversOnly": [
     {
-      "question": "Will Germany GDP growth in Q4 2026 be at least 1.9%?",
-      "topic": "Macro",
-      "url": "https://polymarket.com/event/will-germany-gdp-growth-in-q4-2026-be-at-least-1pt9",
-      "yes": 62,
-      "change24h": 13,
-      "vol24h": 7977,
+      "question": "Will Ethereum dip to $1,500 in December?",
+      "topic": "Markets",
+      "url": "https://polymarket.com/event/will-ethereum-dip-to-1500-in-december-2026-from-december-23",
+      "yes": 56,
+      "change24h": -11,
+      "vol24h": 16490,
+      "headlines": []
+    },
+    {
+      "question": "Will Tesla deliver between 500000 and 525000 vehicles in Q4 2026",
+      "topic": "Markets",
+      "url": "https://polymarket.com/event/how-many-tesla-deliveries-in-q4-2026-500k-to-525k",
+      "yes": 72,
+      "change24h": -9,
+      "vol24h": 10000,
+      "headlines": []
+    },
+    {
+      "question": "Will Bitcoin reach $52,500 in December?",
+      "topic": "Markets",
+      "url": "https://polymarket.com/event/will-bitcoin-reach-52pt5k-in-december-2026",
+      "yes": 9,
+      "change24h": -8,
+      "vol24h": 66550,
+      "headlines": []
+    },
+    {
+      "question": "Will Bitcoin dip to $45,000 in December?",
+      "topic": "Markets",
+      "url": "https://polymarket.com/event/will-bitcoin-dip-to-45k-in-december-2026-from-december-23",
+      "yes": 18,
+      "change24h": -8,
+      "vol24h": 52812,
+      "headlines": []
+    },
+    {
+      "question": "Will Ethereum dip to $1,400 in December?",
+      "topic": "Markets",
+      "url": "https://polymarket.com/event/will-ethereum-dip-to-1400-in-december-2026-from-december-17",
+      "yes": 12,
+      "change24h": -5,
+      "vol24h": 7198,
       "headlines": []
     }
   ]
