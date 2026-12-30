@@ -1,14 +1,42 @@
 {
-  "updated": "2026-12-30T13:17:36.994Z",
+  "updated": "2026-12-30T23:01:37.852Z",
   "withNews": [
+    {
+      "question": "Will Bitcoin reach $50,000 December 28-January 3?",
+      "topic": "Markets",
+      "url": "https://polymarket.com/event/will-bitcoin-reach-50k-december-28-january-3-2027",
+      "yes": 90,
+      "change24h": 35,
+      "vol24h": 28503,
+      "headlines": [
+        {
+          "title": "Fed December meeting minutes show strong lean to more rate hikes, heightened inflation concern",
+          "source": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNOEVIUWxKaG53UXROWGlEUllCOU5lZWZiX1JVbGFTZHVxN21rNGRUR0gxd0g3c3hHWEUtcmU3SWFEQi16VUNJNmJQSWFCSllxRFdrTmRRekhsd0xwRWM0THo2RUgwaTJzSVJwa2FyTWc0WC1kSTB5LTJpZEZQS19iR0I0TFE2Q1E1TTNUNTVCMlg0OE5VbV9iSkplY3dlczVqdVdOaGMwbUtYVjdhNHB4NHZGMlk?oc=5",
+          "cat": "Macro"
+        },
+        {
+          "title": "Biotech Stocks Facing FDA Decision In January 2027",
+          "source": "RTTNews",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQRmtZZXVhVzdCZzZSekZ3bEhRUmhSMXp3dFJBbHlxZjZ2SGltMU5GVWk4eFNTWVpJTThKSW5XbDRGdWtIOWVSSlhpTFV4R3ViZlZSM1F6UDhVNXo2VlMxQVRvRVpJeDI1M1NrR2JKMUNvNlQwbFUxX3ljR3hvN3lyeU5KZVBCTWt1RV8tUEVUUlc?oc=5",
+          "cat": "Biotech markets"
+        }
+      ]
+    },
     {
       "question": "Will Ethereum dip to $1,500 December 28-January 3?",
       "topic": "Markets",
       "url": "https://polymarket.com/event/will-ethereum-dip-to-1500-december-28-january-3-2027",
-      "yes": 41,
-      "change24h": -24,
-      "vol24h": 7800,
+      "yes": 37,
+      "change24h": -34,
+      "vol24h": 9779,
       "headlines": [
+        {
+          "title": "Fed December meeting minutes show strong lean to more rate hikes, heightened inflation concern",
+          "source": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNOEVIUWxKaG53UXROWGlEUllCOU5lZWZiX1JVbGFTZHVxN21rNGRUR0gxd0g3c3hHWEUtcmU3SWFEQi16VUNJNmJQSWFCSllxRFdrTmRRekhsd0xwRWM0THo2RUgwaTJzSVJwa2FyTWc0WC1kSTB5LTJpZEZQS19iR0I0TFE2Q1E1TTNUNTVCMlg0OE5VbV9iSkplY3dlczVqdVdOaGMwbUtYVjdhNHB4NHZGMlk?oc=5",
+          "cat": "Macro"
+        },
         {
           "title": "Biotech Stocks Facing FDA Decision In January 2027",
           "source": "RTTNews",
@@ -18,12 +46,12 @@
       ]
     },
     {
-      "question": "Will Bitcoin dip to $46,000 December 28-January 3?",
+      "question": "Will the price of Bitcoin be above $48,000 on January 1?",
       "topic": "Markets",
-      "url": "https://polymarket.com/event/will-bitcoin-dip-to-46k-december-28-january-3-2027",
-      "yes": 30,
-      "change24h": -18,
-      "vol24h": 13708,
+      "url": "https://polymarket.com/event/bitcoin-above-48k-on-january-1-2027",
+      "yes": 82,
+      "change24h": 28,
+      "vol24h": 7711,
       "headlines": [
         {
           "title": "Biotech Stocks Facing FDA Decision In January 2027",
@@ -34,239 +62,121 @@
       ]
     },
     {
-      "question": "Will Bitcoin dip to $44,000 December 28-January 3?",
-      "topic": "Markets",
-      "url": "https://polymarket.com/event/will-bitcoin-dip-to-44k-december-28-january-3-2027",
-      "yes": 11,
-      "change24h": -9,
-      "vol24h": 6996,
-      "headlines": [
-        {
-          "title": "Biotech Stocks Facing FDA Decision In January 2027",
-          "source": "RTTNews",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQRmtZZXVhVzdCZzZSekZ3bEhRUmhSMXp3dFJBbHlxZjZ2SGltMU5GVWk4eFNTWVpJTThKSW5XbDRGdWtIOWVSSlhpTFV4R3ViZlZSM1F6UDhVNXo2VlMxQVRvRVpJeDI1M1NrR2JKMUNvNlQwbFUxX3ljR3hvN3lyeU5KZVBCTWt1RV8tUEVUUlc?oc=5",
-          "cat": "Biotech markets"
-        }
-      ]
-    },
-    {
-      "question": "Will there be no change in Fed interest rates after the April 2027 meeting?",
+      "question": "Will the Fed hike-hike-hike in the next three decisions (Dec-Jan-Mar)?",
       "topic": "Macro",
-      "url": "https://polymarket.com/event/will-there-be-no-change-in-fed-interest-rates-after-the-april-2027-meeting",
-      "yes": 51,
-      "change24h": -8,
-      "vol24h": 10337,
+      "url": "https://polymarket.com/event/will-the-fed-hikehikehike-in-the-next-three-decisions-decjanmar-2027",
+      "yes": 56,
+      "change24h": 7,
+      "vol24h": 6323,
       "headlines": [
         {
-          "title": "The Fed Expects to Miss Its Target Until 2029. Why Wait to Raise Rates?",
-          "source": "The Daily Economy",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPMFUtYmdkWVNzaGwwQlI2akw0b0VmanB0QWx4UDluVVJfTzkyam02c0RqcWxGOEJYajVlcHE3V0VSRmhjX1JvVzJoeFhLcVhkZ201SS05a0pQVGIzbDJYZ3EzcGtxbm9UYmc4ZnpZTGJSeVhhZ0tabjY0WFBxam42cUJIM1h6Nm5SQVBxbDd0TkVScngzOW9kUm5nbkhyZkc3QXNhNllpNkFsdw?oc=5",
+          "title": "The Fed Hiked Rates Again, and History Says Stocks Often Wobble. Here's What the Smartest Investors Are Doing Right Now.",
+          "source": "The Motley Fool",
+          "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNbVdXcXpLWFpqSU5WMmZRc1FkNmJaUWg0MEk2N3c1eWhBRUQ3NFJRaFZjbWx3SUR6elh6ZnlFZVowM1FwSnZqdkV2cVpsNklVOVhlTEVmaDJKdFhqTi1uMkN2TkdYblh5Uy0xYnJjeHhsTDdiRWFmRm5melFXM28xM0ozaGlUSk9GbDYzTHE5YnNvbTBqTUJ2Z0M4Y2kzZldTRGhLMWZuSGozTGlBVmgzSzdQWC1RS0Jqd3huNFlEdXVEYmFfbkZkTGdFV3Q5RlhFX0FVb3VRUlcyaTlnT1RXMFFmemd3U3FFa1Jxek5mejc?oc=5",
           "cat": "Macro"
         },
         {
-          "title": "Fed Minutes to Detail Inflation Debate and Economic Outlook for 2027",
-          "source": "KuCoin",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPYnVNcGx4d294bG9DTGVtWl9OLUhhZUtVcUxQWVd5S3dOMXdvWi1BNEJCeC1UczgxQnk1WWUxRGZCcDV1bWtralIzdU5raGx0OTlYbXhGMVRidXM2dWN3NS1TaWVWVWUzN29ZdUQ5Z2IwbHVGUFRvNzdLSmxOZHNWbkdtV3FsaXg3UXNSZXdMMWlhamZuMDZXdGE3VGdnTnFVNWsyVg?oc=5",
+          "title": "Fed officials float larger rate hikes as inflation progress stalls",
+          "source": "TradingView",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQNUdDd3pnNU5wUGVfbUFGaGd4WmZnZzk2cE9RM09WOFk1Z1liVVBfcmxJa3QzMmVMbmQzRHRENkVBbkkwbXVFb2Q5dVpmckN2aHk5S3F4ZWJBZlVQOFNtMmNLaGtvTi1fQU53Y2Vhc1E2bk9Hdkl4M1lBYW1nMFFSUzNGTE4zQTA2NDdWOHlnVmQ1RVNpOFVXMjJ2Rld5ZHFVZ3RJZVpYanlDc2pIYUZvc0NKY1RSMm9wTDBVUXRHWUJneG9uYUlkdjF3?oc=5",
           "cat": "Macro"
         }
       ]
     },
     {
-      "question": "Will the Fed increase interest rates by 50+ bps after the June 2027 meeting?",
+      "question": "Will the Fed increase interest rates by 25 bps after the January 2027 meeting?",
       "topic": "Macro",
-      "url": "https://polymarket.com/event/will-the-fed-increase-interest-rates-by-50-bps-after-the-june-2027-meeting",
-      "yes": 3,
-      "change24h": 2,
-      "vol24h": 18169,
+      "url": "https://polymarket.com/event/will-the-fed-increase-interest-rates-by-25-bps-after-the-january-2027-meeting-20260729233815506",
+      "yes": 89,
+      "change24h": 1,
+      "vol24h": 364126,
       "headlines": [
         {
-          "title": "The Fed Expects to Miss Its Target Until 2029. Why Wait to Raise Rates?",
-          "source": "The Daily Economy",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPMFUtYmdkWVNzaGwwQlI2akw0b0VmanB0QWx4UDluVVJfTzkyam02c0RqcWxGOEJYajVlcHE3V0VSRmhjX1JvVzJoeFhLcVhkZ201SS05a0pQVGIzbDJYZ3EzcGtxbm9UYmc4ZnpZTGJSeVhhZ0tabjY0WFBxam42cUJIM1h6Nm5SQVBxbDd0TkVScngzOW9kUm5nbkhyZkc3QXNhNllpNkFsdw?oc=5",
+          "title": "The Fed Hiked Rates Again, and History Says Stocks Often Wobble. Here's What the Smartest Investors Are Doing Right Now.",
+          "source": "The Motley Fool",
+          "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNbVdXcXpLWFpqSU5WMmZRc1FkNmJaUWg0MEk2N3c1eWhBRUQ3NFJRaFZjbWx3SUR6elh6ZnlFZVowM1FwSnZqdkV2cVpsNklVOVhlTEVmaDJKdFhqTi1uMkN2TkdYblh5Uy0xYnJjeHhsTDdiRWFmRm5melFXM28xM0ozaGlUSk9GbDYzTHE5YnNvbTBqTUJ2Z0M4Y2kzZldTRGhLMWZuSGozTGlBVmgzSzdQWC1RS0Jqd3huNFlEdXVEYmFfbkZkTGdFV3Q5RlhFX0FVb3VRUlcyaTlnT1RXMFFmemd3U3FFa1Jxek5mejc?oc=5",
           "cat": "Macro"
         },
         {
-          "title": "Fed Minutes to Detail Inflation Debate and Economic Outlook for 2027",
-          "source": "KuCoin",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPYnVNcGx4d294bG9DTGVtWl9OLUhhZUtVcUxQWVd5S3dOMXdvWi1BNEJCeC1UczgxQnk1WWUxRGZCcDV1bWtralIzdU5raGx0OTlYbXhGMVRidXM2dWN3NS1TaWVWVWUzN29ZdUQ5Z2IwbHVGUFRvNzdLSmxOZHNWbkdtV3FsaXg3UXNSZXdMMWlhamZuMDZXdGE3VGdnTnFVNWsyVg?oc=5",
+          "title": "Fed officials float larger rate hikes as inflation progress stalls",
+          "source": "TradingView",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQNUdDd3pnNU5wUGVfbUFGaGd4WmZnZzk2cE9RM09WOFk1Z1liVVBfcmxJa3QzMmVMbmQzRHRENkVBbkkwbXVFb2Q5dVpmckN2aHk5S3F4ZWJBZlVQOFNtMmNLaGtvTi1fQU53Y2Vhc1E2bk9Hdkl4M1lBYW1nMFFSUzNGTE4zQTA2NDdWOHlnVmQ1RVNpOFVXMjJ2Rld5ZHFVZ3RJZVpYanlDc2pIYUZvc0NKY1RSMm9wTDBVUXRHWUJneG9uYUlkdjF3?oc=5",
           "cat": "Macro"
         }
       ]
     },
     {
-      "question": "Will 1 Fed rate hike happen in 2027?",
-      "topic": "Macro",
-      "url": "https://polymarket.com/event/will-1-fed-rate-hike-happen-in-2027",
-      "yes": 24,
-      "change24h": 2,
-      "vol24h": 10087,
-      "headlines": [
-        {
-          "title": "The Fed Expects to Miss Its Target Until 2029. Why Wait to Raise Rates?",
-          "source": "The Daily Economy",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPMFUtYmdkWVNzaGwwQlI2akw0b0VmanB0QWx4UDluVVJfTzkyam02c0RqcWxGOEJYajVlcHE3V0VSRmhjX1JvVzJoeFhLcVhkZ201SS05a0pQVGIzbDJYZ3EzcGtxbm9UYmc4ZnpZTGJSeVhhZ0tabjY0WFBxam42cUJIM1h6Nm5SQVBxbDd0TkVScngzOW9kUm5nbkhyZkc3QXNhNllpNkFsdw?oc=5",
-          "cat": "Macro"
-        },
-        {
-          "title": "Fed Minutes to Detail Inflation Debate and Economic Outlook for 2027",
-          "source": "KuCoin",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPYnVNcGx4d294bG9DTGVtWl9OLUhhZUtVcUxQWVd5S3dOMXdvWi1BNEJCeC1UczgxQnk1WWUxRGZCcDV1bWtralIzdU5raGx0OTlYbXhGMVRidXM2dWN3NS1TaWVWVWUzN29ZdUQ5Z2IwbHVGUFRvNzdLSmxOZHNWbkdtV3FsaXg3UXNSZXdMMWlhamZuMDZXdGE3VGdnTnFVNWsyVg?oc=5",
-          "cat": "Macro"
-        }
-      ]
-    },
-    {
-      "question": "Will Washington Wizards win the 2027 NBA Finals?",
+      "question": "Will Los Angeles Lakers win the 2027 NBA Finals?",
       "topic": "NBA",
-      "url": "https://polymarket.com/event/will-washington-wizards-win-the-2027-nba-finals",
-      "yes": 0,
-      "change24h": 0,
-      "vol24h": 40000,
+      "url": "https://polymarket.com/event/will-los-angeles-lakers-win-the-2027-nba-finals",
+      "yes": 5,
+      "change24h": 1,
+      "vol24h": 109821,
       "headlines": [
         {
-          "title": "Every player from Washington, DC to play for the Boston Celtics - Sherman Douglas",
+          "title": "Could the Lakers Steal From Mavericks Playbook To Move Vanderbilt",
           "source": "Yahoo Sports",
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNT25FOWdDVTV2aHZDVUhOS2JsRTA3eENTdnA5MmNHTGg5VFZvckZJY0hZZ2pHYkxXS1BrQWdZcXY0cDFKSlNTeklfV0JWMGlRekxlNWVCZDFJM3kwT1d0c09MNmdtcXIzVlhrT3pibFFIblZJeGpsSHFDLVl0Y2FXVmtOQVotUjJYdXpJMA?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNVFRlRXNKTjRyVE9xWXA4R0dIRURsbnZ1T2RRU05lR0FpZlRkQzBMLWltTmxrMThXNWpSaDRUX1dZOHVpRnkwTWRoS2NoWkUtLUdTZkZtYjctd21iX0d3ZFlTV1lWMXBBc3I2N2NkWlBjNV9CQUtPVktWT1JCV2pxUlZWY0RNSUVOOHRDRWxmeUZBbDJ5?oc=5",
           "cat": "NBA"
         }
       ]
     },
     {
-      "question": "Will Washington Wizards win the 2027 NBA Finals?",
-      "topic": "NBA",
-      "url": "https://polymarket.com/event/will-washington-wizards-win-the-2027-nba-finals",
-      "yes": 0,
-      "change24h": 0,
-      "vol24h": 40000,
+      "question": "Fed rate cut by January 2027 meeting?",
+      "topic": "Macro",
+      "url": "https://polymarket.com/event/fed-rate-cut-by-january-2027-meeting",
+      "yes": 2,
+      "change24h": 1,
+      "vol24h": 25836,
       "headlines": [
         {
-          "title": "Every player from Washington, DC to play for the Boston Celtics - Sherman Douglas",
+          "title": "The Fed Hiked Rates Again, and History Says Stocks Often Wobble. Here's What the Smartest Investors Are Doing Right Now.",
+          "source": "The Motley Fool",
+          "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNbVdXcXpLWFpqSU5WMmZRc1FkNmJaUWg0MEk2N3c1eWhBRUQ3NFJRaFZjbWx3SUR6elh6ZnlFZVowM1FwSnZqdkV2cVpsNklVOVhlTEVmaDJKdFhqTi1uMkN2TkdYblh5Uy0xYnJjeHhsTDdiRWFmRm5melFXM28xM0ozaGlUSk9GbDYzTHE5YnNvbTBqTUJ2Z0M4Y2kzZldTRGhLMWZuSGozTGlBVmgzSzdQWC1RS0Jqd3huNFlEdXVEYmFfbkZkTGdFV3Q5RlhFX0FVb3VRUlcyaTlnT1RXMFFmemd3U3FFa1Jxek5mejc?oc=5",
+          "cat": "Macro"
+        },
+        {
+          "title": "Fed officials float larger rate hikes as inflation progress stalls",
+          "source": "TradingView",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQNUdDd3pnNU5wUGVfbUFGaGd4WmZnZzk2cE9RM09WOFk1Z1liVVBfcmxJa3QzMmVMbmQzRHRENkVBbkkwbXVFb2Q5dVpmckN2aHk5S3F4ZWJBZlVQOFNtMmNLaGtvTi1fQU53Y2Vhc1E2bk9Hdkl4M1lBYW1nMFFSUzNGTE4zQTA2NDdWOHlnVmQ1RVNpOFVXMjJ2Rld5ZHFVZ3RJZVpYanlDc2pIYUZvc0NKY1RSMm9wTDBVUXRHWUJneG9uYUlkdjF3?oc=5",
+          "cat": "Macro"
+        }
+      ]
+    },
+    {
+      "question": "Will Dallas Mavericks win the 2027 NBA Finals?",
+      "topic": "NBA",
+      "url": "https://polymarket.com/event/will-dallas-mavericks-win-the-2027-nba-finals",
+      "yes": 1,
+      "change24h": 0,
+      "vol24h": 45762,
+      "headlines": [
+        {
+          "title": "Could the Lakers Steal From Mavericks Playbook To Move Vanderbilt",
           "source": "Yahoo Sports",
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNT25FOWdDVTV2aHZDVUhOS2JsRTA3eENTdnA5MmNHTGg5VFZvckZJY0hZZ2pHYkxXS1BrQWdZcXY0cDFKSlNTeklfV0JWMGlRekxlNWVCZDFJM3kwT1d0c09MNmdtcXIzVlhrT3pibFFIblZJeGpsSHFDLVl0Y2FXVmtOQVotUjJYdXpJMA?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNVFRlRXNKTjRyVE9xWXA4R0dIRURsbnZ1T2RRU05lR0FpZlRkQzBMLWltTmxrMThXNWpSaDRUX1dZOHVpRnkwTWRoS2NoWkUtLUdTZkZtYjctd21iX0d3ZFlTV1lWMXBBc3I2N2NkWlBjNV9CQUtPVktWT1JCV2pxUlZWY0RNSUVOOHRDRWxmeUZBbDJ5?oc=5",
           "cat": "NBA"
-        }
-      ]
-    },
-    {
-      "question": "Will Chicago Bulls win the 2027 NBA Finals?",
-      "topic": "NBA",
-      "url": "https://polymarket.com/event/will-chicago-bulls-win-the-2027-nba-finals",
-      "yes": 0,
-      "change24h": 0,
-      "vol24h": 11959,
-      "headlines": [
-        {
-          "title": "FOMC Minutes Lead Wednesday’s U.S. Data Calendar as Traders Weigh 2027 Rate Hikes, Chicago PMI, and Oil Stocks",
-          "source": "TipRanks",
-          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPdTRnTExYZHROSVk1VXNtRjlncUJObklXMS1Id2NpZ0NVQ25wb3A4U29MOFpNX0NCcmhKRVdXNmRTRk9OaWdldVBuUWpmTHdfZVJMdUVmU0NjYzFZdVNpVlI1MUxRREVXMDR0ZDQzeUxOcmEzWDZ2RXZmWlczdE9CSGx3OWNubE5mSlpaSUNnR2I1YUR5QzVwbU9qaGF5bl9fVEF3SFNBc0JuQVBYelh4eXo1Um15TU5Eckh1Ylc0ZlVSVy1PSjFPaHJkOWpOdVdqQnc?oc=5",
-          "cat": "Macro"
-        }
-      ]
-    },
-    {
-      "question": "Will the Denver Broncos win the 2027 NFL league championship?",
-      "topic": "NFL",
-      "url": "https://polymarket.com/event/will-the-denver-broncos-win-the-2027-nfl-league-championship",
-      "yes": 4,
-      "change24h": 0,
-      "vol24h": 11303,
-      "headlines": [
-        {
-          "title": "Broncos vs. Patriots Prediction, Odds, Spread, Injuries, Trends for Sunday Night Football in NFL Week 17",
-          "source": "Sports Illustrated",
-          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPSkVMQnVncDcxYkgtcjE4MWVqVnNuYVhDZFRwR0pZaXRoR3NZcGhxZDhGdE1HWnJVU3lxd1VRTEtZbXFjeHVmUUtsZVliWFJrUjJNejEwckUwUXFDenVLN0FTS3dtQmJrbXVwaFNvRDBTRXExUHg0bzFSZkRXbnl5ODlVOFNxMlFBNzZzYktmYzc4bmdhWmpBZE9IQkZlRXdqMmgzWTc1RldDWHpsc25jR2c5ZVBXVlVsT0Mwd2dtMGp2Y2tLbWhrTnpqcw?oc=5",
-          "cat": "NFL"
-        }
-      ]
-    },
-    {
-      "question": "Will the Chicago Bears win the 2027 NFL league championship?",
-      "topic": "NFL",
-      "url": "https://polymarket.com/event/will-the-chicago-bears-win-the-2027-nfl-league-championship",
-      "yes": 9,
-      "change24h": 0,
-      "vol24h": 10559,
-      "headlines": [
-        {
-          "title": "FOMC Minutes Lead Wednesday’s U.S. Data Calendar as Traders Weigh 2027 Rate Hikes, Chicago PMI, and Oil Stocks",
-          "source": "TipRanks",
-          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPdTRnTExYZHROSVk1VXNtRjlncUJObklXMS1Id2NpZ0NVQ25wb3A4U29MOFpNX0NCcmhKRVdXNmRTRk9OaWdldVBuUWpmTHdfZVJMdUVmU0NjYzFZdVNpVlI1MUxRREVXMDR0ZDQzeUxOcmEzWDZ2RXZmWlczdE9CSGx3OWNubE5mSlpaSUNnR2I1YUR5QzVwbU9qaGF5bl9fVEF3SFNBc0JuQVBYelh4eXo1Um15TU5Eckh1Ylc0ZlVSVy1PSjFPaHJkOWpOdVdqQnc?oc=5",
-          "cat": "Macro"
         }
       ]
     }
   ],
   "moversOnly": [
     {
-      "question": "Will Ethereum dip to $1,500 in December?",
-      "topic": "Markets",
-      "url": "https://polymarket.com/event/will-ethereum-dip-to-1500-in-december-2026-from-december-23",
-      "yes": 18,
-      "change24h": -37,
-      "vol24h": 30312,
+      "question": "Will Eurozone annual GDP growth in 2026 be between 1.0% and 2.0%?",
+      "topic": "Macro",
+      "url": "https://polymarket.com/event/will-eurozone-annual-gdp-growth-in-2026-be-between-1pt0-and-2pt0",
+      "yes": 96,
+      "change24h": 5,
+      "vol24h": 11188,
       "headlines": []
     },
     {
-      "question": "Will Bitcoin dip to $47,500 in December?",
-      "topic": "Markets",
-      "url": "https://polymarket.com/event/will-bitcoin-dip-to-47pt5k-in-december-2026-from-december-24",
-      "yes": 47,
-      "change24h": -25,
-      "vol24h": 109122,
-      "headlines": []
-    },
-    {
-      "question": "Will Ethereum reach $1,600 in December?",
-      "topic": "Markets",
-      "url": "https://polymarket.com/event/will-ethereum-reach-1600-in-december-2026-from-december-28",
-      "yes": 68,
-      "change24h": 17,
-      "vol24h": 18275,
-      "headlines": []
-    },
-    {
-      "question": "Will Bitcoin dip to $45,000 in December?",
-      "topic": "Markets",
-      "url": "https://polymarket.com/event/will-bitcoin-dip-to-45k-in-december-2026-from-december-23",
-      "yes": 6,
-      "change24h": -13,
-      "vol24h": 63583,
-      "headlines": []
-    },
-    {
-      "question": "Will Tesla deliver between 500000 and 525000 vehicles in Q4 2026",
-      "topic": "Markets",
-      "url": "https://polymarket.com/event/how-many-tesla-deliveries-in-q4-2026-500k-to-525k",
-      "yes": 84,
-      "change24h": 13,
-      "vol24h": 24090,
-      "headlines": []
-    },
-    {
-      "question": "Will Ethereum dip to $1,400 in December?",
-      "topic": "Markets",
-      "url": "https://polymarket.com/event/will-ethereum-dip-to-1400-in-december-2026-from-december-17",
-      "yes": 3,
-      "change24h": -8,
-      "vol24h": 12673,
-      "headlines": []
-    },
-    {
-      "question": "Will Tesla deliver between 425000 and 450000 vehicles in Q4 2026",
-      "topic": "Markets",
-      "url": "https://polymarket.com/event/how-many-tesla-deliveries-in-q4-2026-425k-to-450k",
-      "yes": 2,
-      "change24h": -5,
-      "vol24h": 6120,
-      "headlines": []
-    },
-    {
-      "question": "Will Bitcoin reach $52,500 in December?",
-      "topic": "Markets",
-      "url": "https://polymarket.com/event/will-bitcoin-reach-52pt5k-in-december-2026",
-      "yes": 5,
-      "change24h": -4,
-      "vol24h": 98762,
+      "question": "Will Jaxon Smith-Njigba finish the 2026-27 NFL regular season with the most receiving yards?",
+      "topic": "NFL",
+      "url": "https://polymarket.com/event/will-jaxon-smith-njigba-finish-the-2026-27-nfl-regular-season-with-the-most-receiving-yards-20260715211950726",
+      "yes": 99,
+      "change24h": 4,
+      "vol24h": 11370,
       "headlines": []
     }
   ]
