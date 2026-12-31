@@ -1,46 +1,24 @@
 {
-  "updated": "2026-12-31T13:35:37.493Z",
+  "updated": "2026-12-31T22:54:35.728Z",
   "withNews": [
     {
-      "question": "Will Bitcoin reach $52,000 December 28-January 3?",
-      "topic": "Markets",
-      "url": "https://polymarket.com/event/will-bitcoin-reach-52k-december-28-january-3-2027",
-      "yes": 66,
-      "change24h": 45,
-      "vol24h": 53657,
+      "question": "Will Donald Trump publicly insult Jerome Powell by January 31, 2027?",
+      "topic": "Macro",
+      "url": "https://polymarket.com/event/will-donald-trump-publicly-insult-jerome-powell-by-january-31-2027",
+      "yes": 25,
+      "change24h": -25,
+      "vol24h": 9148,
       "headlines": [
+        {
+          "title": "ATP and WTA 2027 Daily Schedule: Friday January 1 for the United Cup",
+          "source": "Tennis Connected",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOemV2Mk8yVTlnT21GYl9PV1hWdW9QTGpIWWpMdEduUTB0Z0stMzVIX21ZTVRfck5nRHVnYVVISVFWYzBqbE1LdUVCU29SYWVHRDdLcDJrV2tWdkd0SWVOd0ZJLTJQbHU5c2x5WnctRlY5bnQ3TUgtLXAzcXV5ak54T0JKMzhUOWVueVJMN01oTUZhaTVlWjZJTEF3cks?oc=5",
+          "cat": "Tennis"
+        },
         {
           "title": "Biotech Stocks Facing FDA Decision In January 2027",
           "source": "RTTNews",
           "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQRmtZZXVhVzdCZzZSekZ3bEhRUmhSMXp3dFJBbHlxZjZ2SGltMU5GVWk4eFNTWVpJTThKSW5XbDRGdWtIOWVSSlhpTFV4R3ViZlZSM1F6UDhVNXo2VlMxQVRvRVpJeDI1M1NrR2JKMUNvNlQwbFUxX3ljR3hvN3lyeU5KZVBCTWt1RV8tUEVUUlc?oc=5",
-          "cat": "Biotech markets"
-        },
-        {
-          "title": "Biotech Stocks Open December Strong — Arrowhead’s Obesity Bet, Lilly’s Cancer Test And Vanda’s FDA Deadline Are Up Next",
-          "source": "TradingView",
-          "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOQTRBZVhqS2JmUTQwcmktOUgxQXNLeGh5Mk5QYldDVUpfUUYzSkd6YmFtRGYweUNiX0RsYUxQSlJsQnlvWG5rM3gtSnF4bVNXWXFjbVdDaVA2dG43ZXpBUHJsQW1ERDRsUFktTHJNVTJlMzJyMDF3dEs4V3dTUmN3OUprN3ItdWtYWkZkTmc0ZWNtVVdtd2pYdXlXMHNsVGhFaDJ0b3BfRkZQQ0t4Zm9VaWl1N2twMUJ2VEdKb2ZwMlpNWGlTYnJHVjdtT01FZVNaWFVHRE4tM05BSi1VM1d4dXI2REJLMG13OW14SHNnQXotQjRBNDRNNzd6bWo5eC1KRGtmTnRVb3o?oc=5",
-          "cat": "Biotech markets"
-        }
-      ]
-    },
-    {
-      "question": "Will Ethereum reach $1,700 December 28-January 3?",
-      "topic": "Markets",
-      "url": "https://polymarket.com/event/will-ethereum-reach-1700-december-28-january-3-2027",
-      "yes": 47,
-      "change24h": 26,
-      "vol24h": 19446,
-      "headlines": [
-        {
-          "title": "Biotech Stocks Facing FDA Decision In January 2027",
-          "source": "RTTNews",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQRmtZZXVhVzdCZzZSekZ3bEhRUmhSMXp3dFJBbHlxZjZ2SGltMU5GVWk4eFNTWVpJTThKSW5XbDRGdWtIOWVSSlhpTFV4R3ViZlZSM1F6UDhVNXo2VlMxQVRvRVpJeDI1M1NrR2JKMUNvNlQwbFUxX3ljR3hvN3lyeU5KZVBCTWt1RV8tUEVUUlc?oc=5",
-          "cat": "Biotech markets"
-        },
-        {
-          "title": "Biotech Stocks Open December Strong — Arrowhead’s Obesity Bet, Lilly’s Cancer Test And Vanda’s FDA Deadline Are Up Next",
-          "source": "TradingView",
-          "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOQTRBZVhqS2JmUTQwcmktOUgxQXNLeGh5Mk5QYldDVUpfUUYzSkd6YmFtRGYweUNiX0RsYUxQSlJsQnlvWG5rM3gtSnF4bVNXWXFjbVdDaVA2dG43ZXpBUHJsQW1ERDRsUFktTHJNVTJlMzJyMDF3dEs4V3dTUmN3OUprN3ItdWtYWkZkTmc0ZWNtVVdtd2pYdXlXMHNsVGhFaDJ0b3BfRkZQQ0t4Zm9VaWl1N2twMUJ2VEdKb2ZwMlpNWGlTYnJHVjdtT01FZVNaWFVHRE4tM05BSi1VM1d4dXI2REJLMG13OW14SHNnQXotQjRBNDRNNzd6bWo5eC1KRGtmTnRVb3o?oc=5",
           "cat": "Biotech markets"
         }
       ]
@@ -49,58 +27,42 @@
       "question": "Will Ethereum dip to $1,500 December 28-January 3?",
       "topic": "Markets",
       "url": "https://polymarket.com/event/will-ethereum-dip-to-1500-december-28-january-3-2027",
-      "yes": 14,
-      "change24h": -23,
-      "vol24h": 15333,
+      "yes": 18,
+      "change24h": -19,
+      "vol24h": 14311,
       "headlines": [
+        {
+          "title": "ATP and WTA 2027 Daily Schedule: Friday January 1 for the United Cup",
+          "source": "Tennis Connected",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOemV2Mk8yVTlnT21GYl9PV1hWdW9QTGpIWWpMdEduUTB0Z0stMzVIX21ZTVRfck5nRHVnYVVISVFWYzBqbE1LdUVCU29SYWVHRDdLcDJrV2tWdkd0SWVOd0ZJLTJQbHU5c2x5WnctRlY5bnQ3TUgtLXAzcXV5ak54T0JKMzhUOWVueVJMN01oTUZhaTVlWjZJTEF3cks?oc=5",
+          "cat": "Tennis"
+        },
         {
           "title": "Biotech Stocks Facing FDA Decision In January 2027",
           "source": "RTTNews",
           "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQRmtZZXVhVzdCZzZSekZ3bEhRUmhSMXp3dFJBbHlxZjZ2SGltMU5GVWk4eFNTWVpJTThKSW5XbDRGdWtIOWVSSlhpTFV4R3ViZlZSM1F6UDhVNXo2VlMxQVRvRVpJeDI1M1NrR2JKMUNvNlQwbFUxX3ljR3hvN3lyeU5KZVBCTWt1RV8tUEVUUlc?oc=5",
           "cat": "Biotech markets"
-        },
-        {
-          "title": "Biotech Stocks Open December Strong — Arrowhead’s Obesity Bet, Lilly’s Cancer Test And Vanda’s FDA Deadline Are Up Next",
-          "source": "TradingView",
-          "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOQTRBZVhqS2JmUTQwcmktOUgxQXNLeGh5Mk5QYldDVUpfUUYzSkd6YmFtRGYweUNiX0RsYUxQSlJsQnlvWG5rM3gtSnF4bVNXWXFjbVdDaVA2dG43ZXpBUHJsQW1ERDRsUFktTHJNVTJlMzJyMDF3dEs4V3dTUmN3OUprN3ItdWtYWkZkTmc0ZWNtVVdtd2pYdXlXMHNsVGhFaDJ0b3BfRkZQQ0t4Zm9VaWl1N2twMUJ2VEdKb2ZwMlpNWGlTYnJHVjdtT01FZVNaWFVHRE4tM05BSi1VM1d4dXI2REJLMG13OW14SHNnQXotQjRBNDRNNzd6bWo5eC1KRGtmTnRVb3o?oc=5",
-          "cat": "Biotech markets"
         }
       ]
     },
     {
-      "question": "Will the US federal government take a stake in NVIDIA Corporation by December 31, 2027?",
+      "question": "Will the Fed increase interest rates by 25 bps after the June 2027 meeting?",
       "topic": "Macro",
-      "url": "https://polymarket.com/event/will-the-us-federal-government-take-a-stake-in-nvidia-corporation-by-december-31-2027",
-      "yes": 28,
-      "change24h": 10,
-      "vol24h": 11582,
+      "url": "https://polymarket.com/event/will-the-fed-increase-interest-rates-by-25-bps-after-the-june-2027-meeting",
+      "yes": 46,
+      "change24h": 16,
+      "vol24h": 57271,
       "headlines": [
         {
-          "title": "Biotech Stocks Open December Strong — Arrowhead’s Obesity Bet, Lilly’s Cancer Test And Vanda’s FDA Deadline Are Up Next",
-          "source": "TradingView",
-          "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOQTRBZVhqS2JmUTQwcmktOUgxQXNLeGh5Mk5QYldDVUpfUUYzSkd6YmFtRGYweUNiX0RsYUxQSlJsQnlvWG5rM3gtSnF4bVNXWXFjbVdDaVA2dG43ZXpBUHJsQW1ERDRsUFktTHJNVTJlMzJyMDF3dEs4V3dTUmN3OUprN3ItdWtYWkZkTmc0ZWNtVVdtd2pYdXlXMHNsVGhFaDJ0b3BfRkZQQ0t4Zm9VaWl1N2twMUJ2VEdKb2ZwMlpNWGlTYnJHVjdtT01FZVNaWFVHRE4tM05BSi1VM1d4dXI2REJLMG13OW14SHNnQXotQjRBNDRNNzd6bWo5eC1KRGtmTnRVb3o?oc=5",
-          "cat": "Biotech markets"
-        }
-      ]
-    },
-    {
-      "question": "Will no Fed rate cuts happen in 2027?",
-      "topic": "Macro",
-      "url": "https://polymarket.com/event/will-no-fed-rate-cuts-happen-in-2027",
-      "yes": 39,
-      "change24h": -5,
-      "vol24h": 16153,
-      "headlines": [
-        {
-          "title": "The Fed Expects To Miss Its Target Until 2029 - Why Wait To Raise Rates?",
-          "source": "Seeking Alpha",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQMmxuTDZ3WGNGaW50NExoN2YzV1B5UGd6Y1ZQZk10M0lYS0h6b2dlM241NkJOQUVRdlBRa0tJTU1ZN01UOEREdk9iNE5ZZ2ZXTUZORFRfUmU3aEVaY005aGFleVhjZlB2QXRSY2sxQ2g1aS1oRE52M0taTVgzRGl6Y2hXeGpMc3UxN1dJNlkwb21veDhyM0hSeGd2dFZtcHVFandHV2ZQUEM3dw?oc=5",
+          "title": "Traders expect three Fed rate hikes by June as inflation risks rise",
+          "source": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPTFRvOTJDZmJIemJfN0M3OHNkaWNsZmExUklvWUxuRGN2RmNnNmpTVzVjQUVORE54UnNkN0tsZHRoejhkYjdGWnJjT2ZvRFlJZDJ3Z1Y1S1lNS3F1OElTX3Qzc0pmcmttMmF5NHhkand4MHFlR1UxOWwwcXdtbzRqV0ljMVctYlRES2Q2ZEttMnVpdmVWTXBqd2JwalFtN2RuY1JnbXd4cUhZWGpYVFE?oc=5",
           "cat": "Macro"
         },
         {
-          "title": "Here's what could steer the Fed away from more rate hikes in 2027",
-          "source": "Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOcy0taFR3cDc4QThERmNuNHlMRk01WWdOUGZmeEZDeEZadWgyanY2TkZ6YzhpZE44Z21sZm44ZkZFTHBfLVhPUE1Gc25GWGFIZlRwM3lGWGtLaEk4Z2JIMkIyMnY4TFpndE02OVE1ZFhyNlBOaFB6LW9qWm9la0dkclMzelBJWENZOVNNRWhsQlNxSS1Yc1ctY0V0QS0xNXV5cndoeUd3SWN4bHV4MHZsX2l3Znk4c3lMVGdsclZncDBzNXVjNlhZ?oc=5",
+          "title": "Traders expect three Fed rate hikes by June as inflation risks rise By Reuters",
+          "source": "Investing.com",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOUmxkVllNZEdjWkxxTUhCcm9sME4xQXN4U1pkZ1c1OUNodGxkWXhEWGNiWF93Z3FabHdPVXZod2lGWUVDMjhiSkk3em1RSksxLXY0U1V5dk5TMS1qb3owdmYtNWx1Qkx6VEZWS3NXd2s3UWdQNzFweUZJNUVkYnNYWFVabF9CeV8xZnJkczZaT1pMQzBHTUtxNVBpRmRyVnU5cXNNOFU2V1pXOHZMcmExSTYxSFdDajY0MzFj?oc=5",
           "cat": "Macro"
         }
       ]
@@ -109,37 +71,65 @@
       "question": "Will the Fed increase interest rates by 25 bps after the March 2027 meeting?",
       "topic": "Macro",
       "url": "https://polymarket.com/event/will-the-fed-increase-interest-rates-by-25-bps-after-the-march-2027-meeting",
-      "yes": 67,
-      "change24h": 4,
-      "vol24h": 37725,
+      "yes": 73,
+      "change24h": 10,
+      "vol24h": 43179,
       "headlines": [
         {
-          "title": "The Fed Expects To Miss Its Target Until 2029 - Why Wait To Raise Rates?",
-          "source": "Seeking Alpha",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQMmxuTDZ3WGNGaW50NExoN2YzV1B5UGd6Y1ZQZk10M0lYS0h6b2dlM241NkJOQUVRdlBRa0tJTU1ZN01UOEREdk9iNE5ZZ2ZXTUZORFRfUmU3aEVaY005aGFleVhjZlB2QXRSY2sxQ2g1aS1oRE52M0taTVgzRGl6Y2hXeGpMc3UxN1dJNlkwb21veDhyM0hSeGd2dFZtcHVFandHV2ZQUEM3dw?oc=5",
+          "title": "Traders expect three Fed rate hikes by June as inflation risks rise",
+          "source": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPTFRvOTJDZmJIemJfN0M3OHNkaWNsZmExUklvWUxuRGN2RmNnNmpTVzVjQUVORE54UnNkN0tsZHRoejhkYjdGWnJjT2ZvRFlJZDJ3Z1Y1S1lNS3F1OElTX3Qzc0pmcmttMmF5NHhkand4MHFlR1UxOWwwcXdtbzRqV0ljMVctYlRES2Q2ZEttMnVpdmVWTXBqd2JwalFtN2RuY1JnbXd4cUhZWGpYVFE?oc=5",
           "cat": "Macro"
         },
         {
-          "title": "Here's what could steer the Fed away from more rate hikes in 2027",
-          "source": "Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOcy0taFR3cDc4QThERmNuNHlMRk01WWdOUGZmeEZDeEZadWgyanY2TkZ6YzhpZE44Z21sZm44ZkZFTHBfLVhPUE1Gc25GWGFIZlRwM3lGWGtLaEk4Z2JIMkIyMnY4TFpndE02OVE1ZFhyNlBOaFB6LW9qWm9la0dkclMzelBJWENZOVNNRWhsQlNxSS1Yc1ctY0V0QS0xNXV5cndoeUd3SWN4bHV4MHZsX2l3Znk4c3lMVGdsclZncDBzNXVjNlhZ?oc=5",
+          "title": "Traders expect three Fed rate hikes by June as inflation risks rise By Reuters",
+          "source": "Investing.com",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOUmxkVllNZEdjWkxxTUhCcm9sME4xQXN4U1pkZ1c1OUNodGxkWXhEWGNiWF93Z3FabHdPVXZod2lGWUVDMjhiSkk3em1RSksxLXY0U1V5dk5TMS1qb3owdmYtNWx1Qkx6VEZWS3NXd2s3UWdQNzFweUZJNUVkYnNYWFVabF9CeV8xZnJkczZaT1pMQzBHTUtxNVBpRmRyVnU5cXNNOFU2V1pXOHZMcmExSTYxSFdDajY0MzFj?oc=5",
           "cat": "Macro"
         }
       ]
     },
     {
-      "question": "Will the Kansas City Chiefs win the 2027 NFL league championship?",
-      "topic": "NFL",
-      "url": "https://polymarket.com/event/will-the-kansas-city-chiefs-win-the-2027-nfl-league-championship",
-      "yes": 7,
-      "change24h": 0,
-      "vol24h": 7821,
+      "question": "Will the price of Bitcoin be above $48,000 on January 2?",
+      "topic": "Markets",
+      "url": "https://polymarket.com/event/bitcoin-above-48k-on-january-2-2027",
+      "yes": 88,
+      "change24h": 9,
+      "vol24h": 12683,
       "headlines": [
         {
-          "title": "GTA 6 basketball mod brings NBA 2K-style gameplay to Vice City",
-          "source": "Notebookcheck",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNWTdnOEJEZFZPQ0Y4QjZScGFBQUxyTkRFYnA4b0RkRTY0dG9xWW1nU3dubWE1Z3UwMl91QXVXS3hTeFBPRTNYY2thRzRuZURBVVRzYnB0TV80WmZHTk1KS2lMbXZ1alF6Qm42ajZoRmlDaWRpY1ptQkNEdEdZOHdqb2NyRlMzR1Q4LV9WbkplUWQzYTA5a3g5Z2JfLVdBSHhkTExlNFZraFlfckU?oc=5",
-          "cat": "NBA"
+          "title": "ATP and WTA 2027 Daily Schedule: Friday January 1 for the United Cup",
+          "source": "Tennis Connected",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOemV2Mk8yVTlnT21GYl9PV1hWdW9QTGpIWWpMdEduUTB0Z0stMzVIX21ZTVRfck5nRHVnYVVISVFWYzBqbE1LdUVCU29SYWVHRDdLcDJrV2tWdkd0SWVOd0ZJLTJQbHU5c2x5WnctRlY5bnQ3TUgtLXAzcXV5ak54T0JKMzhUOWVueVJMN01oTUZhaTVlWjZJTEF3cks?oc=5",
+          "cat": "Tennis"
+        },
+        {
+          "title": "Biotech Stocks Facing FDA Decision In January 2027",
+          "source": "RTTNews",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQRmtZZXVhVzdCZzZSekZ3bEhRUmhSMXp3dFJBbHlxZjZ2SGltMU5GVWk4eFNTWVpJTThKSW5XbDRGdWtIOWVSSlhpTFV4R3ViZlZSM1F6UDhVNXo2VlMxQVRvRVpJeDI1M1NrR2JKMUNvNlQwbFUxX3ljR3hvN3lyeU5KZVBCTWt1RV8tUEVUUlc?oc=5",
+          "cat": "Biotech markets"
+        }
+      ]
+    },
+    {
+      "question": "Will Bitcoin reach $52,000 December 28-January 3?",
+      "topic": "Markets",
+      "url": "https://polymarket.com/event/will-bitcoin-reach-52k-december-28-january-3-2027",
+      "yes": 30,
+      "change24h": -8,
+      "vol24h": 67832,
+      "headlines": [
+        {
+          "title": "ATP and WTA 2027 Daily Schedule: Friday January 1 for the United Cup",
+          "source": "Tennis Connected",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOemV2Mk8yVTlnT21GYl9PV1hWdW9QTGpIWWpMdEduUTB0Z0stMzVIX21ZTVRfck5nRHVnYVVISVFWYzBqbE1LdUVCU29SYWVHRDdLcDJrV2tWdkd0SWVOd0ZJLTJQbHU5c2x5WnctRlY5bnQ3TUgtLXAzcXV5ak54T0JKMzhUOWVueVJMN01oTUZhaTVlWjZJTEF3cks?oc=5",
+          "cat": "Tennis"
+        },
+        {
+          "title": "Biotech Stocks Facing FDA Decision In January 2027",
+          "source": "RTTNews",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQRmtZZXVhVzdCZzZSekZ3bEhRUmhSMXp3dFJBbHlxZjZ2SGltMU5GVWk4eFNTWVpJTThKSW5XbDRGdWtIOWVSSlhpTFV4R3ViZlZSM1F6UDhVNXo2VlMxQVRvRVpJeDI1M1NrR2JKMUNvNlQwbFUxX3ljR3hvN3lyeU5KZVBCTWt1RV8tUEVUUlc?oc=5",
+          "cat": "Biotech markets"
         }
       ]
     }
@@ -149,18 +139,36 @@
       "question": "Will Tesla deliver between 500000 and 525000 vehicles in Q4 2026",
       "topic": "Markets",
       "url": "https://polymarket.com/event/how-many-tesla-deliveries-in-q4-2026-500k-to-525k",
-      "yes": 94,
+      "yes": 92,
       "change24h": 8,
-      "vol24h": 25976,
+      "vol24h": 26592,
       "headlines": []
     },
     {
-      "question": "Bitcoin quantum-resistant upgrade activated by June 30, 2027?",
+      "question": "Another NVIDIA board member announced resignation or removal by December 31, 2027?",
       "topic": "Markets",
-      "url": "https://polymarket.com/event/bitcoin-quantum-resistant-upgrade-activated-by-june-30-2027",
-      "yes": 33,
-      "change24h": 7,
-      "vol24h": 8653,
+      "url": "https://polymarket.com/event/another-nvidia-board-member-announced-resignation-or-removal-by-december-31-2027",
+      "yes": 48,
+      "change24h": -7,
+      "vol24h": 8447,
+      "headlines": []
+    },
+    {
+      "question": "Will Tesla deliver between 475000 and 500000 vehicles in Q4 2026",
+      "topic": "Markets",
+      "url": "https://polymarket.com/event/how-many-tesla-deliveries-in-q4-2026-475k-to-500k",
+      "yes": 5,
+      "change24h": -5,
+      "vol24h": 10164,
+      "headlines": []
+    },
+    {
+      "question": "Will the US federal government take a stake in Palantir Technologies Inc. by December 31, 2027?",
+      "topic": "Macro",
+      "url": "https://polymarket.com/event/will-the-us-federal-government-take-a-stake-in-palantir-technologies-incpt-by-december-31-2027",
+      "yes": 12,
+      "change24h": 5,
+      "vol24h": 9742,
       "headlines": []
     }
   ]
