@@ -1,69 +1,91 @@
 {
-  "updated": "2027-01-01T14:03:55.483Z",
+  "updated": "2027-01-01T22:57:59.242Z",
   "withNews": [
     {
-      "question": "Will Bitcoin reach $52,000 December 28-January 3?",
+      "question": "Will Bitcoin reach $50,000 December 28-January 3?",
       "topic": "Markets",
-      "url": "https://polymarket.com/event/will-bitcoin-reach-52k-december-28-january-3-2027",
-      "yes": 19,
-      "change24h": -44,
-      "vol24h": 35573,
+      "url": "https://polymarket.com/event/will-bitcoin-reach-50k-december-28-january-3-2027-from-december-31",
+      "yes": 25,
+      "change24h": -60,
+      "vol24h": 44868,
       "headlines": [
         {
-          "title": "ATP and WTA 2027 Daily Schedule: Friday January 1 for the United Cup",
-          "source": "Tennis Connected",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOemV2Mk8yVTlnT21GYl9PV1hWdW9QTGpIWWpMdEduUTB0Z0stMzVIX21ZTVRfck5nRHVnYVVISVFWYzBqbE1LdUVCU29SYWVHRDdLcDJrV2tWdkd0SWVOd0ZJLTJQbHU5c2x5WnctRlY5bnQ3TUgtLXAzcXV5ak54T0JKMzhUOWVueVJMN01oTUZhaTVlWjZJTEF3cks?oc=5",
-          "cat": "Tennis"
+          "title": "Highlights: Mikal Bridges vs Phoenix Suns | December 31, 2026",
+          "source": "NBA.com",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOb2tna2cydVhUNTM1bzJLMnk5cXJpWnF6UE44MjZUdnJObkhOd0k2RFR5OWlWcTVwaktzTUFCRVktSVdZdU1KYmNJclBxYldORTEzMF9lTEtvYXRPTEZ2a21QNWMtLW9tUWgzR0pYOGNFYlozUzlaMUlaZEMwc3VEV3QxSW9RMl92d2doV0JobUc4Q2ltNWc?oc=5",
+          "cat": "NBA"
         },
         {
-          "title": "USMNT and the January transfer window: What’s in store for top American stars?",
-          "source": "The New York Times",
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNRHFtdXlYUWF6SVMzTUswVmppUHpIQTFrZEtacTNjdXhnY2c3YmJTUDNUbjhxaFZOaWNUckdMLXNnLWZxdDJMUUhWbl9RdHZmWWxrNnF5bGJiWUxYQ093MFo3Z1dTMHJyOGZqbFN0SUY3YnI1MWFTWGZNWjROaXBWM0FGdXR3U21EUS1RTVZSVi1BcXNKc1lmUE45RHZxcXBGQkgwc1d4bk9ldl81T0E5TU9rWkdmV1Y3c0tDazJB?oc=5",
-          "cat": "World Cup"
+          "title": "Knicks vs DEN Game Notes | January 2, 2027",
+          "source": "NBA.com",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE84VlFrSTlIQTNaemkyWWNIYnZ6c0Zab0hfVGRrTVVfQl9KdUE4Q1NKd0dnM1VTNWh1d09qYm5QV29hLVktZE40MmQ2Ulg3Q1dZbGhkSlJPbmJ1V0JBZFFkTnZXWkZxUV83bFR0dXp5MXc?oc=5",
+          "cat": "NBA"
         }
       ]
     },
     {
-      "question": "Will Ethereum reach $1,700 December 28-January 3?",
+      "question": "Will the price of Bitcoin be above $48,000 on January 3?",
       "topic": "Markets",
-      "url": "https://polymarket.com/event/will-ethereum-reach-1700-december-28-january-3-2027",
-      "yes": 28,
-      "change24h": -23,
-      "vol24h": 35547,
+      "url": "https://polymarket.com/event/bitcoin-above-48k-on-january-3-2027",
+      "yes": 41,
+      "change24h": -41,
+      "vol24h": 14655,
       "headlines": [
         {
-          "title": "ATP and WTA 2027 Daily Schedule: Friday January 1 for the United Cup",
-          "source": "Tennis Connected",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOemV2Mk8yVTlnT21GYl9PV1hWdW9QTGpIWWpMdEduUTB0Z0stMzVIX21ZTVRfck5nRHVnYVVISVFWYzBqbE1LdUVCU29SYWVHRDdLcDJrV2tWdkd0SWVOd0ZJLTJQbHU5c2x5WnctRlY5bnQ3TUgtLXAzcXV5ak54T0JKMzhUOWVueVJMN01oTUZhaTVlWjZJTEF3cks?oc=5",
-          "cat": "Tennis"
+          "title": "Knicks vs DEN Game Notes | January 2, 2027",
+          "source": "NBA.com",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE84VlFrSTlIQTNaemkyWWNIYnZ6c0Zab0hfVGRrTVVfQl9KdUE4Q1NKd0dnM1VTNWh1d09qYm5QV29hLVktZE40MmQ2Ulg3Q1dZbGhkSlJPbmJ1V0JBZFFkTnZXWkZxUV83bFR0dXp5MXc?oc=5",
+          "cat": "NBA"
         },
         {
-          "title": "USMNT and the January transfer window: What’s in store for top American stars?",
-          "source": "The New York Times",
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNRHFtdXlYUWF6SVMzTUswVmppUHpIQTFrZEtacTNjdXhnY2c3YmJTUDNUbjhxaFZOaWNUckdMLXNnLWZxdDJMUUhWbl9RdHZmWWxrNnF5bGJiWUxYQ093MFo3Z1dTMHJyOGZqbFN0SUY3YnI1MWFTWGZNWjROaXBWM0FGdXR3U21EUS1RTVZSVi1BcXNKc1lmUE45RHZxcXBGQkgwc1d4bk9ldl81T0E5TU9rWkdmV1Y3c0tDazJB?oc=5",
-          "cat": "World Cup"
+          "title": "ATP and WTA 2027 Daily Schedule: Saturday January 2 for the United Cup, Brisbane, Hong Kong and Auckland",
+          "source": "Tennis Connected",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPMFFQMWp5MTlNU19ESzY2UnVnelR4V2pkZk4zZ0lOZDBHSmx3VlVYV3lpX2hTN1JmamRmQ1BWTzdmN2Y0akY1Q2c4bnlVZGctdHRfajJPZlFsdDM0b21KWDZNcTcyelRQYkxqdTZZNEN6NlVsSGt1TWFWUkZ3YTBUMmlhaEFxTno3SVZFTUdacGRvT3BtRDM5UzR5UmR1a1UwYXFrb0tERGhwMlJSQ0NNeVRGeG9Ed1ozYUdjZEtSeWtPeFo0YlFfTGdB?oc=5",
+          "cat": "Tennis"
         }
       ]
     },
     {
-      "question": "Will Bitcoin reach $54,000 December 28-January 3?",
+      "question": "Will the price of Bitcoin be above $50,000 on January 3?",
       "topic": "Markets",
-      "url": "https://polymarket.com/event/will-bitcoin-reach-54k-december-28-january-3-2027",
-      "yes": 4,
-      "change24h": -20,
-      "vol24h": 15845,
+      "url": "https://polymarket.com/event/bitcoin-above-50k-on-january-3-2027",
+      "yes": 8,
+      "change24h": -31,
+      "vol24h": 8678,
       "headlines": [
         {
-          "title": "ATP and WTA 2027 Daily Schedule: Friday January 1 for the United Cup",
-          "source": "Tennis Connected",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOemV2Mk8yVTlnT21GYl9PV1hWdW9QTGpIWWpMdEduUTB0Z0stMzVIX21ZTVRfck5nRHVnYVVISVFWYzBqbE1LdUVCU29SYWVHRDdLcDJrV2tWdkd0SWVOd0ZJLTJQbHU5c2x5WnctRlY5bnQ3TUgtLXAzcXV5ak54T0JKMzhUOWVueVJMN01oTUZhaTVlWjZJTEF3cks?oc=5",
-          "cat": "Tennis"
+          "title": "Knicks vs DEN Game Notes | January 2, 2027",
+          "source": "NBA.com",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE84VlFrSTlIQTNaemkyWWNIYnZ6c0Zab0hfVGRrTVVfQl9KdUE4Q1NKd0dnM1VTNWh1d09qYm5QV29hLVktZE40MmQ2Ulg3Q1dZbGhkSlJPbmJ1V0JBZFFkTnZXWkZxUV83bFR0dXp5MXc?oc=5",
+          "cat": "NBA"
         },
         {
-          "title": "USMNT and the January transfer window: What’s in store for top American stars?",
-          "source": "The New York Times",
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNRHFtdXlYUWF6SVMzTUswVmppUHpIQTFrZEtacTNjdXhnY2c3YmJTUDNUbjhxaFZOaWNUckdMLXNnLWZxdDJMUUhWbl9RdHZmWWxrNnF5bGJiWUxYQ093MFo3Z1dTMHJyOGZqbFN0SUY3YnI1MWFTWGZNWjROaXBWM0FGdXR3U21EUS1RTVZSVi1BcXNKc1lmUE45RHZxcXBGQkgwc1d4bk9ldl81T0E5TU9rWkdmV1Y3c0tDazJB?oc=5",
-          "cat": "World Cup"
+          "title": "ATP and WTA 2027 Daily Schedule: Saturday January 2 for the United Cup, Brisbane, Hong Kong and Auckland",
+          "source": "Tennis Connected",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPMFFQMWp5MTlNU19ESzY2UnVnelR4V2pkZk4zZ0lOZDBHSmx3VlVYV3lpX2hTN1JmamRmQ1BWTzdmN2Y0akY1Q2c4bnlVZGctdHRfajJPZlFsdDM0b21KWDZNcTcyelRQYkxqdTZZNEN6NlVsSGt1TWFWUkZ3YTBUMmlhaEFxTno3SVZFTUdacGRvT3BtRDM5UzR5UmR1a1UwYXFrb0tERGhwMlJSQ0NNeVRGeG9Ed1ozYUdjZEtSeWtPeFo0YlFfTGdB?oc=5",
+          "cat": "Tennis"
+        }
+      ]
+    },
+    {
+      "question": "Will Jaxon Smith-Njigba win the 2026 NFL Offensive Player of the Year award for the 2026-27 NFL season?",
+      "topic": "NFL",
+      "url": "https://polymarket.com/event/will-jaxon-smith-njigba-win-the-2026-nfl-offensive-player-of-the-year-award-for-the-2026-27-nfl-season-20260716005216294",
+      "yes": 71,
+      "change24h": -4,
+      "vol24h": 34385,
+      "headlines": [
+        {
+          "title": "‘Eli Manning Was a Very Good Player, Eli Manning Wasn’t a Great Player’ — Ryan Clark Sides With Voters Who Kept Giants Legend Out of Hall of Fame",
+          "source": "Yahoo Sports",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQZFlKYi1ySWZJRlhBZWp6T2Ztcktnb2s4eGR5dHI2eE1JQllwamxYUGtGSmREVlF4VzdZUFlPWjRUUXYwOWZxLXV0dl8tVUp6N2Rsd1hibU1Hd1hqRjREOFNFZVdLeFN1d0FFbVlkdDdhUmlBa0VRQ3NId1BJdmZwaVRFTUJ4Q3JJ?oc=5",
+          "cat": "NFL"
+        },
+        {
+          "title": "Maja Chwalinska | Player Stats & More – WTA Official",
+          "source": "WTA Tennis",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4yeFVhMjNqaUp2R0NyTFJ2VTNEOHA2SDMtQTkzbmdyaWF1dDllbDVwVXBMSVlZTXppazU0QjU4eDNmc2pDS0VQRDNYdEl2MVZKT25CdVFZS3A2SkItUTV1THV5b2R3dU0?oc=5",
+          "cat": "Tennis"
         }
       ]
     },
@@ -71,42 +93,20 @@
       "question": "Will the Fed increase interest rates by 25 bps after the June 2027 meeting?",
       "topic": "Macro",
       "url": "https://polymarket.com/event/will-the-fed-increase-interest-rates-by-25-bps-after-the-june-2027-meeting",
-      "yes": 43,
-      "change24h": 9,
-      "vol24h": 66620,
+      "yes": 42,
+      "change24h": -4,
+      "vol24h": 19952,
       "headlines": [
         {
-          "title": "Traders expect three Fed rate hikes by June as inflation risks rise",
-          "source": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPTFRvOTJDZmJIemJfN0M3OHNkaWNsZmExUklvWUxuRGN2RmNnNmpTVzVjQUVORE54UnNkN0tsZHRoejhkYjdGWnJjT2ZvRFlJZDJ3Z1Y1S1lNS3F1OElTX3Qzc0pmcmttMmF5NHhkand4MHFlR1UxOWwwcXdtbzRqV0ljMVctYlRES2Q2ZEttMnVpdmVWTXBqd2JwalFtN2RuY1JnbXd4cUhZWGpYVFE?oc=5",
+          "title": "U.S. Fed Minutes Reveal Strong Support for Further Interest Rate Hikes as Inflation Concerns Persist",
+          "source": "Tekedia",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQbU8xOGlhdXRjbTR2aUVQRzhuekdlYl85NzBCaUw4LVI3dXZZTWdRY0EtSEdQYjY2dVVvTHVTNWlFNERnUVhpQmhGeGhZYzIxUUJUSlZaRW11YnZqQ3Z6b2I0S2xEa2xWT3RCWTkwNkFIZ2lHbWxuRGk0RmN4dEZKWV9xOFVKUklsbWpNenFWSDU2ZFhzbWg1d0d4c1RwZ3UyLWRicFlmRjBhSjBVeHFLVjJxTEpPRkxkdkZLdkFzcU55Zw?oc=5",
           "cat": "Macro"
         },
         {
-          "title": "Traders expect three Fed rate hikes by June as inflation risks rise By Reuters",
-          "source": "Investing.com",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOUmxkVllNZEdjWkxxTUhCcm9sME4xQXN4U1pkZ1c1OUNodGxkWXhEWGNiWF93Z3FabHdPVXZod2lGWUVDMjhiSkk3em1RSksxLXY0U1V5dk5TMS1qb3owdmYtNWx1Qkx6VEZWS3NXd2s3UWdQNzFweUZJNUVkYnNYWFVabF9CeV8xZnJkczZaT1pMQzBHTUtxNVBpRmRyVnU5cXNNOFU2V1pXOHZMcmExSTYxSFdDajY0MzFj?oc=5",
-          "cat": "Macro"
-        }
-      ]
-    },
-    {
-      "question": "Will there be no change in Fed interest rates after the March 2027 meeting?",
-      "topic": "Macro",
-      "url": "https://polymarket.com/event/will-there-be-no-change-in-fed-interest-rates-after-the-march-2027-meeting",
-      "yes": 24,
-      "change24h": -7,
-      "vol24h": 15792,
-      "headlines": [
-        {
           "title": "Traders expect three Fed rate hikes by June as inflation risks rise",
-          "source": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPTFRvOTJDZmJIemJfN0M3OHNkaWNsZmExUklvWUxuRGN2RmNnNmpTVzVjQUVORE54UnNkN0tsZHRoejhkYjdGWnJjT2ZvRFlJZDJ3Z1Y1S1lNS3F1OElTX3Qzc0pmcmttMmF5NHhkand4MHFlR1UxOWwwcXdtbzRqV0ljMVctYlRES2Q2ZEttMnVpdmVWTXBqd2JwalFtN2RuY1JnbXd4cUhZWGpYVFE?oc=5",
-          "cat": "Macro"
-        },
-        {
-          "title": "Traders expect three Fed rate hikes by June as inflation risks rise By Reuters",
-          "source": "Investing.com",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOUmxkVllNZEdjWkxxTUhCcm9sME4xQXN4U1pkZ1c1OUNodGxkWXhEWGNiWF93Z3FabHdPVXZod2lGWUVDMjhiSkk3em1RSksxLXY0U1V5dk5TMS1qb3owdmYtNWx1Qkx6VEZWS3NXd2s3UWdQNzFweUZJNUVkYnNYWFVabF9CeV8xZnJkczZaT1pMQzBHTUtxNVBpRmRyVnU5cXNNOFU2V1pXOHZMcmExSTYxSFdDajY0MzFj?oc=5",
+          "source": "The Detroit News",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOS0JIZldzbjc2LUdDMk41QXE0eHptbjhXTEZYN2FrRGNMRzl2UTY4ZmtoVHVSbnIzM1VVSDlVTUF1MFQzQ0lFOVVjZ09YYl8xRGt2RXVnQVhnWmFHcE5iRXZ3N05ndzlPX2ZCRnhXTUpwQjAxNDNHak85UkdxRTlqcjZLMlJQclRxR2hKaFRRRUJWd0VIMjFhVXJYUFlIcFgwTnBYMWVFTnRJX2VvN09F?oc=5",
           "cat": "Macro"
         }
       ]
@@ -115,100 +115,74 @@
       "question": "Will the Fed increase interest rates by 25 bps after the March 2027 meeting?",
       "topic": "Macro",
       "url": "https://polymarket.com/event/will-the-fed-increase-interest-rates-by-25-bps-after-the-march-2027-meeting",
-      "yes": 72,
-      "change24h": 6,
-      "vol24h": 34615,
+      "yes": 71,
+      "change24h": -2,
+      "vol24h": 26720,
       "headlines": [
         {
-          "title": "Traders expect three Fed rate hikes by June as inflation risks rise",
-          "source": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPTFRvOTJDZmJIemJfN0M3OHNkaWNsZmExUklvWUxuRGN2RmNnNmpTVzVjQUVORE54UnNkN0tsZHRoejhkYjdGWnJjT2ZvRFlJZDJ3Z1Y1S1lNS3F1OElTX3Qzc0pmcmttMmF5NHhkand4MHFlR1UxOWwwcXdtbzRqV0ljMVctYlRES2Q2ZEttMnVpdmVWTXBqd2JwalFtN2RuY1JnbXd4cUhZWGpYVFE?oc=5",
+          "title": "U.S. Fed Minutes Reveal Strong Support for Further Interest Rate Hikes as Inflation Concerns Persist",
+          "source": "Tekedia",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQbU8xOGlhdXRjbTR2aUVQRzhuekdlYl85NzBCaUw4LVI3dXZZTWdRY0EtSEdQYjY2dVVvTHVTNWlFNERnUVhpQmhGeGhZYzIxUUJUSlZaRW11YnZqQ3Z6b2I0S2xEa2xWT3RCWTkwNkFIZ2lHbWxuRGk0RmN4dEZKWV9xOFVKUklsbWpNenFWSDU2ZFhzbWg1d0d4c1RwZ3UyLWRicFlmRjBhSjBVeHFLVjJxTEpPRkxkdkZLdkFzcU55Zw?oc=5",
           "cat": "Macro"
         },
         {
-          "title": "Traders expect three Fed rate hikes by June as inflation risks rise By Reuters",
-          "source": "Investing.com",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOUmxkVllNZEdjWkxxTUhCcm9sME4xQXN4U1pkZ1c1OUNodGxkWXhEWGNiWF93Z3FabHdPVXZod2lGWUVDMjhiSkk3em1RSksxLXY0U1V5dk5TMS1qb3owdmYtNWx1Qkx6VEZWS3NXd2s3UWdQNzFweUZJNUVkYnNYWFVabF9CeV8xZnJkczZaT1pMQzBHTUtxNVBpRmRyVnU5cXNNOFU2V1pXOHZMcmExSTYxSFdDajY0MzFj?oc=5",
+          "title": "Traders expect three Fed rate hikes by June as inflation risks rise",
+          "source": "The Detroit News",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOS0JIZldzbjc2LUdDMk41QXE0eHptbjhXTEZYN2FrRGNMRzl2UTY4ZmtoVHVSbnIzM1VVSDlVTUF1MFQzQ0lFOVVjZ09YYl8xRGt2RXVnQVhnWmFHcE5iRXZ3N05ndzlPX2ZCRnhXTUpwQjAxNDNHak85UkdxRTlqcjZLMlJQclRxR2hKaFRRRUJWd0VIMjFhVXJYUFlIcFgwTnBYMWVFTnRJX2VvN09F?oc=5",
           "cat": "Macro"
         }
       ]
     },
     {
-      "question": "Will Brock Purdy win the 2026 NFL MVP?",
-      "topic": "NFL",
-      "url": "https://polymarket.com/event/will-brock-purdy-win-the-2026-nfl-mvp",
-      "yes": 62,
-      "change24h": -2,
-      "vol24h": 5424,
+      "question": "Will there be no change in Fed interest rates after the March 2027 meeting?",
+      "topic": "Macro",
+      "url": "https://polymarket.com/event/will-there-be-no-change-in-fed-interest-rates-after-the-march-2027-meeting",
+      "yes": 25,
+      "change24h": 2,
+      "vol24h": 10683,
       "headlines": [
         {
-          "title": "NBA MVP 2027 rankings: Wemby vs. Luka battle for award to lead top-10 list",
+          "title": "U.S. Fed Minutes Reveal Strong Support for Further Interest Rate Hikes as Inflation Concerns Persist",
+          "source": "Tekedia",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQbU8xOGlhdXRjbTR2aUVQRzhuekdlYl85NzBCaUw4LVI3dXZZTWdRY0EtSEdQYjY2dVVvTHVTNWlFNERnUVhpQmhGeGhZYzIxUUJUSlZaRW11YnZqQ3Z6b2I0S2xEa2xWT3RCWTkwNkFIZ2lHbWxuRGk0RmN4dEZKWV9xOFVKUklsbWpNenFWSDU2ZFhzbWg1d0d4c1RwZ3UyLWRicFlmRjBhSjBVeHFLVjJxTEpPRkxkdkZLdkFzcU55Zw?oc=5",
+          "cat": "Macro"
+        },
+        {
+          "title": "Traders expect three Fed rate hikes by June as inflation risks rise",
+          "source": "The Detroit News",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOS0JIZldzbjc2LUdDMk41QXE0eHptbjhXTEZYN2FrRGNMRzl2UTY4ZmtoVHVSbnIzM1VVSDlVTUF1MFQzQ0lFOVVjZ09YYl8xRGt2RXVnQVhnWmFHcE5iRXZ3N05ndzlPX2ZCRnhXTUpwQjAxNDNHak85UkdxRTlqcjZLMlJQclRxR2hKaFRRRUJWd0VIMjFhVXJYUFlIcFgwTnBYMWVFTnRJX2VvN09F?oc=5",
+          "cat": "Macro"
+        }
+      ]
+    },
+    {
+      "question": "Will Golden State Warriors win the 2027 NBA Finals?",
+      "topic": "NBA",
+      "url": "https://polymarket.com/event/will-golden-state-warriors-win-the-2027-nba-finals",
+      "yes": 5,
+      "change24h": -1,
+      "vol24h": 9548,
+      "headlines": [
+        {
+          "title": "Kristaps Porzingis says 'it sucks' to hear Warriors GM say he left them 'high and dry' amid health issues",
           "source": "Yahoo Sports",
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOelYyLUZGT2xpclppaTNOeDRXVTREVEpST2ZCQ1JXa3U4dFQyQ21NM3lsdWhyUWJmeWJwaWpyM3FJM1hUTnIyVXFrc0tsd3JTRXJ5T0RzRFVsMjdjenBMMWdvRVFPOFVwM3lFSHdNYXluNktHTVJaamtDTkRxQ0xpdVlWTzBHcWs?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQU2d4WVpkb0o5REpQbkIzNjVGbXlFanA0T2JFRnBmb1FTaUZZLV9xbElNSUFRQVdUZmVXSmxGZEY4aW1wM3o1UERJdTEyN3M1eHdDVmM4QTQzQjVKVWVjT0J6ajZtcmZ4MTFKSXkzRThfQ0llQThJbHJsY2poMHpfSDVtMWJ5TWdXeHg3UXA2LWlDY0dtU0NaOUpxZmd6MjdjRXlhQ2FQbjBXOFdJOElJWEV3Wjd0TVQzOHp4azZPX1BrbTFrOGVXb193X3JWNF85Z2pGb0Y2eDkxRXdCaWZOaFZsUlM4X29T?oc=5",
           "cat": "NBA"
         }
       ]
     },
     {
-      "question": "Will Charlotte Hornets win the 2027 NBA Finals?",
+      "question": "Will Phoenix Suns win the 2027 NBA Finals?",
       "topic": "NBA",
-      "url": "https://polymarket.com/event/will-charlotte-hornets-win-the-2027-nba-finals",
+      "url": "https://polymarket.com/event/will-phoenix-suns-win-the-2027-nba-finals",
       "yes": 0,
       "change24h": 0,
-      "vol24h": 36186,
+      "vol24h": 129156,
       "headlines": [
         {
-          "title": "Wembanyama makes San Antonio Spurs history in win over Charlotte Hornets",
-          "source": "Al Jazeera",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQTDNjamRlNDFHc0s3U05wTTNNSC1ac3UtOTRMRUJhWUtEYURiZ0hJelhmVkZXLTVFNFQ0TER3czdpbHZwYnRFcEhkZlJ2YkZTT3Z4dE5VSFc0Wm5fVVdJelUzTFFyRTliLVZWV3dmZmtHZThkcGgteG04Ul8zc1huRGVZLXQ3YTNDNF82dFVVM1FZYTlvVUU2NmNYNldKOHI3dHVaSDZ2SlhfSXBhSGww0gG0AUFVX3lxTFBGWE9yZ0hmdExoTXJiR0ZwMW1jQW5MWFlOTFRqVmQyRUEtVUdJQkNnYWRRQTVndDgwMnhIb2hEZVJscWpRYUhPU3ZaTHYtWlcza0FETl91VDFNRUtuYXl1N1I4Q09WaXpCZ204dF8tSm83c2JsNXNJM0ZmeGZDb2VFcWV6d2l1RHA1Ql80Ti1UUjFobDJ4QlFOT3MwRS1UWnFXdXFaZGNSUGNCMThzN1ZmaWdIeg?oc=5",
-          "cat": "NBA"
-        }
-      ]
-    },
-    {
-      "question": "Will San Antonio Spurs win the 2027 NBA Finals?",
-      "topic": "NBA",
-      "url": "https://polymarket.com/event/will-san-antonio-spurs-win-the-2027-nba-finals",
-      "yes": 27,
-      "change24h": 0,
-      "vol24h": 6517,
-      "headlines": [
-        {
-          "title": "Wembanyama makes San Antonio Spurs history in win over Charlotte Hornets",
-          "source": "Al Jazeera",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQTDNjamRlNDFHc0s3U05wTTNNSC1ac3UtOTRMRUJhWUtEYURiZ0hJelhmVkZXLTVFNFQ0TER3czdpbHZwYnRFcEhkZlJ2YkZTT3Z4dE5VSFc0Wm5fVVdJelUzTFFyRTliLVZWV3dmZmtHZThkcGgteG04Ul8zc1huRGVZLXQ3YTNDNF82dFVVM1FZYTlvVUU2NmNYNldKOHI3dHVaSDZ2SlhfSXBhSGww0gG0AUFVX3lxTFBGWE9yZ0hmdExoTXJiR0ZwMW1jQW5MWFlOTFRqVmQyRUEtVUdJQkNnYWRRQTVndDgwMnhIb2hEZVJscWpRYUhPU3ZaTHYtWlcza0FETl91VDFNRUtuYXl1N1I4Q09WaXpCZ204dF8tSm83c2JsNXNJM0ZmeGZDb2VFcWV6d2l1RHA1Ql80Ti1UUjFobDJ4QlFOT3MwRS1UWnFXdXFaZGNSUGNCMThzN1ZmaWdIeg?oc=5",
-          "cat": "NBA"
-        }
-      ]
-    },
-    {
-      "question": "Will the Kansas City Chiefs win the 2027 NFL league championship?",
-      "topic": "NFL",
-      "url": "https://polymarket.com/event/will-the-kansas-city-chiefs-win-the-2027-nfl-league-championship",
-      "yes": 7,
-      "change24h": 0,
-      "vol24h": 6450,
-      "headlines": [
-        {
-          "title": "The Chiefs exposed some 49ers vulnerabilities. Another looms on the horizon",
-          "source": "The New York Times",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxONTRWT1N4d0RpS0d2bHltQVJTcTRlbVF3d3NWSW9RbVp5bWllYnVrWWkwY2NzRFpLU3JXSkJCdm9YWUpMT19UZkhSRnZGMHg2ZVAwV0FWYzJwckF2eWhudnlyenVLd0VlYWVpNnE2cDBjMHIybWJ6RS0xZU80M0lJbHdnaExuSUJLTmVpX1hKNmRWRzBhcGdyS2JyNjNqdE12QzVpSFRYa3dxV0VjdkFOLQ?oc=5",
-          "cat": "NFL"
-        }
-      ]
-    },
-    {
-      "question": "Will the San Francisco 49ers win the 2027 NFL league championship?",
-      "topic": "NFL",
-      "url": "https://polymarket.com/event/will-the-san-francisco-49ers-win-the-2027-nfl-league-championship",
-      "yes": 28,
-      "change24h": 0,
-      "vol24h": 5991,
-      "headlines": [
-        {
-          "title": "Wembanyama makes San Antonio Spurs history in win over Charlotte Hornets",
-          "source": "Al Jazeera",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQTDNjamRlNDFHc0s3U05wTTNNSC1ac3UtOTRMRUJhWUtEYURiZ0hJelhmVkZXLTVFNFQ0TER3czdpbHZwYnRFcEhkZlJ2YkZTT3Z4dE5VSFc0Wm5fVVdJelUzTFFyRTliLVZWV3dmZmtHZThkcGgteG04Ul8zc1huRGVZLXQ3YTNDNF82dFVVM1FZYTlvVUU2NmNYNldKOHI3dHVaSDZ2SlhfSXBhSGww0gG0AUFVX3lxTFBGWE9yZ0hmdExoTXJiR0ZwMW1jQW5MWFlOTFRqVmQyRUEtVUdJQkNnYWRRQTVndDgwMnhIb2hEZVJscWpRYUhPU3ZaTHYtWlcza0FETl91VDFNRUtuYXl1N1I4Q09WaXpCZ204dF8tSm83c2JsNXNJM0ZmeGZDb2VFcWV6d2l1RHA1Ql80Ti1UUjFobDJ4QlFOT3MwRS1UWnFXdXFaZGNSUGNCMThzN1ZmaWdIeg?oc=5",
+          "title": "Highlights: Mikal Bridges vs Phoenix Suns | December 31, 2026",
+          "source": "NBA.com",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOb2tna2cydVhUNTM1bzJLMnk5cXJpWnF6UE44MjZUdnJObkhOd0k2RFR5OWlWcTVwaktzTUFCRVktSVdZdU1KYmNJclBxYldORTEzMF9lTEtvYXRPTEZ2a21QNWMtLW9tUWgzR0pYOGNFYlozUzlaMUlaZEMwc3VEV3QxSW9RMl92d2doV0JobUc4Q2ltNWc?oc=5",
           "cat": "NBA"
         }
       ]
@@ -216,39 +190,12 @@
   ],
   "moversOnly": [
     {
-      "question": "Will the Fed's upper bound reach 5.0% or higher in 2027?",
-      "topic": "Macro",
-      "url": "https://polymarket.com/event/will-the-feds-upper-bound-reach-5pt0-or-higher-in-2027",
-      "yes": 39,
-      "change24h": 8,
-      "vol24h": 6808,
-      "headlines": []
-    },
-    {
       "question": "Will the Bank of Mexico make no change to the target for the overnight interbank interest rate at the February meeting?",
       "topic": "Macro",
       "url": "https://polymarket.com/event/will-the-bank-of-mexico-make-no-change-to-the-target-for-the-overnight-interbank-interest-rate-at-the-february-2027-meeting",
-      "yes": 96,
-      "change24h": 7,
-      "vol24h": 10882,
-      "headlines": []
-    },
-    {
-      "question": "Will the US federal government take a stake in Palantir Technologies Inc. by December 31, 2027?",
-      "topic": "Macro",
-      "url": "https://polymarket.com/event/will-the-us-federal-government-take-a-stake-in-palantir-technologies-incpt-by-december-31-2027",
-      "yes": 13,
+      "yes": 94,
       "change24h": 5,
-      "vol24h": 9767,
-      "headlines": []
-    },
-    {
-      "question": "Will the US federal government take a stake in NVIDIA Corporation by December 31, 2027?",
-      "topic": "Macro",
-      "url": "https://polymarket.com/event/will-the-us-federal-government-take-a-stake-in-nvidia-corporation-by-december-31-2027",
-      "yes": 25,
-      "change24h": -4,
-      "vol24h": 17118,
+      "vol24h": 11544,
       "headlines": []
     }
   ]
