@@ -1,13 +1,13 @@
 {
-  "updated": "2026-12-31T22:54:35.728Z",
+  "updated": "2027-01-01T04:22:03.488Z",
   "withNews": [
     {
-      "question": "Will Donald Trump publicly insult Jerome Powell by January 31, 2027?",
-      "topic": "Macro",
-      "url": "https://polymarket.com/event/will-donald-trump-publicly-insult-jerome-powell-by-january-31-2027",
-      "yes": 25,
-      "change24h": -25,
-      "vol24h": 9148,
+      "question": "Will Bitcoin reach $52,000 December 28-January 3?",
+      "topic": "Markets",
+      "url": "https://polymarket.com/event/will-bitcoin-reach-52k-december-28-january-3-2027",
+      "yes": 22,
+      "change24h": -55,
+      "vol24h": 33265,
       "headlines": [
         {
           "title": "ATP and WTA 2027 Daily Schedule: Friday January 1 for the United Cup",
@@ -16,20 +16,36 @@
           "cat": "Tennis"
         },
         {
-          "title": "Biotech Stocks Facing FDA Decision In January 2027",
-          "source": "RTTNews",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQRmtZZXVhVzdCZzZSekZ3bEhRUmhSMXp3dFJBbHlxZjZ2SGltMU5GVWk4eFNTWVpJTThKSW5XbDRGdWtIOWVSSlhpTFV4R3ViZlZSM1F6UDhVNXo2VlMxQVRvRVpJeDI1M1NrR2JKMUNvNlQwbFUxX3ljR3hvN3lyeU5KZVBCTWt1RV8tUEVUUlc?oc=5",
-          "cat": "Biotech markets"
+          "title": "Moving Averages of the Ivy Portfolio and S&P 500: December 2026",
+          "source": "Advisor Perspectives",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxORWlXU0xtWDFnbm1ndkFhOVNLYUFtMkFfVkZ4TkVLVXVreHVHZ1Ytbk5KZGlwd0NSYlBUbElPdnJrWDBwTnZ4dFRfU0FHYjJfbmRyWkg1WnhtZmRuN1Q5bWNzWU04Wm9FZXVxc3lvOHlxTEpKYlpoRGhYTU5RdElmQ09FaXg3WmhnTEt2eU1uNWstVUVsU09kN3Rvdjhxc0F1OVk3UVJDMmktTjdaMzhvMEVFdkRocTFJZ2FhM3EyMlB0UQ?oc=5",
+          "cat": "Markets"
         }
       ]
     },
     {
-      "question": "Will Ethereum dip to $1,500 December 28-January 3?",
+      "question": "Will the price of Bitcoin be above $50,000 on January 2?",
       "topic": "Markets",
-      "url": "https://polymarket.com/event/will-ethereum-dip-to-1500-december-28-january-3-2027",
-      "yes": 18,
-      "change24h": -19,
-      "vol24h": 14311,
+      "url": "https://polymarket.com/event/bitcoin-above-50k-on-january-2-2027",
+      "yes": 28,
+      "change24h": -41,
+      "vol24h": 8261,
+      "headlines": [
+        {
+          "title": "ATP and WTA 2027 Daily Schedule: Friday January 1 for the United Cup",
+          "source": "Tennis Connected",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOemV2Mk8yVTlnT21GYl9PV1hWdW9QTGpIWWpMdEduUTB0Z0stMzVIX21ZTVRfck5nRHVnYVVISVFWYzBqbE1LdUVCU29SYWVHRDdLcDJrV2tWdkd0SWVOd0ZJLTJQbHU5c2x5WnctRlY5bnQ3TUgtLXAzcXV5ak54T0JKMzhUOWVueVJMN01oTUZhaTVlWjZJTEF3cks?oc=5",
+          "cat": "Tennis"
+        }
+      ]
+    },
+    {
+      "question": "Will Ethereum reach $1,700 December 28-January 3?",
+      "topic": "Markets",
+      "url": "https://polymarket.com/event/will-ethereum-reach-1700-december-28-january-3-2027",
+      "yes": 20,
+      "change24h": -36,
+      "vol24h": 24084,
       "headlines": [
         {
           "title": "ATP and WTA 2027 Daily Schedule: Friday January 1 for the United Cup",
@@ -38,10 +54,26 @@
           "cat": "Tennis"
         },
         {
-          "title": "Biotech Stocks Facing FDA Decision In January 2027",
-          "source": "RTTNews",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQRmtZZXVhVzdCZzZSekZ3bEhRUmhSMXp3dFJBbHlxZjZ2SGltMU5GVWk4eFNTWVpJTThKSW5XbDRGdWtIOWVSSlhpTFV4R3ViZlZSM1F6UDhVNXo2VlMxQVRvRVpJeDI1M1NrR2JKMUNvNlQwbFUxX3ljR3hvN3lyeU5KZVBCTWt1RV8tUEVUUlc?oc=5",
-          "cat": "Biotech markets"
+          "title": "Moving Averages of the Ivy Portfolio and S&P 500: December 2026",
+          "source": "Advisor Perspectives",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxORWlXU0xtWDFnbm1ndkFhOVNLYUFtMkFfVkZ4TkVLVXVreHVHZ1Ytbk5KZGlwd0NSYlBUbElPdnJrWDBwTnZ4dFRfU0FHYjJfbmRyWkg1WnhtZmRuN1Q5bWNzWU04Wm9FZXVxc3lvOHlxTEpKYlpoRGhYTU5RdElmQ09FaXg3WmhnTEt2eU1uNWstVUVsU09kN3Rvdjhxc0F1OVk3UVJDMmktTjdaMzhvMEVFdkRocTFJZ2FhM3EyMlB0UQ?oc=5",
+          "cat": "Markets"
+        }
+      ]
+    },
+    {
+      "question": "Will Donald Trump publicly insult Jerome Powell by January 31, 2027?",
+      "topic": "Macro",
+      "url": "https://polymarket.com/event/will-donald-trump-publicly-insult-jerome-powell-by-january-31-2027",
+      "yes": 32,
+      "change24h": -20,
+      "vol24h": 9251,
+      "headlines": [
+        {
+          "title": "ATP and WTA 2027 Daily Schedule: Friday January 1 for the United Cup",
+          "source": "Tennis Connected",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOemV2Mk8yVTlnT21GYl9PV1hWdW9QTGpIWWpMdEduUTB0Z0stMzVIX21ZTVRfck5nRHVnYVVISVFWYzBqbE1LdUVCU29SYWVHRDdLcDJrV2tWdkd0SWVOd0ZJLTJQbHU5c2x5WnctRlY5bnQ3TUgtLXAzcXV5ak54T0JKMzhUOWVueVJMN01oTUZhaTVlWjZJTEF3cks?oc=5",
+          "cat": "Tennis"
         }
       ]
     },
@@ -50,8 +82,8 @@
       "topic": "Macro",
       "url": "https://polymarket.com/event/will-the-fed-increase-interest-rates-by-25-bps-after-the-june-2027-meeting",
       "yes": 46,
-      "change24h": 16,
-      "vol24h": 57271,
+      "change24h": 15,
+      "vol24h": 56959,
       "headlines": [
         {
           "title": "Traders expect three Fed rate hikes by June as inflation risks rise",
@@ -68,12 +100,12 @@
       ]
     },
     {
-      "question": "Will the Fed increase interest rates by 25 bps after the March 2027 meeting?",
+      "question": "Will there be no change in Fed interest rates after the June 2027 meeting?",
       "topic": "Macro",
-      "url": "https://polymarket.com/event/will-the-fed-increase-interest-rates-by-25-bps-after-the-march-2027-meeting",
-      "yes": 73,
-      "change24h": 10,
-      "vol24h": 43179,
+      "url": "https://polymarket.com/event/will-there-be-no-change-in-fed-interest-rates-after-the-june-2027-meeting",
+      "yes": 47,
+      "change24h": -14,
+      "vol24h": 7106,
       "headlines": [
         {
           "title": "Traders expect three Fed rate hikes by June as inflation risks rise",
@@ -90,46 +122,84 @@
       ]
     },
     {
-      "question": "Will the price of Bitcoin be above $48,000 on January 2?",
-      "topic": "Markets",
-      "url": "https://polymarket.com/event/bitcoin-above-48k-on-january-2-2027",
-      "yes": 88,
-      "change24h": 9,
-      "vol24h": 12683,
+      "question": "Will the Green Bay Packers win the 2027 NFL league championship?",
+      "topic": "NFL",
+      "url": "https://polymarket.com/event/will-the-green-bay-packers-win-the-2027-nfl-league-championship",
+      "yes": 0,
+      "change24h": 0,
+      "vol24h": 16316,
       "headlines": [
         {
-          "title": "ATP and WTA 2027 Daily Schedule: Friday January 1 for the United Cup",
-          "source": "Tennis Connected",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOemV2Mk8yVTlnT21GYl9PV1hWdW9QTGpIWWpMdEduUTB0Z0stMzVIX21ZTVRfck5nRHVnYVVISVFWYzBqbE1LdUVCU29SYWVHRDdLcDJrV2tWdkd0SWVOd0ZJLTJQbHU5c2x5WnctRlY5bnQ3TUgtLXAzcXV5ak54T0JKMzhUOWVueVJMN01oTUZhaTVlWjZJTEF3cks?oc=5",
-          "cat": "Tennis"
-        },
-        {
-          "title": "Biotech Stocks Facing FDA Decision In January 2027",
-          "source": "RTTNews",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQRmtZZXVhVzdCZzZSekZ3bEhRUmhSMXp3dFJBbHlxZjZ2SGltMU5GVWk4eFNTWVpJTThKSW5XbDRGdWtIOWVSSlhpTFV4R3ViZlZSM1F6UDhVNXo2VlMxQVRvRVpJeDI1M1NrR2JKMUNvNlQwbFUxX3ljR3hvN3lyeU5KZVBCTWt1RV8tUEVUUlc?oc=5",
-          "cat": "Biotech markets"
+          "title": "Jalen Green Highlights vs. Los Angeles Lakers 12/31/2026",
+          "source": "NBA.com",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOZ3dqZzVULWYxXzV0VXFPLTRCV1BxUEpoMnlFWV96ZDJmbkszWWxSbjFaZG1URFZtZzI3TDZ4dk85N2VnUWp1RzZyYzBqNHdNbGl2ZU5fdlZHUjFsZUpJamxiWWVaMnJTQTZZZnh4NHY3SDN6a1o3dW1SaTdqVWRvbjZaMnpQcWNhV01yQzltQVFCNFdUR3c?oc=5",
+          "cat": "NBA"
         }
       ]
     },
     {
-      "question": "Will Bitcoin reach $52,000 December 28-January 3?",
-      "topic": "Markets",
-      "url": "https://polymarket.com/event/will-bitcoin-reach-52k-december-28-january-3-2027",
-      "yes": 30,
-      "change24h": -8,
-      "vol24h": 67832,
+      "question": "Will the Cincinnati Bengals win the 2027 NFL league championship?",
+      "topic": "NFL",
+      "url": "https://polymarket.com/event/will-the-cincinnati-bengals-win-the-2027-nfl-league-championship",
+      "yes": 4,
+      "change24h": 0,
+      "vol24h": 10764,
       "headlines": [
         {
-          "title": "ATP and WTA 2027 Daily Schedule: Friday January 1 for the United Cup",
-          "source": "Tennis Connected",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOemV2Mk8yVTlnT21GYl9PV1hWdW9QTGpIWWpMdEduUTB0Z0stMzVIX21ZTVRfck5nRHVnYVVISVFWYzBqbE1LdUVCU29SYWVHRDdLcDJrV2tWdkd0SWVOd0ZJLTJQbHU5c2x5WnctRlY5bnQ3TUgtLXAzcXV5ak54T0JKMzhUOWVueVJMN01oTUZhaTVlWjZJTEF3cks?oc=5",
-          "cat": "Tennis"
+          "title": "Ravens vs. Bengals live updates, inactives, where to watch: Cincinnati eyes AFC North title with win or tie over Baltimore in Week 17",
+          "source": "Yahoo Sports",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPS1RjWmx2QUpOVG5aaGhuZE5YQ0JkUzd3LUxZRE1lcjFhWkdlYkl5N2hfODhXeXAtaXIzVU5EMGl1X0pkUlNiZjR4WWZtcGJNOUdRbWVjVGVIQVBsU0haMXlOYmtPMHFvaUVxOFJ0eE9td3Buc1NacTl1aE1wWUxrNW9IYUI4azhIQ3U1NXh1OVdNb0tIa1hHa210RGd3d0hsTFJIVUp1RGctR2F2NUczWGFxcUpLeVNwZmwteEVxZHhOTWpKa0FVSnhMdw?oc=5",
+          "cat": "NFL"
         },
         {
-          "title": "Biotech Stocks Facing FDA Decision In January 2027",
-          "source": "RTTNews",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQRmtZZXVhVzdCZzZSekZ3bEhRUmhSMXp3dFJBbHlxZjZ2SGltMU5GVWk4eFNTWVpJTThKSW5XbDRGdWtIOWVSSlhpTFV4R3ViZlZSM1F6UDhVNXo2VlMxQVRvRVpJeDI1M1NrR2JKMUNvNlQwbFUxX3ljR3hvN3lyeU5KZVBCTWt1RV8tUEVUUlc?oc=5",
-          "cat": "Biotech markets"
+          "title": "Week 17 TNF Ravens at Bengals: See the highlights, key plays",
+          "source": "ESPN",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNcTVFTnIxUzl3Zi1hTTU3LTRjZGdfSzRKRHpHNWpCVENIUTY3eGF0TlRIN0k1TXQwb0NpdEpiWGhXa3Fld0Jidk1iLXpEWkVyX2JuMVFwM3RXYWs4U1FJOW5JT21DUktzY3pNa25hNTZyeklYNHk2THJfblZFT0I1ZUFCWnppY3l3endiZmVNUk1VcEZ2RVlsTXlQWQ?oc=5",
+          "cat": "NFL"
+        }
+      ]
+    },
+    {
+      "question": "Will the Los Angeles Rams win the 2027 NFL league championship?",
+      "topic": "NFL",
+      "url": "https://polymarket.com/event/will-the-los-angeles-rams-win-the-2027-nfl-league-championship",
+      "yes": 0,
+      "change24h": 0,
+      "vol24h": 8046,
+      "headlines": [
+        {
+          "title": "Bennedict Mathurin Highlights vs. Los Angeles Lakers 12/31/2026",
+          "source": "NBA.com",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQX29TNDhKcmJsV1h4RUs4dEItYUxraTVnZ2VsQ3BpUmtHcVJDbUtveGRGVW8wNWRQTlpqRzc0dmxuZndHWDU0NkVMeVJraEZtVUxxSkd2ME9Jek9GOXJKMFBobnNpVUVwdWhjTFdFeHVMMWozMUZiUDJ2LVhfdTJmd2JKT1VYZkZSUWdQUUU3OV9BN3Mwc2lGblcteUtoZ0k?oc=5",
+          "cat": "NBA"
+        },
+        {
+          "title": "Jeremiah Fears Highlights vs. Los Angeles Lakers 12/31/2026",
+          "source": "NBA.com",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNQ3BUNHlCczZXR1lNN1ZUSFJIUWNtN0h2dEFKU09qV3VZTUZKZWtJVEpjejA4TXdvQmdxMWxUMDRxci1PN295cVdnOW1NN1YzaWtuUkFreHZ6eUViMDd3NFQ5VXB5b2tlMHd0RzFkSk1QVW9aR0RyR1BKa1plblRFeVBkNmxRZ3hQQWY5dXhkN0c2V0RpNXl2OTJR?oc=5",
+          "cat": "NBA"
+        }
+      ]
+    },
+    {
+      "question": "Will Los Angeles Lakers win the 2027 NBA Finals?",
+      "topic": "NBA",
+      "url": "https://polymarket.com/event/will-los-angeles-lakers-win-the-2027-nba-finals",
+      "yes": 5,
+      "change24h": 0,
+      "vol24h": 7743,
+      "headlines": [
+        {
+          "title": "Bennedict Mathurin Highlights vs. Los Angeles Lakers 12/31/2026",
+          "source": "NBA.com",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQX29TNDhKcmJsV1h4RUs4dEItYUxraTVnZ2VsQ3BpUmtHcVJDbUtveGRGVW8wNWRQTlpqRzc0dmxuZndHWDU0NkVMeVJraEZtVUxxSkd2ME9Jek9GOXJKMFBobnNpVUVwdWhjTFdFeHVMMWozMUZiUDJ2LVhfdTJmd2JKT1VYZkZSUWdQUUU3OV9BN3Mwc2lGblcteUtoZ0k?oc=5",
+          "cat": "NBA"
+        },
+        {
+          "title": "Jeremiah Fears Highlights vs. Los Angeles Lakers 12/31/2026",
+          "source": "NBA.com",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNQ3BUNHlCczZXR1lNN1ZUSFJIUWNtN0h2dEFKU09qV3VZTUZKZWtJVEpjejA4TXdvQmdxMWxUMDRxci1PN295cVdnOW1NN1YzaWtuUkFreHZ6eUViMDd3NFQ5VXB5b2tlMHd0RzFkSk1QVW9aR0RyR1BKa1plblRFeVBkNmxRZ3hQQWY5dXhkN0c2V0RpNXl2OTJR?oc=5",
+          "cat": "NBA"
         }
       ]
     }
@@ -139,36 +209,18 @@
       "question": "Will Tesla deliver between 500000 and 525000 vehicles in Q4 2026",
       "topic": "Markets",
       "url": "https://polymarket.com/event/how-many-tesla-deliveries-in-q4-2026-500k-to-525k",
-      "yes": 92,
-      "change24h": 8,
-      "vol24h": 26592,
+      "yes": 94,
+      "change24h": 7,
+      "vol24h": 12002,
       "headlines": []
     },
     {
-      "question": "Another NVIDIA board member announced resignation or removal by December 31, 2027?",
-      "topic": "Markets",
-      "url": "https://polymarket.com/event/another-nvidia-board-member-announced-resignation-or-removal-by-december-31-2027",
-      "yes": 48,
-      "change24h": -7,
-      "vol24h": 8447,
-      "headlines": []
-    },
-    {
-      "question": "Will Tesla deliver between 475000 and 500000 vehicles in Q4 2026",
-      "topic": "Markets",
-      "url": "https://polymarket.com/event/how-many-tesla-deliveries-in-q4-2026-475k-to-500k",
-      "yes": 5,
-      "change24h": -5,
-      "vol24h": 10164,
-      "headlines": []
-    },
-    {
-      "question": "Will the US federal government take a stake in Palantir Technologies Inc. by December 31, 2027?",
-      "topic": "Macro",
-      "url": "https://polymarket.com/event/will-the-us-federal-government-take-a-stake-in-palantir-technologies-incpt-by-december-31-2027",
-      "yes": 12,
-      "change24h": 5,
-      "vol24h": 9742,
+      "question": "Will Todd Monken win the 2026 NFL Coach of the Year award for the 2026-27 NFL season?",
+      "topic": "NFL",
+      "url": "https://polymarket.com/event/will-todd-monken-win-the-2026-nfl-coach-of-the-year-award-for-the-2026-27-nfl-season",
+      "yes": 7,
+      "change24h": -6,
+      "vol24h": 7403,
       "headlines": []
     }
   ]
