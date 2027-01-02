@@ -1,25 +1,25 @@
 {
-  "updated": "2027-01-01T22:57:59.242Z",
+  "updated": "2027-01-02T03:53:26.594Z",
   "withNews": [
     {
       "question": "Will Bitcoin reach $50,000 December 28-January 3?",
       "topic": "Markets",
       "url": "https://polymarket.com/event/will-bitcoin-reach-50k-december-28-january-3-2027-from-december-31",
-      "yes": 25,
-      "change24h": -60,
-      "vol24h": 44868,
+      "yes": 17,
+      "change24h": -54,
+      "vol24h": 63635,
       "headlines": [
         {
-          "title": "Highlights: Mikal Bridges vs Phoenix Suns | December 31, 2026",
-          "source": "NBA.com",
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOb2tna2cydVhUNTM1bzJLMnk5cXJpWnF6UE44MjZUdnJObkhOd0k2RFR5OWlWcTVwaktzTUFCRVktSVdZdU1KYmNJclBxYldORTEzMF9lTEtvYXRPTEZ2a21QNWMtLW9tUWgzR0pYOGNFYlozUzlaMUlaZEMwc3VEV3QxSW9RMl92d2doV0JobUc4Q2ltNWc?oc=5",
-          "cat": "NBA"
+          "title": "ATP and WTA 2027 Daily Schedule: Saturday January 2 for the United Cup, Brisbane, Hong Kong and Auckland",
+          "source": "Tennis Connected",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPMFFQMWp5MTlNU19ESzY2UnVnelR4V2pkZk4zZ0lOZDBHSmx3VlVYV3lpX2hTN1JmamRmQ1BWTzdmN2Y0akY1Q2c4bnlVZGctdHRfajJPZlFsdDM0b21KWDZNcTcyelRQYkxqdTZZNEN6NlVsSGt1TWFWUkZ3YTBUMmlhaEFxTno3SVZFTUdacGRvT3BtRDM5UzR5UmR1a1UwYXFrb0tERGhwMlJSQ0NNeVRGeG9Ed1ozYUdjZEtSeWtPeFo0YlFfTGdB?oc=5",
+          "cat": "Tennis"
         },
         {
-          "title": "Knicks vs DEN Game Notes | January 2, 2027",
-          "source": "NBA.com",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE84VlFrSTlIQTNaemkyWWNIYnZ6c0Zab0hfVGRrTVVfQl9KdUE4Q1NKd0dnM1VTNWh1d09qYm5QV29hLVktZE40MmQ2Ulg3Q1dZbGhkSlJPbmJ1V0JBZFFkTnZXWkZxUV83bFR0dXp5MXc?oc=5",
-          "cat": "NBA"
+          "title": "Biotech Stocks Facing FDA Decision In January 2027",
+          "source": "RTTNews",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQRmtZZXVhVzdCZzZSekZ3bEhRUmhSMXp3dFJBbHlxZjZ2SGltMU5GVWk4eFNTWVpJTThKSW5XbDRGdWtIOWVSSlhpTFV4R3ViZlZSM1F6UDhVNXo2VlMxQVRvRVpJeDI1M1NrR2JKMUNvNlQwbFUxX3ljR3hvN3lyeU5KZVBCTWt1RV8tUEVUUlc?oc=5",
+          "cat": "Biotech markets"
         }
       ]
     },
@@ -27,65 +27,43 @@
       "question": "Will the price of Bitcoin be above $48,000 on January 3?",
       "topic": "Markets",
       "url": "https://polymarket.com/event/bitcoin-above-48k-on-january-3-2027",
-      "yes": 41,
-      "change24h": -41,
-      "vol24h": 14655,
+      "yes": 32,
+      "change24h": -47,
+      "vol24h": 21662,
       "headlines": [
-        {
-          "title": "Knicks vs DEN Game Notes | January 2, 2027",
-          "source": "NBA.com",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE84VlFrSTlIQTNaemkyWWNIYnZ6c0Zab0hfVGRrTVVfQl9KdUE4Q1NKd0dnM1VTNWh1d09qYm5QV29hLVktZE40MmQ2Ulg3Q1dZbGhkSlJPbmJ1V0JBZFFkTnZXWkZxUV83bFR0dXp5MXc?oc=5",
-          "cat": "NBA"
-        },
         {
           "title": "ATP and WTA 2027 Daily Schedule: Saturday January 2 for the United Cup, Brisbane, Hong Kong and Auckland",
           "source": "Tennis Connected",
           "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPMFFQMWp5MTlNU19ESzY2UnVnelR4V2pkZk4zZ0lOZDBHSmx3VlVYV3lpX2hTN1JmamRmQ1BWTzdmN2Y0akY1Q2c4bnlVZGctdHRfajJPZlFsdDM0b21KWDZNcTcyelRQYkxqdTZZNEN6NlVsSGt1TWFWUkZ3YTBUMmlhaEFxTno3SVZFTUdacGRvT3BtRDM5UzR5UmR1a1UwYXFrb0tERGhwMlJSQ0NNeVRGeG9Ed1ozYUdjZEtSeWtPeFo0YlFfTGdB?oc=5",
           "cat": "Tennis"
+        },
+        {
+          "title": "Biotech Stocks Facing FDA Decision In January 2027",
+          "source": "RTTNews",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQRmtZZXVhVzdCZzZSekZ3bEhRUmhSMXp3dFJBbHlxZjZ2SGltMU5GVWk4eFNTWVpJTThKSW5XbDRGdWtIOWVSSlhpTFV4R3ViZlZSM1F6UDhVNXo2VlMxQVRvRVpJeDI1M1NrR2JKMUNvNlQwbFUxX3ljR3hvN3lyeU5KZVBCTWt1RV8tUEVUUlc?oc=5",
+          "cat": "Biotech markets"
         }
       ]
     },
     {
-      "question": "Will the price of Bitcoin be above $50,000 on January 3?",
+      "question": "Will Bitcoin dip to $46,000 December 28-January 3?",
       "topic": "Markets",
-      "url": "https://polymarket.com/event/bitcoin-above-50k-on-january-3-2027",
-      "yes": 8,
-      "change24h": -31,
-      "vol24h": 8678,
+      "url": "https://polymarket.com/event/will-bitcoin-dip-to-46k-december-28-january-3-2027",
+      "yes": 50,
+      "change24h": 35,
+      "vol24h": 72285,
       "headlines": [
-        {
-          "title": "Knicks vs DEN Game Notes | January 2, 2027",
-          "source": "NBA.com",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE84VlFrSTlIQTNaemkyWWNIYnZ6c0Zab0hfVGRrTVVfQl9KdUE4Q1NKd0dnM1VTNWh1d09qYm5QV29hLVktZE40MmQ2Ulg3Q1dZbGhkSlJPbmJ1V0JBZFFkTnZXWkZxUV83bFR0dXp5MXc?oc=5",
-          "cat": "NBA"
-        },
         {
           "title": "ATP and WTA 2027 Daily Schedule: Saturday January 2 for the United Cup, Brisbane, Hong Kong and Auckland",
           "source": "Tennis Connected",
           "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPMFFQMWp5MTlNU19ESzY2UnVnelR4V2pkZk4zZ0lOZDBHSmx3VlVYV3lpX2hTN1JmamRmQ1BWTzdmN2Y0akY1Q2c4bnlVZGctdHRfajJPZlFsdDM0b21KWDZNcTcyelRQYkxqdTZZNEN6NlVsSGt1TWFWUkZ3YTBUMmlhaEFxTno3SVZFTUdacGRvT3BtRDM5UzR5UmR1a1UwYXFrb0tERGhwMlJSQ0NNeVRGeG9Ed1ozYUdjZEtSeWtPeFo0YlFfTGdB?oc=5",
           "cat": "Tennis"
-        }
-      ]
-    },
-    {
-      "question": "Will Jaxon Smith-Njigba win the 2026 NFL Offensive Player of the Year award for the 2026-27 NFL season?",
-      "topic": "NFL",
-      "url": "https://polymarket.com/event/will-jaxon-smith-njigba-win-the-2026-nfl-offensive-player-of-the-year-award-for-the-2026-27-nfl-season-20260716005216294",
-      "yes": 71,
-      "change24h": -4,
-      "vol24h": 34385,
-      "headlines": [
-        {
-          "title": "‘Eli Manning Was a Very Good Player, Eli Manning Wasn’t a Great Player’ — Ryan Clark Sides With Voters Who Kept Giants Legend Out of Hall of Fame",
-          "source": "Yahoo Sports",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQZFlKYi1ySWZJRlhBZWp6T2Ztcktnb2s4eGR5dHI2eE1JQllwamxYUGtGSmREVlF4VzdZUFlPWjRUUXYwOWZxLXV0dl8tVUp6N2Rsd1hibU1Hd1hqRjREOFNFZVdLeFN1d0FFbVlkdDdhUmlBa0VRQ3NId1BJdmZwaVRFTUJ4Q3JJ?oc=5",
-          "cat": "NFL"
         },
         {
-          "title": "Maja Chwalinska | Player Stats & More – WTA Official",
-          "source": "WTA Tennis",
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4yeFVhMjNqaUp2R0NyTFJ2VTNEOHA2SDMtQTkzbmdyaWF1dDllbDVwVXBMSVlZTXppazU0QjU4eDNmc2pDS0VQRDNYdEl2MVZKT25CdVFZS3A2SkItUTV1THV5b2R3dU0?oc=5",
-          "cat": "Tennis"
+          "title": "Biotech Stocks Facing FDA Decision In January 2027",
+          "source": "RTTNews",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQRmtZZXVhVzdCZzZSekZ3bEhRUmhSMXp3dFJBbHlxZjZ2SGltMU5GVWk4eFNTWVpJTThKSW5XbDRGdWtIOWVSSlhpTFV4R3ViZlZSM1F6UDhVNXo2VlMxQVRvRVpJeDI1M1NrR2JKMUNvNlQwbFUxX3ljR3hvN3lyeU5KZVBCTWt1RV8tUEVUUlc?oc=5",
+          "cat": "Biotech markets"
         }
       ]
     },
@@ -93,9 +71,9 @@
       "question": "Will the Fed increase interest rates by 25 bps after the June 2027 meeting?",
       "topic": "Macro",
       "url": "https://polymarket.com/event/will-the-fed-increase-interest-rates-by-25-bps-after-the-june-2027-meeting",
-      "yes": 42,
-      "change24h": -4,
-      "vol24h": 19952,
+      "yes": 43,
+      "change24h": -3,
+      "vol24h": 21592,
       "headlines": [
         {
           "title": "U.S. Fed Minutes Reveal Strong Support for Further Interest Rate Hikes as Inflation Concerns Persist",
@@ -117,7 +95,7 @@
       "url": "https://polymarket.com/event/will-the-fed-increase-interest-rates-by-25-bps-after-the-march-2027-meeting",
       "yes": 71,
       "change24h": -2,
-      "vol24h": 26720,
+      "vol24h": 19306,
       "headlines": [
         {
           "title": "U.S. Fed Minutes Reveal Strong Support for Further Interest Rate Hikes as Inflation Concerns Persist",
@@ -137,9 +115,9 @@
       "question": "Will there be no change in Fed interest rates after the March 2027 meeting?",
       "topic": "Macro",
       "url": "https://polymarket.com/event/will-there-be-no-change-in-fed-interest-rates-after-the-march-2027-meeting",
-      "yes": 25,
+      "yes": 26,
       "change24h": 2,
-      "vol24h": 10683,
+      "vol24h": 8379,
       "headlines": [
         {
           "title": "U.S. Fed Minutes Reveal Strong Support for Further Interest Rate Hikes as Inflation Concerns Persist",
@@ -156,34 +134,78 @@
       ]
     },
     {
-      "question": "Will Golden State Warriors win the 2027 NBA Finals?",
-      "topic": "NBA",
-      "url": "https://polymarket.com/event/will-golden-state-warriors-win-the-2027-nba-finals",
-      "yes": 5,
+      "question": "Will Jaxon Smith-Njigba win the 2026 NFL Offensive Player of the Year award for the 2026-27 NFL season?",
+      "topic": "NFL",
+      "url": "https://polymarket.com/event/will-jaxon-smith-njigba-win-the-2026-nfl-offensive-player-of-the-year-award-for-the-2026-27-nfl-season-20260716005216294",
+      "yes": 69,
       "change24h": -1,
-      "vol24h": 9548,
+      "vol24h": 201565,
       "headlines": [
         {
-          "title": "Kristaps Porzingis says 'it sucks' to hear Warriors GM say he left them 'high and dry' amid health issues",
+          "title": "Maja Chwalinska | Player Stats & More – WTA Official",
+          "source": "WTA Tennis",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4yeFVhMjNqaUp2R0NyTFJ2VTNEOHA2SDMtQTkzbmdyaWF1dDllbDVwVXBMSVlZTXppazU0QjU4eDNmc2pDS0VQRDNYdEl2MVZKT25CdVFZS3A2SkItUTV1THV5b2R3dU0?oc=5",
+          "cat": "Tennis"
+        },
+        {
+          "title": "Tennis Prize Money Tracker: Which Player Has Earned the Most in 2026?",
+          "source": "Sportico.com",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNR3lDUndqM0kyMkhKZEprbDEwaDJMMjY0WmRYUGphSjJEYWlOWVhMYVJjYmVrbXVOSUs3NjZNZXJzTFhGUlBjQWlKN3lTQWNzMUNEdHJKU2FNZ0xBRVkwV2JMdlN6Ri1UZHNqS1dnMC1JUHJPcVVIc2JHSDJpMzdZQW1pTVdUN1V0U3c?oc=5",
+          "cat": "Tennis"
+        }
+      ]
+    },
+    {
+      "question": "Will the Buffalo Bills win the 2027 NFL league championship?",
+      "topic": "NFL",
+      "url": "https://polymarket.com/event/will-the-buffalo-bills-win-the-2027-nfl-league-championship",
+      "yes": 22,
+      "change24h": 1,
+      "vol24h": 26762,
+      "headlines": [
+        {
+          "title": "Buffalo Bills Team Needs Ahead of the 2027 NFL Draft",
           "source": "Yahoo Sports",
-          "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQU2d4WVpkb0o5REpQbkIzNjVGbXlFanA0T2JFRnBmb1FTaUZZLV9xbElNSUFRQVdUZmVXSmxGZEY4aW1wM3o1UERJdTEyN3M1eHdDVmM4QTQzQjVKVWVjT0J6ajZtcmZ4MTFKSXkzRThfQ0llQThJbHJsY2poMHpfSDVtMWJ5TWdXeHg3UXA2LWlDY0dtU0NaOUpxZmd6MjdjRXlhQ2FQbjBXOFdJOElJWEV3Wjd0TVQzOHp4azZPX1BrbTFrOGVXb193X3JWNF85Z2pGb0Y2eDkxRXdCaWZOaFZsUlM4X29T?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPWW9vWHQ0LUx1TFNtQTJ4TXJfZDJ1Y0tBR2c3SFdlcVhEN28tTzliSV9ha1dOR3RlMWgxS1dDc0xIdXVQREtMOTIyRGhqaUZYTnFOQjVpR0dIemFfYkNRUGQtUDZ0VWNFV3lac2ZwWlM2U1JuYjVoVlJpMjl0eXBXbWtXYkoxTHM0Mi1VQXdn?oc=5",
+          "cat": "NFL"
+        }
+      ]
+    },
+    {
+      "question": "Will Detroit Pistons win the 2027 NBA Finals?",
+      "topic": "NBA",
+      "url": "https://polymarket.com/event/will-detroit-pistons-win-the-2027-nba-finals",
+      "yes": 4,
+      "change24h": 0,
+      "vol24h": 10106,
+      "headlines": [
+        {
+          "title": "Pistons Postgame: Wendell Carter Jr.",
+          "source": "NBA.com",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNU2xXQmJFbEhHQ0lBUWY0b3laOWhOdU9VZjVCTHFyYkhvTWgxWHVqRnhhdGstSTlHTU5rZHJVVVIwUDY2allpbEIzZDJkN0x2MmJIbkdHdmdFMGdSMlVlSlM2MjdrdjVHbUFyaWNhR0haVjhPbzl3RDhKZmpsMkFaMGNrTWs4eEo1RE5LYmZYMmZhdGFVRzBYUUE5Y2VRRmNoaW4zMG5rUTM?oc=5",
+          "cat": "NBA"
+        },
+        {
+          "title": "Pistons Postgame: Sean Sweeney",
+          "source": "NBA.com",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPSXl6cUZmTkZLMUFxeFY2ckJYVDFoV3NKMHBFbVdGNVB3ZXktQXNYaWFNN3JkVW5lZHpkZkNTRl9IY0Z1MFpTTUpUS2V4bGFlWkl6M2JGejZFdXBYWGRpdHU1TExhZy1LalRTTUx4VTZPNEZtRlhMbVQ4NGpzRGNoNk9mbnp3T01ldVZubnp5amx4cXBsTU1MLUlITGtCY3Noand5aXhB?oc=5",
           "cat": "NBA"
         }
       ]
     },
     {
-      "question": "Will Phoenix Suns win the 2027 NBA Finals?",
-      "topic": "NBA",
-      "url": "https://polymarket.com/event/will-phoenix-suns-win-the-2027-nba-finals",
-      "yes": 0,
+      "question": "Will the Kansas City Chiefs win the 2027 NFL league championship?",
+      "topic": "NFL",
+      "url": "https://polymarket.com/event/will-the-kansas-city-chiefs-win-the-2027-nfl-league-championship",
+      "yes": 7,
       "change24h": 0,
-      "vol24h": 129156,
+      "vol24h": 8229,
       "headlines": [
         {
-          "title": "Highlights: Mikal Bridges vs Phoenix Suns | December 31, 2026",
-          "source": "NBA.com",
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOb2tna2cydVhUNTM1bzJLMnk5cXJpWnF6UE44MjZUdnJObkhOd0k2RFR5OWlWcTVwaktzTUFCRVktSVdZdU1KYmNJclBxYldORTEzMF9lTEtvYXRPTEZ2a21QNWMtLW9tUWgzR0pYOGNFYlozUzlaMUlaZEMwc3VEV3QxSW9RMl92d2doV0JobUc4Q2ltNWc?oc=5",
-          "cat": "NBA"
+          "title": "\"He's a Defensive Guy\": 49ers Star Takes a Shot at J.J. Watt for Calling Out Kyle Shanahan Over Major Error During Chiefs Game",
+          "source": "Yahoo Sports",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNd1c4cnJmbzFFVkx3aDhwdnJKOG02NUlJV0JIUC1SZll6UDUzXzYxWDJBeG8yOGxnNTJ3RlpmM0hWbVliNzlQT0V1RnRaYnhoc0FBQ2hmaGZtTkoxbWVSWmtSUk05empWSGtabHQzSUZhZjVXU1hBek1uVXZkVFBKcnc5RVhFSE84?oc=5",
+          "cat": "NFL"
         }
       ]
     }
@@ -195,7 +217,7 @@
       "url": "https://polymarket.com/event/will-the-bank-of-mexico-make-no-change-to-the-target-for-the-overnight-interbank-interest-rate-at-the-february-2027-meeting",
       "yes": 94,
       "change24h": 5,
-      "vol24h": 11544,
+      "vol24h": 11557,
       "headlines": []
     }
   ]
